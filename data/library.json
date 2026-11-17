@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-12",
+"updated": "2026-11-17",
 "shelves": {
 "agents": {
 "name": "AI Agents & Harness Engineering",
@@ -93,6 +93,341 @@
 }
 },
 "items": [
+{
+"id": "2122251761931137478",
+"u": "nehaaaa_6/status/2122251761931137478",
+"h": "@nehaaaa_6",
+"d": "2026-11-16",
+"a": "2026-11-17",
+"s": "b",
+"sh": "outreach",
+"ty": "site",
+"ti": "Portfolio example: AI full-stack engineer with 150+ open-source PRs",
+"su": "A clean personal portfolio from an engineer open to SWE/DevRel roles, leading with merged PRs to Next.js, Mastra, LiteLLM, OpenHands and LlamaIndex. A useful reference for structuring your own.",
+"ln": [
+[
+"neha-prasad-portfolio.vercel.app",
+"https://neha-prasad-portfolio.vercel.app"
+]
+],
+"m": 5,
+"mx": 1
+},
+{
+"id": "2121986730693964237",
+"u": "Hi_Mrinal/status/2121986730693964237",
+"h": "@Hi_Mrinal",
+"d": "2026-11-15",
+"a": "2026-11-17",
+"s": "b",
+"sh": "sysdesign",
+"ty": "image",
+"ti": "Designing Data-Intensive Applications: chapters worth re-reading (3, 6, 7, 8, 11, 12)",
+"su": "A pointer to the most re-readable chapters of Kleppmann's DDIA: storage and retrieval, partitioning, transactions, distributed-systems trouble, stream processing and the future of data systems.",
+"ln": [
+[
+"O'Reilly: Designing Data-Intensive Applications",
+"https://www.oreilly.com/library/view/designing-data-intensive-applications/9781491903063/"
+]
+],
+"im": "media/HXLPpiQasAALQH4.jpg",
+"m": 5,
+"mx": 1
+},
+{
+"id": "2121853957735629284",
+"u": "twtayaan/status/2121853957735629284",
+"h": "@twtayaan",
+"d": "2026-11-15",
+"a": "2026-11-17",
+"s": "b",
+"sh": "devops",
+"ty": "post",
+"ti": "Apple container gets Kubernetes support on Apple Silicon Macs",
+"su": "Apple's open-source container tool, which runs Linux containers natively on Apple Silicon, is adding Kubernetes: start a cluster with one command, connect with kubectl and add worker nodes, without Docker Desktop.",
+"ln": [
+[
+"GitHub: apple/container",
+"https://github.com/apple/container"
+]
+],
+"im": "media/HXHEREdbkAE_o_o.jpg",
+"m": 3,
+"mx": 1
+},
+{
+"id": "2122190421745147912",
+"u": "sahil0x01/status/2122190421745147912",
+"h": "@sahil0x01",
+"d": "2026-11-16",
+"a": "2026-11-17",
+"s": "b",
+"sh": "agents",
+"ty": "video",
+"ti": "Stanford CS329Z Engineering AI Agents: lecture series (Autumn 2026)",
+"su": "Stanford's hands-on agents course: context engineering, RAG, tool use and MCP, DSPy vs LangGraph, durable agents with Temporal, observability, evals and multi-agent systems. The poster is working through it lecture by lecture.",
+"ln": [
+[
+"YouTube: CS329Z playlist",
+"https://www.youtube.com/playlist?list=PLPRcF5HR02_U"
+],
+[
+"cs329z.stanford.edu",
+"https://cs329z.stanford.edu/"
+]
+],
+"im": "media/HXOI7jWagAADfT3.jpg",
+"m": 930,
+"mx": 1
+},
+{
+"id": "2122022796922655173",
+"u": "sharpeye_wnl/status/2122022796922655173",
+"h": "@sharpeye_wnl",
+"d": "2026-11-15",
+"a": "2026-11-17",
+"s": "b",
+"sh": "llm",
+"ty": "image",
+"ti": "Evals for AI Engineers (O'Reilly book by Shreya Shankar & Hamel Husain)",
+"su": "A shout-out to the O'Reilly book on systematically measuring and improving AI applications with evals, being read in a group session.",
+"ln": [],
+"im": "media/HXLwew4bwAAGVES.jpg",
+"m": 5,
+"mx": 1
+},
+{
+"id": "2122181365118464183",
+"u": "BoboLinNotes/status/2122181365118464183",
+"h": "@BoboLinNotes",
+"d": "2026-11-16",
+"a": "2026-11-17",
+"s": "b",
+"sh": "interview",
+"ty": "thread",
+"ti": "25 AI engineer interview questions: agents, tool calling, RAG and system design",
+"su": "A list of interview questions that separate people who use LLMs from people who can build systems around them, starting with agents vs chatbots, tool calling and RAG fundamentals.",
+"ln": [],
+"m": 8,
+"mx": 1
+},
+{
+"id": "2122008547009687840",
+"u": "dhruvtwt_/status/2122008547009687840",
+"h": "@dhruvtwt_",
+"d": "2026-11-15",
+"a": "2026-11-17",
+"s": "b",
+"sh": "ui",
+"ty": "post",
+"ti": "New Mac setup: developer apps list (Homebrew, Raycast, Ghostty, Claude and more)",
+"su": "A checklist of apps to install on a new Mac for development and AI work, covering terminals, launchers, AI coding tools, editors, browsers, notes and screen recording.",
+"ln": [],
+"im": "media/HXLjha9agAAKArz.jpg",
+"m": 3,
+"mx": 1
+},
+{
+"id": "2122157299582296079",
+"u": "shubh19/status/2122157299582296079",
+"h": "@shubh19",
+"d": "2026-11-16",
+"a": "2026-11-17",
+"s": "b",
+"sh": "llm",
+"ty": "post",
+"ti": "30-day plan to build RAG that works: embeddings to evals",
+"su": "A five-step month plan: embeddings and cosine similarity, chunking with pgvector, hybrid BM25 + vector search, reranking, and finally evals on 50 real questions to score every change.",
+"ln": [],
+"m": 2,
+"mx": 1
+},
+{
+"id": "2122031475365482509",
+"u": "leastsquared_/status/2122031475365482509",
+"h": "@leastsquared_",
+"d": "2026-11-15",
+"a": "2026-11-17",
+"s": "b",
+"sh": "agents",
+"ty": "video",
+"ti": "Stanford CS329A Self-Improving AI Agents: full lecture playlist (9 lectures)",
+"su": "Stanford's graduate course on agents that improve themselves: test-time compute scaling, verification, learning from tool/code feedback, planning, deep-research agents and agentic evaluations.",
+"ln": [
+[
+"YouTube: CS329A playlist",
+"https://www.youtube.com/playlist?list=PLangBM27OtEA"
+],
+[
+"cs329a.stanford.edu",
+"https://cs329a.stanford.edu/"
+]
+],
+"im": "media/HXL4OvYXsAAfR7Q.jpg",
+"m": 640,
+"mx": 1,
+"g": "stanford-cs329a"
+},
+{
+"id": "2121903985397288964",
+"u": "altmemy199/status/2121903985397288964",
+"h": "@altmemy199",
+"d": "2026-11-15",
+"a": "2026-11-17",
+"s": "b",
+"sh": "agents",
+"ty": "video",
+"ti": "Stanford CS329A Self-Improving AI Agents: course announcement (Arabic post)",
+"su": "An Arabic-language post sharing the same Stanford CS329A lecture series on self-improving agents.",
+"ln": [
+[
+"YouTube: CS329A playlist",
+"https://www.youtube.com/playlist?list=PLangBM27OtEA"
+]
+],
+"im": "media/HXKEbUhXwAA-6Il.jpg",
+"m": 640,
+"mx": 1,
+"g": "stanford-cs329a"
+},
+{
+"id": "2122208652962713885",
+"u": "tilakchow_/status/2122208652962713885",
+"h": "@tilakchow_",
+"d": "2026-11-16",
+"a": "2026-11-17",
+"s": "b",
+"sh": "llm",
+"ty": "article",
+"ti": "AI Engineer Roadmap 2026 (Google Doc: RAG, agents, evals, production)",
+"su": "A personal-research roadmap for the builder track of AI engineering: building products on foundation models with RAG, agents, tools, evals and production systems. Post is in Telugu; the doc is in English.",
+"ln": [
+[
+"Google Docs: AI_Engineer_Roadmap_2026",
+"https://docs.google.com/document/d/1ZhE5GJk_tVCGnUxXg7ROyrtUOEF7_TzTu84x67JvfKI/edit?usp=sharing"
+]
+],
+"m": 30,
+"mx": 1
+},
+{
+"id": "2122017764806402163",
+"u": "tilakchow_/status/2122017764806402163",
+"h": "@tilakchow_",
+"d": "2026-11-15",
+"a": "2026-11-17",
+"s": "b",
+"sh": "agents",
+"ty": "repo",
+"ti": "Refund agent evaluated with 7 DeepEval metrics (LangChain + Gemini)",
+"su": "A from-scratch agent evaluation project: a refund agent built with LangChain and Gemini, tested against seven DeepEval metrics and debugged until all pass. Includes the code and the tutorial video followed.",
+"ln": [
+[
+"GitHub: tilakchow/RefundAgent",
+"https://github.com/tilakchow/RefundAgent"
+],
+[
+"YouTube: tutorial followed",
+"https://www.youtube.com/watch?v=eL9BRo-eFYY"
+]
+],
+"im": "amplify_video_thumb/2122017027657515008/img/rxTIGxtGJh0yiAD6.jpg",
+"v": 1,
+"m": 10,
+"mx": 1
+},
+{
+"id": "2121717308255334770",
+"u": "majestymasculin/status/2121717308255334770",
+"h": "@majestymasculin",
+"d": "2026-11-14",
+"a": "2026-11-17",
+"s": "b",
+"sh": "career",
+"ty": "video",
+"ti": "Short clip on discipline and purpose (15 s)",
+"su": "A brief motivational video the poster rewatches when losing discipline.",
+"ln": [],
+"im": "amplify_video_thumb/2121503286574665729/img/b1R-Gxn5E1WVIFnr.jpg",
+"v": 1,
+"m": 1,
+"lo": 1
+},
+{
+"id": "2121927074940412294",
+"u": "sheyladess/status/2121927074940412294",
+"h": "@sheyladess",
+"d": "2026-11-15",
+"a": "2026-11-17",
+"s": "b",
+"sh": "claude",
+"ty": "video",
+"ti": "Google Cloud engineer builds a full app with Claude, live (26 min)",
+"su": "A live session where one engineer goes from a goal to a working app using Claude, with no team or setup. Post is in Spanish.",
+"ln": [],
+"im": "amplify_video_thumb/2087915466576592896/img/_zZISrJg8f27ukfN.jpg",
+"v": 1,
+"m": 26
+},
+{
+"id": "2121258826041311586",
+"u": "divyansh_1729/status/2121258826041311586",
+"h": "@divyansh_1729",
+"d": "2026-11-13",
+"a": "2026-11-17",
+"s": "b",
+"sh": "outreach",
+"ty": "image",
+"ti": "Example email: making the case for an engineering role with open-source PRs",
+"su": "Screenshots of an email answering 'do I deserve to be an engineer?' by listing merged upstream PRs (vLLM, Kubernetes SIGs and more) with links to each one. A model for evidence-led cold outreach.",
+"ln": [],
+"im": "media/HXA5legbYAApFnw.jpg",
+"m": 4,
+"mx": 1
+},
+{
+"id": "2121706023950090340",
+"u": "undefinedKi/status/2121706023950090340",
+"h": "@undefinedKi",
+"d": "2026-11-14",
+"a": "2026-11-17",
+"s": "b",
+"sh": "agents",
+"ty": "video",
+"ti": "Lauren Tan's agentic coding setup (AI Engineer Code Summit, 17 min)",
+"su": "An engineer walks through her full coding setup: every agent mistake becomes a lint rule rather than a prompt, and agents verify their own work with videos, screenshots and tests. The quoted article covers how agent teams work.",
+"ln": [
+[
+"X article: how agent teams work",
+"https://x.com/i/article/2121066328471572480"
+]
+],
+"im": "amplify_video_thumb/2121705772543332352/img/Sy5GHB84DxnzjxeQ.jpg",
+"v": 1,
+"m": 17
+},
+{
+"id": "2121591717346316740",
+"u": "LunarResearcher/status/2121591717346316740",
+"h": "@LunarResearcher",
+"d": "2026-11-14",
+"a": "2026-11-17",
+"s": "b",
+"sh": "career",
+"ty": "video",
+"ti": "Dario Amodei on which jobs AI will hit first (36 s)",
+"su": "A short clip of Anthropic's CEO answering what a student should do now, naming junior roles in law and finance among the first affected. The quoted article explains the harness, loop and graph layers for building agents.",
+"ln": [
+[
+"X article: harness, loop and graph",
+"https://x.com/i/article/2119423551300145152"
+]
+],
+"im": "amplify_video_thumb/2121585141424222208/img/_UNy8ynxmMAf-Uyl.jpg",
+"v": 1,
+"m": 2,
+"mx": 1
+},
 {
 "id": "2120185628776165467",
 "u": "0xkichiro/status/2120185628776165467",
@@ -2142,6 +2477,8 @@
 "2120146689352986963",
 "2116898054729077209",
 "2118312387254034690",
+"2122208652962713885",
+"2122157299582296079",
 "2120023703388074343",
 "2119870105832284220"
 ],
@@ -2160,7 +2497,9 @@
 "2116978958121964030",
 "2113687414170661150",
 "2116412939154710913",
-"2119817320810057827"
+"2119817320810057827",
+"2122190421745147912",
+"2122031475365482509"
 ],
 "devops": [
 "2119778263249670161",
