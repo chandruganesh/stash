@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-17",
+"updated": "2026-12-15",
 "shelves": {
 "agents": {
 "name": "AI Agents & Harness Engineering",
@@ -94,6 +94,3823 @@
 },
 "items": [
 {
+"id": "2132688459630579800",
+"u": "SaurabhDub28465/status/2132688459630579800",
+"h": "@SaurabhDub28465",
+"d": "2026-12-15",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "sysdesign",
+"ty": "post",
+"ti": "API design roadmap",
+"su": "A topic tree from HTTP fundamentals and the request lifecycle to REST architecture and API design principles.",
+"ln": [],
+"m": 4,
+"mx": 1
+},
+{
+"id": "2132657552836173960",
+"u": "sauryalogs/status/2132657552836173960",
+"h": "@sauryalogs",
+"d": "2026-12-15",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "image",
+"ti": "Game theory: six everyday games",
+"su": "An image series on six game-theory situations that come up in daily life.",
+"ln": [],
+"im": "media/HZi4u1WaEAADrqG.jpg",
+"m": 4,
+"mx": 1
+},
+{
+"id": "2132653577738866926",
+"u": "dt_victor/status/2132653577738866926",
+"h": "@dt_victor",
+"d": "2026-12-15",
+"a": "2026-12-15",
+"s": "b",
+"sh": "claude",
+"ty": "post",
+"ti": "Passing a Claude certification: study path and exam format",
+"su": "Studied only with Anthropic's Skilljar courses (about 12 hours) plus online practice tests. The exam has 53 questions in 2 hours. Post is in Portuguese.",
+"ln": [],
+"m": 1,
+"mx": 1
+},
+{
+"id": "2132642574750175600",
+"u": "future_shichang/status/2132642574750175600",
+"h": "@future_shichang",
+"d": "2026-12-15",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "outreach",
+"ty": "site",
+"ti": "Free People API: find and enrich contacts (findpeople.so)",
+"su": "Quotes the launch of a free API that lets an agent search people and find emails and LinkedIn profiles.",
+"ln": [
+[
+"findpeople.so",
+"https://findpeople.so"
+]
+],
+"im": "amplify_video_thumb/2132543705533829120/img/gTu3omo3vWA5NT8H.jpg",
+"v": 1,
+"m": 5,
+"mx": 1,
+"g": "findpeople-api"
+},
+{
+"id": "2132561762931360129",
+"u": "Jasperli0122/status/2132561762931360129",
+"h": "@Jasperli0122",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "b",
+"sh": "outreach",
+"ty": "site",
+"ti": "findpeople.so: free lead, email and LinkedIn lookup",
+"su": "Another share of the Free People API, listing its uses for finding leads, emails and profiles.",
+"ln": [
+[
+"findpeople.so",
+"https://findpeople.so"
+]
+],
+"im": "amplify_video_thumb/2132543705533829120/img/gTu3omo3vWA5NT8H.jpg",
+"v": 1,
+"m": 3,
+"mx": 1,
+"g": "findpeople-api"
+},
+{
+"id": "2132550156088496159",
+"u": "joaomellod/status/2132550156088496159",
+"h": "@joaomellod",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "b",
+"sh": "claude",
+"ty": "post",
+"ti": "Claude certification practice tests: CertSafari recommendation",
+"su": "A short reply recommending the practice tests on the CertSafari site for exam prep. Post is in Portuguese.",
+"ln": [],
+"m": 1,
+"mx": 1
+},
+{
+"id": "2132534213522149429",
+"u": "claudeai/status/2132534213522149429",
+"h": "@claudeai",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "b",
+"sh": "claude",
+"ty": "video",
+"ti": "Claude can build phone Home Screen widgets (44 s)",
+"su": "Official demo: describe a widget, such as meeting notes or a scoreboard, and Claude builds it. In beta on iOS and Android, and it can pull from connected apps.",
+"ln": [],
+"im": "media/HZhJMW5W0AAMiv2.jpg",
+"v": 1,
+"m": 1
+},
+{
+"id": "2132527446549569862",
+"u": "_adityaa21/status/2132527446549569862",
+"h": "@_adityaa21",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "article",
+"ti": "Neuroplasticity article (second share)",
+"su": "A reaction clip that quotes the same article on repetition and who you become.",
+"ln": [
+[
+"X Article: Neuroplasticity",
+"https://x.com/i/article/2085741176825536512"
+]
+],
+"im": "media/HPNFdXPWAAAvk5O.jpg",
+"v": 1,
+"m": 12,
+"mx": 1,
+"g": "neuroplasticity-alexei"
+},
+{
+"id": "2132515438156517533",
+"u": "arsh_goyal/status/2132515438156517533",
+"h": "@arsh_goyal",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "jobs",
+"ty": "post",
+"ti": "20 AI and deep-tech startups hiring (Bangalore, SF, London)",
+"su": "A list with one-line descriptions and locations, including Sarvam AI, smallest.ai, Composio, Dodo Payments, Emergent, Liquid AI and Reflection AI.",
+"ln": [],
+"m": 4,
+"mx": 1
+},
+{
+"id": "2132510592632332586",
+"u": "charureadss/status/2132510592632332586",
+"h": "@charureadss",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "image",
+"ti": "Rewiring your brain: image notes",
+"su": "Four images on changing habits and thought patterns.",
+"ln": [],
+"im": "media/HZgzEy6aQAAbaOU.jpg",
+"m": 3,
+"mx": 1
+},
+{
+"id": "2132497692970598434",
+"u": "huxlab/status/2132497692970598434",
+"h": "@huxlab",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "video",
+"ti": "SpaceXAI engineer course on GrokBot: from one agent to loops, graphs and verification (56 min)",
+"su": "An end-to-end session on putting GrokBot to work, moving from a single agent to loops, graphs, multi-agent collaboration, verification and agent-friendly architecture. Post is in Chinese.",
+"ln": [],
+"im": "amplify_video_thumb/2132494578322448384/img/i6ALekdnXvh6V2cK.jpg",
+"v": 1,
+"m": 56
+},
+{
+"id": "2132490810079826285",
+"u": "theprasad_/status/2132490810079826285",
+"h": "@theprasad_",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "image",
+"ti": "First-principles thinking for problems in work and life",
+"su": "An image series on breaking a problem down to its basics and reasoning up from there.",
+"ln": [],
+"im": "media/HZeeQIea4AA13Jm.jpg",
+"m": 5,
+"mx": 1
+},
+{
+"id": "2132484184262299854",
+"u": "0xAzelf/status/2132484184262299854",
+"h": "@0xAzelf",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "b",
+"sh": "agents",
+"ty": "video",
+"ti": "Anthropic engineer on agents that prompt themselves (33 min)",
+"su": "Argues for building a system that prompts itself rather than hand-prompting the model. The quoted article covers harness engineering and the files that make the difference.",
+"ln": [
+[
+"X Article: Harness Engineering, $9 vs $200",
+"https://x.com/i/article/2127359754771025920"
+]
+],
+"im": "amplify_video_thumb/2132483179755741184/img/EIxTUGSkgGFVYvth.jpg",
+"v": 1,
+"m": 33,
+"g": "anthropic-loops"
+},
+{
+"id": "2132483907165815121",
+"u": "ottomktdigital/status/2132483907165815121",
+"h": "@ottomktdigital",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "claude",
+"ty": "post",
+"ti": "Claude Certified Developer: free official courses and prep material",
+"su": "Points to Anthropic's free learning resources, documentation and certification preparation for developers. Post is in Portuguese.",
+"ln": [
+[
+"Quoted post by @ZabihullahAtal",
+"https://x.com/i/status/2132164092613755241"
+]
+],
+"m": 5,
+"mx": 1
+},
+{
+"id": "2132462813482533010",
+"u": "fanxing001_btc/status/2132462813482533010",
+"h": "@fanxing001_btc",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "thread",
+"ti": "Five free courses for becoming an AI or forward deployed engineer",
+"su": "An ordered path: Karpathy's Zero to Hero, Stanford CS336, The Modern Software Developer, CMU's agents course and Anthropic's academy. Post is in Chinese.",
+"ln": [
+[
+"karpathy.ai/zero-to-hero",
+"https://karpathy.ai/zero-to-hero.html"
+],
+[
+"cs336.stanford.edu",
+"https://cs336.stanford.edu"
+],
+[
+"themodernsoftware.dev",
+"https://themodernsoftware.dev"
+],
+[
+"cmu-agents.com",
+"https://cmu-agents.com"
+],
+[
+"academy.claude.com",
+"https://academy.claude.com"
+]
+],
+"m": 8,
+"mx": 1
+},
+{
+"id": "2132415299966095673",
+"u": "shipranotes/status/2132415299966095673",
+"h": "@shipranotes",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "image",
+"ti": "33 mental models as visual cheat sheets, part 2 (21-33)",
+"su": "The remaining visual cheat sheets in the same series.",
+"ln": [],
+"im": "media/HZevP8_awAAGE_b.jpg",
+"m": 8,
+"mx": 1
+},
+{
+"id": "2132409016655474915",
+"u": "navyapper/status/2132409016655474915",
+"h": "@navyapper",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "article",
+"ti": "Dan Koe: for people who feel lost in their 20s",
+"su": "Recommends an article on building a direction when stable careers and single profitable skills can no longer be assumed.",
+"ln": [
+[
+"X Article by Dan Koe",
+"https://x.com/i/article/2132157682358644736"
+]
+],
+"im": "media/HZbyRopagAAP0wr.jpg",
+"m": 15,
+"mx": 1,
+"g": "koe-lost-in-20s"
+},
+{
+"id": "2132395665502376101",
+"u": "AtharvaXDevs/status/2132395665502376101",
+"h": "@AtharvaXDevs",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "b",
+"sh": "security",
+"ty": "image",
+"ti": "Networking fundamentals video: IP, NAT, VLANs (23 min)",
+"su": "Recommends a 22-minute networking video. A reply also links a Go runtime visualizer.",
+"ln": [
+[
+"gofunc.xyz: Go runtime visualizer",
+"https://gofunc.xyz"
+]
+],
+"im": "media/HZfKf2BaEAALkms.png",
+"m": 23
+},
+{
+"id": "2132359169478910216",
+"u": "iiamjeph/status/2132359169478910216",
+"h": "@iiamjeph",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "b",
+"sh": "claude",
+"ty": "link",
+"ti": "OpenAI Codex for open-source maintainers: application form",
+"su": "OpenAI's application form for its Codex for open source programme; the post says it includes six months of free access.",
+"ln": [
+[
+"openai.com/form/codex-for-oss",
+"https://openai.com/form/codex-for-oss/"
+]
+],
+"m": 5,
+"mx": 1
+},
+{
+"id": "2132347350785896943",
+"u": "shipranotes/status/2132347350785896943",
+"h": "@shipranotes",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "image",
+"ti": "33 mental models as visual cheat sheets, part 1 (1-20)",
+"su": "One visual per concept, including game theory, incentives, first principles, second-order thinking and systems thinking.",
+"ln": [],
+"im": "media/HZcVdkeakAAeCoU.jpg",
+"m": 12,
+"mx": 1
+},
+{
+"id": "2132336036772782184",
+"u": "digiii/status/2132336036772782184",
+"h": "@digiii",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "article",
+"ti": "Essay on enjoying work and staying optimistic",
+"su": "A reaction clip quoting the author's motivational article. Light on practical detail.",
+"ln": [
+[
+"X Article by @digiii",
+"https://x.com/i/article/2028732012765356033"
+]
+],
+"im": "media/HCeE_WFXUAASKDP.jpg",
+"v": 1,
+"m": 6,
+"mx": 1,
+"lo": 1
+},
+{
+"id": "2132331152421917043",
+"u": "abhijitWebDev/status/2132331152421917043",
+"h": "@abhijitWebDev",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "dsa",
+"ty": "post",
+"ti": "Java study log, day 8: method overloading",
+"su": "Notes on how Java picks between methods that share a name based on their parameter lists.",
+"ln": [],
+"im": "media/HZeP2Eka4AE9CUf.jpg",
+"m": 3,
+"mx": 1
+},
+{
+"id": "2132214273338228872",
+"u": "gregisenberg/status/2132214273338228872",
+"h": "@gregisenberg",
+"d": "2026-12-13",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "article",
+"ti": "Greg Isenberg: learning anything with AI agents",
+"su": "An article on using Claude, ChatGPT, Gemini and Grok agents as a system for learning a subject in depth.",
+"ln": [
+[
+"X Article by Greg Isenberg",
+"https://x.com/i/article/2132198460350734337"
+]
+],
+"im": "media/HZcomNoWwAAWHZ-.jpg",
+"m": 10,
+"mx": 1
+},
+{
+"id": "2132203402209759607",
+"u": "ThisathKR/status/2132203402209759607",
+"h": "@ThisathKR",
+"d": "2026-12-13",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "outreach",
+"ty": "article",
+"ti": "A content system using Grok Bot and Claude",
+"su": "Quotes an article on running a system of AI agents that produces posts, which the author says reaches 500K+ monthly views.",
+"ln": [
+[
+"X Article: Grok Bot + Claude content system",
+"https://x.com/i/article/2130288443347607552"
+]
+],
+"im": "media/HZZ-9QyaIAA_T82.jpg",
+"v": 1,
+"m": 10,
+"mx": 1
+},
+{
+"id": "2132187131913425359",
+"u": "_adityaa21/status/2132187131913425359",
+"h": "@_adityaa21",
+"d": "2026-12-13",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "article",
+"ti": "Dan Koe: lost in your 20s (second share)",
+"su": "A reaction clip that quotes the same Dan Koe article.",
+"ln": [
+[
+"X Article by Dan Koe",
+"https://x.com/i/article/2132157682358644736"
+]
+],
+"im": "media/HZbyRopagAAP0wr.jpg",
+"v": 1,
+"m": 15,
+"mx": 1,
+"g": "koe-lost-in-20s"
+},
+{
+"id": "2132187013113868793",
+"u": "Realvibes_fr/status/2132187013113868793",
+"h": "@Realvibes_fr",
+"d": "2026-12-13",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "image",
+"ti": "Systems thinking: an image guide",
+"su": "Shares BookNote's image series on applying systems thinking.",
+"ln": [
+[
+"Original post by @BookNoteApp",
+"https://x.com/i/status/2132106701067411949"
+]
+],
+"im": "media/HZbDr1xWAAAZAHb.jpg",
+"m": 6,
+"mx": 1
+},
+{
+"id": "2132179248236679329",
+"u": "gkcs_/status/2132179248236679329",
+"h": "@gkcs_",
+"d": "2026-12-13",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "video",
+"ti": "AI papers for software engineers: short walkthrough (6 min)",
+"su": "A reading list with commentary, including mixture-of-experts, subword tokenization, knowledge distillation and chain-of-thought.",
+"ln": [
+[
+"arXiv: Outrageously Large Neural Networks",
+"https://arxiv.org/abs/1701.06538"
+],
+[
+"arXiv: Subword tokenization",
+"https://arxiv.org/abs/1508.07909"
+],
+[
+"arXiv: Distilling the Knowledge in a Neural Network",
+"https://arxiv.org/abs/1503.02531"
+],
+[
+"arXiv: Chain of Thought",
+"https://arxiv.org/abs/2201.11903"
+]
+],
+"im": "amplify_video_thumb/2132176495628152832/img/VLH89kJXSGAGtgIN.jpg",
+"v": 1,
+"m": 6
+},
+{
+"id": "2132177004699234665",
+"u": "thegreeeeat/status/2132177004699234665",
+"h": "@thegreeeeat",
+"d": "2026-12-13",
+"a": "2026-12-15",
+"s": "b",
+"sh": "career",
+"ty": "article",
+"ti": "Essay: not spending 2027 as the same person",
+"su": "An essay on how people adapt to their circumstances and how to choose a change deliberately.",
+"ln": [
+[
+"X Article: Don't Waste 2027 Being The Same Person",
+"https://x.com/i/article/2132175305276301312"
+]
+],
+"im": "media/HZcDiOTagAAeDMZ.jpg",
+"m": 10,
+"mx": 1
+},
+{
+"id": "2132160817512751474",
+"u": "Harry_The_Nerd/status/2132160817512751474",
+"h": "@Harry_The_Nerd",
+"d": "2026-12-13",
+"a": "2026-12-15",
+"s": "b",
+"sh": "interview",
+"ty": "site",
+"ti": "Logicle: a daily interview game for developers",
+"su": "A year-in-review post that links Logicle, a daily interview game, and the author's writing site.",
+"ln": [
+[
+"logicle-app.fly.dev",
+"https://logicle-app.fly.dev"
+],
+[
+"vidya-bodha.com",
+"https://vidya-bodha.com"
+]
+],
+"im": "media/HZb09dzbEAAo3h9.jpg",
+"m": 10,
+"mx": 1
+},
+{
+"id": "2132131955793920087",
+"u": "divyansh_1729/status/2132131955793920087",
+"h": "@divyansh_1729",
+"d": "2026-12-13",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "article",
+"ti": "The Principles of Learning Faster",
+"su": "Quotes an article on why consuming more information is not the same as learning, and what to do instead.",
+"ln": [
+[
+"X Article: The Principles of Learning Faster",
+"https://x.com/i/article/2094050058735857664"
+]
+],
+"im": "media/HQ-Xup0XkAAQ4nT.jpg",
+"m": 10,
+"mx": 1,
+"g": "learning-faster-hades"
+},
+{
+"id": "2132105411507761570",
+"u": "prathamgrv/status/2132105411507761570",
+"h": "@prathamgrv",
+"d": "2026-12-13",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "interview",
+"ty": "site",
+"ti": "ML coding questions, including implementing a transformer",
+"su": "A practice site of machine-learning coding problems.",
+"ln": [
+[
+"mlcodingquestions.com",
+"https://mlcodingquestions.com"
+]
+],
+"m": 60,
+"mx": 1
+},
+{
+"id": "2132100819810189443",
+"u": "DotComParker/status/2132100819810189443",
+"h": "@DotComParker",
+"d": "2026-12-13",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "article",
+"ti": "A 90-day plan for changing habits, focus and identity",
+"su": "An article laying out a free 90-day personal plan.",
+"ln": [
+[
+"X Article: 90-day plan",
+"https://x.com/i/article/2131782838152564736"
+]
+],
+"im": "media/HZWeeilbwAAFgOH.jpg",
+"m": 12,
+"mx": 1
+},
+{
+"id": "2132083362068394320",
+"u": "ishrratumar/status/2132083362068394320",
+"h": "@ishrratumar",
+"d": "2026-12-13",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "dsa",
+"ty": "image",
+"ti": "Rust basics with real-life examples",
+"su": "A set of images explaining core Rust ideas through everyday comparisons.",
+"ln": [],
+"im": "media/HZaM8noWAAACE7E.jpg",
+"m": 8,
+"mx": 1
+},
+{
+"id": "2132076906342494224",
+"u": "pallavishekhar_/status/2132076906342494224",
+"h": "@pallavishekhar_",
+"d": "2026-12-13",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "repo",
+"ti": "LLM inference engineering roadmap",
+"su": "A step-by-step topic map: transformers, prefill vs decode, KV cache, latency metrics, bottleneck analysis, GPU hardware and the software stack, with a companion repo.",
+"ln": [
+[
+"GitHub: amitshekhariitbhu/llm-inference-engineering",
+"https://github.com/amitshekhariitbhu/llm-inference-engineering"
+]
+],
+"m": 30,
+"mx": 1
+},
+{
+"id": "2131927081634185622",
+"u": "growthhub_/status/2131927081634185622",
+"h": "@growthhub_",
+"d": "2026-12-13",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "image",
+"ti": "Game theory applied to everyday decisions",
+"su": "An 11-image guide to using game theory.",
+"ln": [],
+"im": "media/HZXlydoWgAAE9GP.jpg",
+"m": 7,
+"mx": 1
+},
+{
+"id": "2131865530713673733",
+"u": "MindBranches/status/2131865530713673733",
+"h": "@MindBranches",
+"d": "2026-12-12",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "outreach",
+"ty": "image",
+"ti": "\"How to articulate yourself intelligently\": visual summary",
+"su": "A light and dark one-page summary of Dan Koe's article on expressing ideas clearly.",
+"ln": [
+[
+"X Article by Dan Koe",
+"https://x.com/i/article/2009007768444014592"
+]
+],
+"im": "media/HZXoZpNWMAASNs3.jpg",
+"m": 5,
+"mx": 1
+},
+{
+"id": "2131833629202673731",
+"u": "0xHvdes/status/2131833629202673731",
+"h": "@0xHvdes",
+"d": "2026-12-12",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "image",
+"ti": "7 rules for learning a skill faster",
+"su": "Seven image cards summarising the author's article on the principles of learning.",
+"ln": [
+[
+"X Article: The Principles of Learning Faster",
+"https://x.com/i/article/2094050058735857664"
+]
+],
+"im": "media/HZXJRM3XMAAhd0O.jpg",
+"m": 8,
+"mx": 1,
+"g": "learning-faster-hades"
+},
+{
+"id": "2131799171032293633",
+"u": "richtosho/status/2131799171032293633",
+"h": "@richtosho",
+"d": "2026-12-12",
+"a": "2026-12-15",
+"s": "b",
+"sh": "jobs",
+"ty": "link",
+"ti": "Remote jobs directory: 250 worldwide and emerging-market roles (PDF)",
+"su": "A 22-page PDF of remote roles with application links, covering engineering, data, design, support, sales and project management.",
+"ln": [
+[
+"Google Drive: Remote Jobs Directory (PDF)",
+"https://drive.google.com/file/d/111qQ2Nmw898ivKqkHcIc2MuwtDBdLnOK/view"
+],
+[
+"opportunitiesbase.com",
+"https://opportunitiesbase.com"
+]
+],
+"m": 20,
+"mx": 1
+},
+{
+"id": "2131770744778752066",
+"u": "devops_nk/status/2131770744778752066",
+"h": "@devops_nk",
+"d": "2026-12-12",
+"a": "2026-12-15",
+"s": "b",
+"sh": "interview",
+"ty": "video",
+"ti": "Abhishek Veeramalla's interview preparation advice (82 s)",
+"su": "A short clip with one piece of advice on preparing for interviews.",
+"ln": [],
+"im": "amplify_video_thumb/2131770613308194816/img/nnTMpxgWK9j9KkiR.jpg",
+"v": 1,
+"m": 1
+},
+{
+"id": "2131744817504018730",
+"u": "surajmaurya_m/status/2131744817504018730",
+"h": "@surajmaurya_m",
+"d": "2026-12-12",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "article",
+"ti": "Neuroplasticity: how repetition shapes habits and willpower",
+"su": "Recommends an article on retraining habits through repetition, and suggests discussing it with ChatGPT.",
+"ln": [
+[
+"X Article: Neuroplasticity",
+"https://x.com/i/article/2085741176825536512"
+]
+],
+"im": "media/HPNFdXPWAAAvk5O.jpg",
+"m": 12,
+"mx": 1,
+"g": "neuroplasticity-alexei"
+},
+{
+"id": "2131699477794934847",
+"u": "MaoShiLao/status/2131699477794934847",
+"h": "@MaoShiLao",
+"d": "2026-12-12",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "article",
+"ti": "Katelyn Lesse: the new set of problems for engineers to solve",
+"su": "Recommends an article on how software engineering work is changing and the problems behind multi-agent systems. Post is in Chinese.",
+"ln": [
+[
+"X Article by Katelyn Lesse",
+"https://x.com/i/article/2114537761030230016"
+]
+],
+"im": "media/HVhbzqcbMAAxo-n.png",
+"m": 12,
+"mx": 1
+},
+{
+"id": "2131639257207091384",
+"u": "DanniChenGTM/status/2131639257207091384",
+"h": "@DanniChenGTM",
+"d": "2026-12-12",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "product",
+"ty": "thread",
+"ti": "Positioning reading list, part 2",
+"su": "Four more readings: what customers want from products, category entry points in B2B, a well-known sales deck and a positioning playbook for AI products.",
+"ln": [
+[
+"library.hbs.edu: What customers want from your products",
+"https://www.library.hbs.edu/working-knowledge/what-customers-want-from-your-products"
+],
+[
+"business.linkedin.com: category entry points in B2B",
+"https://business.linkedin.com/marketing-solutions/b2b-institute/cep-in-b2b"
+],
+[
+"medium.com: The greatest sales deck",
+"https://medium.com/the-mission/the-greatest-sales-deck-ive-ever-seen-4f4ef3391ba0"
+],
+[
+"review.firstround.com: positioning playbook for AI products",
+"https://review.firstround.com/positioning-playbook-for-ai-products/"
+]
+],
+"m": 45,
+"mx": 1
+},
+{
+"id": "2131604726160728364",
+"u": "amitiitbhu/status/2131604726160728364",
+"h": "@amitiitbhu",
+"d": "2026-12-12",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "article",
+"ti": "How CUDA kernels work",
+"su": "Explains a CUDA kernel as a function run on the GPU by many threads at once, each finding and doing its own small part of the work.",
+"ln": [
+[
+"outcomeschool.com: How do CUDA Kernels work?",
+"https://outcomeschool.com/blog/how-do-cuda-kernels-work"
+]
+],
+"m": 10,
+"mx": 1
+},
+{
+"id": "2131536704658165814",
+"u": "dabit3/status/2131536704658165814",
+"h": "@dabit3",
+"d": "2026-12-11",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "jobs",
+"ty": "post",
+"ti": "Job-hunt advice: join strong engineers leaving fast-growing companies",
+"su": "Suggests finding talented people who leave successful companies early to start their own, and trying to work for them.",
+"ln": [],
+"m": 2,
+"mx": 1
+},
+{
+"id": "2131496499033022704",
+"u": "owengretzinger/status/2131496499033022704",
+"h": "@owengretzinger",
+"d": "2026-12-11",
+"a": "2026-12-15",
+"s": "b",
+"sh": "agents",
+"ty": "article",
+"ti": "Master prompt for simplifying a vibe-coded project",
+"su": "Quotes a long prompt that has the agent read your full prompt history for a project and rebuild it with much less complexity.",
+"ln": [
+[
+"X Article: the master prompt",
+"https://x.com/i/article/2130486839446556672"
+]
+],
+"m": 6,
+"mx": 1
+},
+{
+"id": "2131480306041672049",
+"u": "Raynerdtech/status/2131480306041672049",
+"h": "@Raynerdtech",
+"d": "2026-12-11",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "outreach",
+"ty": "article",
+"ti": "Social media growth guide using Claude",
+"su": "Quotes a full guide by Deniz Sancar on planning and producing short-form content with Claude, and suggests applying it to your own marketing.",
+"ln": [
+[
+"X Article by Deniz Sancar",
+"https://x.com/i/article/2131131930783440896"
+]
+],
+"im": "media/HZNRRARWMAErmbm.jpg",
+"m": 15,
+"mx": 1
+},
+{
+"id": "2131437863397105685",
+"u": "ishrratumar/status/2131437863397105685",
+"h": "@ishrratumar",
+"d": "2026-12-11",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "dsa",
+"ty": "article",
+"ti": "10 common Rust errors and how to fix them",
+"su": "Explains what ten frequent compiler errors mean and how to fix each one.",
+"ln": [
+[
+"X Article: 10 Common Rust Errors",
+"https://x.com/i/article/2129455507807322112"
+]
+],
+"im": "media/HY1cT3HagAAf355.jpg",
+"m": 10,
+"mx": 1
+},
+{
+"id": "2131425309778231354",
+"u": "53be14dc80af476/status/2131425309778231354",
+"h": "@53be14dc80af476",
+"d": "2026-12-11",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "post",
+"ti": "Topics worth studying: game theory, systems thinking, probability and more",
+"su": "A plain list of subjects for better thinking, with no linked resources.",
+"ln": [],
+"m": 1,
+"mx": 1,
+"lo": 1
+},
+{
+"id": "2131415191913124086",
+"u": "navyapper/status/2131415191913124086",
+"h": "@navyapper",
+"d": "2026-12-11",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "article",
+"ti": "How AI labs decide a model is ready to ship",
+"su": "An article on evals that draws on OpenAI and Anthropic write-ups to explain how labs choose to release models.",
+"ln": [
+[
+"X Article: how do AI labs decide a model is ready to ship?",
+"https://x.com/i/article/2129456716454719488"
+]
+],
+"im": "media/HZRNZAxasAAmynB.jpg",
+"m": 12,
+"mx": 1
+},
+{
+"id": "2131378216048931005",
+"u": "chddaniel/status/2131378216048931005",
+"h": "@chddaniel",
+"d": "2026-12-11",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "claude",
+"ty": "article",
+"ti": "How to set up Claude Duet",
+"su": "Quotes a guide to Claude's Duet feature and the setup mistakes to avoid.",
+"ln": [
+[
+"X Article: How to master Claude Duet",
+"https://x.com/i/article/2131330337661681665"
+]
+],
+"im": "media/HZQDDR-WIAAgMfW.jpg",
+"m": 10,
+"mx": 1
+},
+{
+"id": "2131370227313324387",
+"u": "Hi_Mrinal/status/2131370227313324387",
+"h": "@Hi_Mrinal",
+"d": "2026-12-11",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "outreach",
+"ty": "image",
+"ti": "Advice from senior engineers on writing technical deep dives",
+"su": "Screenshots of replies from experienced engineers on getting better at technical writing.",
+"ln": [],
+"im": "media/HZQl5jVawAAvaYn.jpg",
+"m": 4,
+"mx": 1
+},
+{
+"id": "2131363164378013792",
+"u": "pallavishekhar_/status/2131363164378013792",
+"h": "@pallavishekhar_",
+"d": "2026-12-11",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "article",
+"ti": "How SGLang works",
+"su": "Explains the SGLang serving framework and how RadixAttention reuses past work to serve many users quickly.",
+"ln": [
+[
+"outcomeschool.com: How does SGLang work?",
+"https://outcomeschool.com/blog/how-does-sglang-work"
+]
+],
+"m": 10,
+"mx": 1
+},
+{
+"id": "2131324543159378274",
+"u": "Hartdrawss/status/2131324543159378274",
+"h": "@Hartdrawss",
+"d": "2026-12-11",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "claude",
+"ty": "repo",
+"ti": "10 Claude Code skill repos",
+"su": "Skill collections for Claude Code, covering engineering workflows, UI/UX design, code graphs and diagrams.",
+"ln": [
+[
+"GitHub: mattpocock/skills",
+"https://github.com/mattpocock/skills"
+],
+[
+"GitHub: obra/superpowers",
+"https://github.com/obra/superpowers"
+],
+[
+"GitHub: anthropics/skills",
+"https://github.com/anthropics/skills"
+],
+[
+"GitHub: DietrichGebert/ponytail",
+"https://github.com/DietrichGebert/ponytail"
+],
+[
+"GitHub: nextlevelbuilder/ui-ux-pro-max-skill",
+"https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+],
+[
+"GitHub: Graphify-Labs/graphify",
+"https://github.com/Graphify-Labs/graphify"
+],
+[
+"GitHub: Leonxlnx/taste-skill",
+"https://github.com/Leonxlnx/taste-skill"
+],
+[
+"GitHub: addyosmani/agent-skills",
+"https://github.com/addyosmani/agent-skills"
+],
+[
+"GitHub: tt-a1i/archify",
+"https://github.com/tt-a1i/archify"
+],
+[
+"GitHub: ComposioHQ/awesome-claude-skills",
+"https://github.com/ComposioHQ/awesome-claude-skills"
+]
+],
+"m": 20,
+"mx": 1
+},
+{
+"id": "2131296018209857635",
+"u": "Gagansh03271516/status/2131296018209857635",
+"h": "@Gagansh03271516",
+"d": "2026-12-11",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "hardware",
+"ty": "video",
+"ti": "Chip design playlists: digital electronics, system design and FPGA",
+"su": "Three YouTube playlists: digital electronics by Janakiraman (IIT Madras), digital system design, and FPGA-based design.",
+"ln": [
+[
+"YouTube: Digital electronics",
+"https://youtube.com/playlist?list=PLUQpHm_JtukLYoZYPq9ofAfyb0gpjJr0v"
+],
+[
+"YouTube: Digital system design",
+"https://youtube.com/playlist?list=PLUQpHm_JtukLuPA_xJiEZWreKTD9jwgJl"
+],
+[
+"YouTube: FPGA-based design",
+"https://youtube.com/playlist?list=PL579fbjB-a0u7ilbp5173Ulm-RJelsHtR"
+]
+],
+"m": 600,
+"mx": 1
+},
+{
+"id": "2131292633238782138",
+"u": "panditdhamdhere/status/2131292633238782138",
+"h": "@panditdhamdhere",
+"d": "2026-12-11",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "dsa",
+"ty": "site",
+"ti": "Borrowed & Owned: a Rust learning site",
+"su": "A site for Rust developers, named after the language's ownership model.",
+"ln": [
+[
+"borrowed-and-owned.vercel.app",
+"https://borrowed-and-owned.vercel.app/"
+]
+],
+"m": 30,
+"mx": 1
+},
+{
+"id": "2131271936009543846",
+"u": "DanniChenGTM/status/2131271936009543846",
+"h": "@DanniChenGTM",
+"d": "2026-12-11",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "product",
+"ty": "thread",
+"ti": "Positioning reading list, part 1",
+"su": "Four readings on product positioning, including Al Ries's original articles and April Dunford's quickstart guide.",
+"ln": [
+[
+"ries.com: positioning articles",
+"https://ries.com/about/positioning-articles"
+],
+[
+"aprildunford.com: quickstart guide to positioning",
+"https://www.aprildunford.com/post/a-quickstart-guide-to-positioning"
+],
+[
+"medium.com: positioning article",
+"https://medium.com/p/4c59524d650d"
+],
+[
+"cmr.berkeley.edu: why innovative startups look generic",
+"https://cmr.berkeley.edu/2026/04/why-highly-innovative-startups-often-present-themselves-in-the-most-generic-ways/"
+]
+],
+"m": 45,
+"mx": 1
+},
+{
+"id": "2131240233891148233",
+"u": "GauravGoyalAI/status/2131240233891148233",
+"h": "@GauravGoyalAI",
+"d": "2026-12-11",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "post",
+"ti": "AI engineering topic order: tokenization to production deployment",
+"su": "A one-line learning sequence from tokenization and transformers through fine-tuning, quantization, vLLM, RAG, MCP, agents, evaluation and guardrails.",
+"ln": [],
+"m": 2,
+"mx": 1
+},
+{
+"id": "2131231237046227251",
+"u": "amitiitbhu/status/2131231237046227251",
+"h": "@amitiitbhu",
+"d": "2026-12-11",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "article",
+"ti": "How vLLM works",
+"su": "Explains why naive serving wastes GPU memory and how PagedAttention manages the KV cache to serve more users on the same GPU.",
+"ln": [
+[
+"outcomeschool.com: How does vLLM work?",
+"https://outcomeschool.com/blog/how-does-vllm-work"
+]
+],
+"m": 10,
+"mx": 1
+},
+{
+"id": "2131074806464622698",
+"u": "adxtyahq/status/2131074806464622698",
+"h": "@adxtyahq",
+"d": "2026-12-10",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "site",
+"ti": "LLM Dojo: AI engineering course and interview prep",
+"su": "A free AI engineering course with interview preparation.",
+"ln": [
+[
+"llmdojo.dev",
+"https://llmdojo.dev"
+]
+],
+"m": 60,
+"mx": 1
+},
+{
+"id": "2131071887161876668",
+"u": "aadityansha_06/status/2131071887161876668",
+"h": "@aadityansha_06",
+"d": "2026-12-10",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "interview",
+"ty": "site",
+"ti": "TrenTorch: open-source practice problems for ML, CUDA and inference",
+"su": "A free LeetCode-style site for machine learning, CUDA and inference problems.",
+"ln": [
+[
+"trentorch.com",
+"https://trentorch.com"
+]
+],
+"m": 60,
+"mx": 1
+},
+{
+"id": "2131033710032281642",
+"u": "AvinashSingh_20/status/2131033710032281642",
+"h": "@AvinashSingh_20",
+"d": "2026-12-10",
+"a": "2026-12-15",
+"s": "b",
+"sh": "claude",
+"ty": "site",
+"ti": "GeeksforGeeks: Build with Codex",
+"su": "A GeeksforGeeks programme page for working professionals on building with Codex.",
+"ln": [
+[
+"geeksforgeeks.org/build-with-codex",
+"https://www.geeksforgeeks.org/build-with-codex"
+]
+],
+"m": 10,
+"mx": 1
+},
+{
+"id": "2131016786544111888",
+"u": "A_S_K_0_3/status/2131016786544111888",
+"h": "@A_S_K_0_3",
+"d": "2026-12-10",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "image",
+"ti": "LoRA explained visually",
+"su": "An image series on how LoRA teaches a model a new skill without updating all of its weights.",
+"ln": [],
+"im": "media/HZLkeB8asAARuoY.jpg",
+"m": 5,
+"mx": 1
+},
+{
+"id": "2130908663556747430",
+"u": "wdymarnav/status/2130908663556747430",
+"h": "@wdymarnav",
+"d": "2026-12-10",
+"a": "2026-12-15",
+"s": "b",
+"sh": "jobs",
+"ty": "post",
+"ti": "SoEz Labs hiring for robotics data and RL environments",
+"su": "One early role at a lab working on robotics data and reinforcement-learning environments.",
+"ln": [
+[
+"Original hiring post",
+"https://x.com/i/status/2130902741191139537"
+]
+],
+"m": 1,
+"mx": 1
+},
+{
+"id": "2130642236664856861",
+"u": "OpeningsFirst/status/2130642236664856861",
+"h": "@OpeningsFirst",
+"d": "2026-12-09",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "jobs",
+"ty": "site",
+"ti": "OpeningsFirst: Chennai jobs from company career pages",
+"su": "One page of openings in Chennai collected from company sites; the post counts over 9,200.",
+"ln": [
+[
+"openingsfirst.com: Chennai",
+"https://openingsfirst.com/jobs/india/chennai"
+]
+],
+"m": 20,
+"mx": 1
+},
+{
+"id": "2130569534860149014",
+"u": "sarvagya_kul/status/2130569534860149014",
+"h": "@sarvagya_kul",
+"d": "2026-12-09",
+"a": "2026-12-15",
+"s": "b",
+"sh": "jobs",
+"ty": "site",
+"ti": "Three job-search sites: hidden jobs, remote jobs and cold emails",
+"su": "HiringRightNow for unlisted roles, WhoIsHiringRemote for remote jobs and ColdEmailFounders for founder outreach.",
+"ln": [
+[
+"hiringrightnow.com",
+"https://hiringrightnow.com"
+],
+[
+"whoishiringremote.com",
+"https://whoishiringremote.com"
+],
+[
+"coldemailfounders.com",
+"https://coldemailfounders.com"
+]
+],
+"m": 15,
+"mx": 1
+},
+{
+"id": "2130403663437049996",
+"u": "heman10x/status/2130403663437049996",
+"h": "@heman10x",
+"d": "2026-12-08",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "article",
+"ti": "vLLM and SGLang from 0 to 1",
+"su": "Follows one request through vLLM, SGLang and TensorRT-LLM: virtual memory for GPUs, prefix trees, compiled runtimes, multimodal caches and production concerns.",
+"ln": [
+[
+"X Article: vLLM & SGLang 0 to 1",
+"https://x.com/i/article/2130390503439151104"
+]
+],
+"im": "media/HZCyr4VbEAARqwh.png",
+"m": 20,
+"mx": 1
+},
+{
+"id": "2130293821527531884",
+"u": "Arnesh_24/status/2130293821527531884",
+"h": "@Arnesh_24",
+"d": "2026-12-08",
+"a": "2026-12-15",
+"s": "b",
+"sh": "interview",
+"ty": "site",
+"ti": "ML coding practice: mlcode.tech and deep-ml.com",
+"su": "Two practice sites for machine-learning coding problems.",
+"ln": [
+[
+"mlcode.tech",
+"https://mlcode.tech/"
+],
+[
+"deep-ml.com",
+"https://deep-ml.com"
+]
+],
+"m": 60,
+"mx": 1
+},
+{
+"id": "2130263627332497790",
+"u": "suraj_sharma14/status/2130263627332497790",
+"h": "@suraj_sharma14",
+"d": "2026-12-08",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "thread",
+"ti": "Inference engineering roadmap, stage by stage (December version)",
+"su": "Starts with systems foundations and GPU architecture: C++ or Rust for inference, Linux internals, memory hierarchy, CUDA and tensor cores, and HBM bandwidth.",
+"ln": [],
+"m": 5,
+"mx": 1,
+"g": "suraj-inference-roadmap"
+},
+{
+"id": "2130166524833067121",
+"u": "kmeanskaran/status/2130166524833067121",
+"h": "@kmeanskaran",
+"d": "2026-12-08",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "product",
+"ty": "repo",
+"ti": "Portfolio project: stock forecasting with an LSTM and an agent pipeline",
+"su": "One production-style project credited with several offers: an LSTM price forecast with agents that generate a stock report.",
+"ln": [
+[
+"GitHub: karan842/stock-agent-ops",
+"https://github.com/karan842/stock-agent-ops"
+]
+],
+"im": "media/HCbU-doagAAJ4HN.jpg",
+"m": 20,
+"mx": 1
+},
+{
+"id": "2129906943552880872",
+"u": "Hi_Mrinal/status/2129906943552880872",
+"h": "@Hi_Mrinal",
+"d": "2026-12-07",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "sysdesign",
+"ty": "thread",
+"ti": "Distributed systems: MIT 6.824 lectures plus the DSLabs project",
+"su": "Recommends the MIT 6.824 (Spring 2020) lecture playlist, then the University of Washington's DSLabs, where you build a Redis-like distributed store.",
+"ln": [
+[
+"GitHub: emichael/dslabs",
+"https://github.com/emichael/dslabs"
+]
+],
+"im": "media/HY3eXJJb0AAX0LL.png",
+"m": 5,
+"mx": 1
+},
+{
+"id": "2129569075064144267",
+"u": "AvaLin88/status/2129569075064144267",
+"h": "@AvaLin88",
+"d": "2026-12-06",
+"a": "2026-12-15",
+"s": "b",
+"sh": "career",
+"ty": "article",
+"ti": "Dan Koe's one-day life reset, applied with an AI assistant (Chinese)",
+"su": "Suggests giving the article link to ChatGPT, Claude or Gemini and asking how to apply it to a specific goal.",
+"ln": [
+[
+"X Article: How to fix your entire life in 1 day",
+"https://x.com/i/article/2010742786430021632"
+]
+],
+"im": "media/G-efypCbQAEEi8a.jpg",
+"m": 20,
+"mx": 1,
+"g": "koe-one-day-reset"
+},
+{
+"id": "2129473998551740783",
+"u": "Mohiniuni/status/2129473998551740783",
+"h": "@Mohiniuni",
+"d": "2026-12-06",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "jobs",
+"ty": "thread",
+"ti": "HiringRightNow walkthrough: matching startups from your LinkedIn profile",
+"su": "A five-step test of a site that reads your LinkedIn profile, suggests startups and drafts founder emails. Verify openings and review each email before sending.",
+"ln": [
+[
+"hiringrightnow.com",
+"https://hiringrightnow.com"
+]
+],
+"m": 5,
+"mx": 1
+},
+{
+"id": "2129447808185049442",
+"u": "arpitkath/status/2129447808185049442",
+"h": "@arpitkath",
+"d": "2026-12-06",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "site",
+"ti": "AgenticPrep: hands-on agent development practice",
+"su": "A site for learning AI engineering and agent development by doing.",
+"ln": [
+[
+"agenticprep.io",
+"https://agenticprep.io"
+]
+],
+"m": 30,
+"mx": 1
+},
+{
+"id": "2129376525414027534",
+"u": "ddakbbam1/status/2129376525414027534",
+"h": "@ddakbbam1",
+"d": "2026-12-06",
+"a": "2026-12-15",
+"s": "b",
+"sh": "career",
+"ty": "article",
+"ti": "Dan Koe's one-day life reset: a prompt for applying it (Korean)",
+"su": "Offers a prompt that asks an AI which parts of the article fit you and to pick three things to do now.",
+"ln": [
+[
+"X Article: How to fix your entire life in 1 day",
+"https://x.com/i/article/2010742786430021632"
+]
+],
+"im": "media/G-efypCbQAEEi8a.jpg",
+"m": 20,
+"mx": 1,
+"g": "koe-one-day-reset"
+},
+{
+"id": "2129256662951407735",
+"u": "avinxshKD/status/2129256662951407735",
+"h": "@avinxshKD",
+"d": "2026-12-05",
+"a": "2026-12-15",
+"s": "b",
+"sh": "interview",
+"ty": "thread",
+"ti": "Concepts to know for AI engineering roles in 2026: MCP, A2A and more",
+"su": "A checklist of topics with sub-points, starting with the Model Context Protocol and the Agent2Agent protocol.",
+"ln": [],
+"m": 4,
+"mx": 1
+},
+{
+"id": "2129245299919200620",
+"u": "ishrratumar/status/2129245299919200620",
+"h": "@ishrratumar",
+"d": "2026-12-05",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "dsa",
+"ty": "article",
+"ti": "Rust in three ideas",
+"su": "An article arguing that most of Rust's difficulty comes from three ideas that work differently from other languages.",
+"ln": [
+[
+"X Article: Rust Isn't Hard. It's 3 Ideas.",
+"https://x.com/i/article/2129176195736408064"
+]
+],
+"im": "media/HYxfkiIawAAJeHI.jpg",
+"m": 10,
+"mx": 1
+},
+{
+"id": "2129111168086323206",
+"u": "Ninosauraus/status/2129111168086323206",
+"h": "@Ninosauraus",
+"d": "2026-12-05",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "outreach",
+"ty": "site",
+"ti": "Monid recruiter lookup: a second recommendation",
+"su": "Shares the same tool for finding which recruiter to cold-email for a role.",
+"ln": [
+[
+"monid.ai: job search",
+"https://monid.ai/lp/job-search"
+]
+],
+"m": 2,
+"mx": 1,
+"g": "monid-recruiter-lookup"
+},
+{
+"id": "2129100644418265437",
+"u": "alaymanguy/status/2129100644418265437",
+"h": "@alaymanguy",
+"d": "2026-12-05",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "outreach",
+"ty": "site",
+"ti": "Monid: finding the recruiter behind a job posting",
+"su": "A tool that lets an AI agent look up who is hiring for a LinkedIn posting and their work email. Paid per search after a small free credit.",
+"ln": [
+[
+"monid.ai: job search",
+"https://monid.ai/lp/job-search"
+]
+],
+"m": 5,
+"mx": 1,
+"g": "monid-recruiter-lookup"
+},
+{
+"id": "2129095290397577401",
+"u": "UPing123zzz/status/2129095290397577401",
+"h": "@UPing123zzz",
+"d": "2026-12-05",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "interview",
+"ty": "repo",
+"ti": "AI engineering interview questions as a self-assessment checklist (Chinese)",
+"su": "Recommends using the same 14-area question bank as a checklist of skills rather than rote interview prep.",
+"ln": [
+[
+"GitHub: amitshekhariitbhu/ai-engineering-interview-questions",
+"https://github.com/amitshekhariitbhu/ai-engineering-interview-questions"
+]
+],
+"m": 4,
+"mx": 1,
+"g": "ai-eng-interview-repo"
+},
+{
+"id": "2129055183850393913",
+"u": "0xPrajwal_/status/2129055183850393913",
+"h": "@0xPrajwal_",
+"d": "2026-12-05",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "dsa",
+"ty": "post",
+"ti": "What to build with Rust for AI: Candle, Burn, Rig, LanceDB",
+"su": "Maps Rust libraries to AI uses, such as Candle for ML engineering, Burn for deep learning, Rig for agents and LanceDB for vector search.",
+"ln": [],
+"m": 2,
+"mx": 1
+},
+{
+"id": "2128974805349417283",
+"u": "karmakarthik/status/2128974805349417283",
+"h": "@karmakarthik",
+"d": "2026-12-04",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "jobs",
+"ty": "post",
+"ti": "Applying to companies that recently raised money",
+"su": "Suggests targeting newly funded companies because they need people and tend to hire faster.",
+"ln": [
+[
+"Quoted hiring post",
+"https://x.com/i/status/2128702781800452278"
+]
+],
+"m": 2,
+"mx": 1
+},
+{
+"id": "2128963051047231919",
+"u": "BoboLinNotes/status/2128963051047231919",
+"h": "@BoboLinNotes",
+"d": "2026-12-04",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "post",
+"ti": "Getting started with GPUs on a single card",
+"su": "Suggests running small Qwen models on an RTX 4080 or 5080, trying vLLM and SGLang, testing concurrency and doing basic distillation.",
+"ln": [],
+"m": 3,
+"mx": 1
+},
+{
+"id": "2128947017796010344",
+"u": "komalpreet2809/status/2128947017796010344",
+"h": "@komalpreet2809",
+"d": "2026-12-04",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "jobs",
+"ty": "post",
+"ti": "Seven AI and ML openings: Nielsen, AccuKnox, Karya, Mastra, Bolna, CrewAI, Rezifi",
+"su": "Direct application links shared by a job seeker for AI/ML roles, several suited to freshers.",
+"ln": [
+[
+"Nielsen: AI/ML Data Scientist I",
+"https://jobs.smartrecruiters.com/TheNielsenCompany/3743990017122296-ai-ml-data-scientist-i"
+],
+[
+"AccuKnox: AI/ML Trainee",
+"https://accuknox.zohorecruit.in/jobs/Careers/88774000022186712/AI-ML-Trainee"
+],
+[
+"Karya",
+"https://job-boards.greenhouse.io/karya/jobs/5469564008"
+],
+[
+"Mastra",
+"https://jobs.ashbyhq.com/Mastra/531a3fe8-556f-4b83-bee7-20374f67f980"
+],
+[
+"Bolna AI",
+"https://jobs.ashbyhq.com/bolna/131e206f-3fd9-4905-9f4c-c3fdc4c32cc9"
+],
+[
+"CrewAI",
+"https://apply.workable.com/crewai/j/4ECF2B97E3/"
+],
+[
+"Rezifi: Fresher AI Engineer",
+"https://rezifi.com/careers/fresher-ai-engineer"
+]
+],
+"m": 15,
+"mx": 1
+},
+{
+"id": "2128874468734910956",
+"u": "NidhiZala2307/status/2128874468734910956",
+"h": "@NidhiZala2307",
+"d": "2026-12-04",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "devops",
+"ty": "thread",
+"ti": "CKAD series: free places to practise",
+"su": "Recommends the CKAD-exercises repo and Killercoda's browser-based clusters after finishing a course.",
+"ln": [
+[
+"GitHub: dgkanatsios/CKAD-exercises",
+"https://github.com/dgkanatsios/CKAD-exercises"
+],
+[
+"killercoda.com/ckad",
+"https://killercoda.com/ckad"
+]
+],
+"m": 60,
+"mx": 1
+},
+{
+"id": "2128864616696656144",
+"u": "vineetwts/status/2128864616696656144",
+"h": "@vineetwts",
+"d": "2026-12-04",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "site",
+"ti": "AI engineer study page by Vineet",
+"su": "A personal study page for AI engineers.",
+"ln": [
+[
+"vineet.pro/s/ai-engineer-study",
+"https://vineet.pro/s/ai-engineer-study"
+]
+],
+"m": 20,
+"mx": 1
+},
+{
+"id": "2128843219521978684",
+"u": "ATechAjay/status/2128843219521978684",
+"h": "@ATechAjay",
+"d": "2026-12-04",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "ui",
+"ty": "site",
+"ti": "Roundup of widely shared developer and job sites",
+"su": "A list including JellyKit, Underpaid, AlternativeTo, Stanford CS329Z, HiringRightNow and AI Engineering From Scratch.",
+"ln": [
+[
+"jellykit.site",
+"https://jellykit.site"
+],
+[
+"underpaid.cv",
+"https://underpaid.cv"
+],
+[
+"alternativeto.net",
+"https://alternativeto.net"
+],
+[
+"watched.earth",
+"https://watched.earth"
+],
+[
+"cs329z.stanford.edu",
+"https://cs329z.stanford.edu"
+],
+[
+"alttab.live",
+"https://alttab.live"
+],
+[
+"hiringrightnow.com",
+"https://hiringrightnow.com"
+],
+[
+"grokbotguide.dev",
+"https://grokbotguide.dev"
+],
+[
+"aiengineeringfromscratch.com",
+"https://aiengineeringfromscratch.com"
+],
+[
+"claudeagents.co: job-hunt agents",
+"https://claudeagents.co/job-hunt-agents"
+]
+],
+"im": "media/HYsrjN-acAAh9mi.png",
+"m": 15,
+"mx": 1
+},
+{
+"id": "2128822445071360059",
+"u": "AvinashSingh_20/status/2128822445071360059",
+"h": "@AvinashSingh_20",
+"d": "2026-12-04",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "jobs",
+"ty": "sheet",
+"ti": "India hiring companies: HR contact list",
+"su": "A Google Sheet of HR contacts at companies hiring in India.",
+"ln": [
+[
+"Google Sheets: India_Hiring_Companies_HR_Contact_List",
+"https://docs.google.com/spreadsheets/d/1FaYd1S39wtg7JmD4nYpVVT095tIceFI9pHPshr8vCvM/edit?gid=0#gid=0"
+]
+],
+"m": 15,
+"mx": 1
+},
+{
+"id": "2128807529400733911",
+"u": "say_lee_x/status/2128807529400733911",
+"h": "@say_lee_x",
+"d": "2026-12-04",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "image",
+"ti": "Starting CUDA: Programming Massively Parallel Processors (4th edition)",
+"su": "A book recommendation paired with writing hands-on kernels on a free GPU.",
+"ln": [],
+"im": "media/HYsKIadagAAVoSR.jpg",
+"m": 2,
+"mx": 1
+},
+{
+"id": "2128789837079785939",
+"u": "prayansh7777/status/2128789837079785939",
+"h": "@prayansh7777",
+"d": "2026-12-04",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "outreach",
+"ty": "video",
+"ti": "Example video pitch for a forward deployed engineer internship (2 min)",
+"su": "Opens with three concrete points: a browser racing game with 300+ players, shipped AI agents and customer-facing work.",
+"ln": [
+[
+"revracers.com",
+"https://revracers.com"
+]
+],
+"im": "amplify_video_thumb/2128763504270405632/img/TUe8pAoLXH8_9VSU.jpg",
+"v": 1,
+"m": 2
+},
+{
+"id": "2128782264414724337",
+"u": "PauloNoggy/status/2128782264414724337",
+"h": "@PauloNoggy",
+"d": "2026-12-04",
+"a": "2026-12-15",
+"s": "l",
+"sh": "outreach",
+"ty": "video",
+"ti": "Unusual steps one candidate took to land a tech job (3 min)",
+"su": "Quotes a video in which Avni Barman describes the uncomfortable things she did to get a senior-paying tech role.",
+"ln": [
+[
+"Original post by @avnibarman",
+"https://x.com/i/status/2128532073124422107"
+]
+],
+"im": "amplify_video_thumb/2128531816114241536/img/E9fQiCbKGf8KZs11.jpg",
+"v": 1,
+"m": 3
+},
+{
+"id": "2128766619312931064",
+"u": "amitiitbhu/status/2128766619312931064",
+"h": "@amitiitbhu",
+"d": "2026-12-04",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "interview",
+"ty": "repo",
+"ti": "AI engineering interview questions and answers (14 areas)",
+"su": "A repo covering LLM fundamentals, RAG, agents, fine-tuning, vector databases, AI system design, LLMOps, evaluation, safety and behavioural questions.",
+"ln": [
+[
+"GitHub: amitshekhariitbhu/ai-engineering-interview-questions",
+"https://github.com/amitshekhariitbhu/ai-engineering-interview-questions"
+]
+],
+"m": 60,
+"mx": 1,
+"g": "ai-eng-interview-repo"
+},
+{
+"id": "2128766084769890403",
+"u": "TusharSoni014/status/2128766084769890403",
+"h": "@TusharSoni014",
+"d": "2026-12-04",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "outreach",
+"ty": "video",
+"ti": "Finding an email from a LinkedIn profile with Lazee (34 s)",
+"su": "A short demo of an email lookup that checks a database and common address patterns. The linked extension also autofills job applications.",
+"ln": [
+[
+"lazee.dev",
+"https://lazee.dev"
+]
+],
+"im": "amplify_video_thumb/2128765855261667328/img/lUO9TmMD6J-gX4t7.jpg",
+"v": 1,
+"m": 1
+},
+{
+"id": "2128721962478493881",
+"u": "NamanyayG/status/2128721962478493881",
+"h": "@NamanyayG",
+"d": "2026-12-04",
+"a": "2026-12-15",
+"s": "l",
+"sh": "outreach",
+"ty": "image",
+"ti": "Example of a strong cold email for a job",
+"su": "Annotated reasons it works: a clear subject line, a quick summary of value, and evidence of time spent understanding the product.",
+"ln": [],
+"im": "media/HYqGfqKbkAAgg9d.jpg",
+"m": 3,
+"mx": 1
+},
+{
+"id": "2128617858578157980",
+"u": "Napolis_7/status/2128617858578157980",
+"h": "@Napolis_7",
+"d": "2026-12-03",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "image",
+"ti": "AI engineer's course picks: Hugging Face, LangChain and Karpathy",
+"su": "Recommends the Hugging Face LLM and Agents courses, LangGraph agents by LangChain and Karpathy's YouTube series, alongside practical projects.",
+"ln": [],
+"im": "media/HYpeqBsbMAA1QzP.jpg",
+"m": 2,
+"mx": 1
+},
+{
+"id": "2128595523787431957",
+"u": "poteto/status/2128595523787431957",
+"h": "@poteto",
+"d": "2026-12-03",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "post",
+"ti": "Prompt: replace agent instructions with code, types, lints and tests",
+"su": "A prompt that audits agent-facing text such as AGENTS.md, skills and rules, converts as much as possible into executable checks, then tests which text actually matters.",
+"ln": [],
+"m": 2,
+"mx": 1
+},
+{
+"id": "2128508665837818247",
+"u": "maanas_tyagi/status/2128508665837818247",
+"h": "@maanas_tyagi",
+"d": "2026-12-03",
+"a": "2026-12-15",
+"s": "b",
+"sh": "llm",
+"ty": "article",
+"ti": "Inside an inference engine: notes on nano-vLLM",
+"su": "Notes that explain LLM inference by walking through the small nano-vLLM codebase.",
+"ln": [
+[
+"junupark.xyz: mlsys-notes",
+"https://junupark.xyz/mlsys-notes/notes-inference-engine-inside-nano-vllm.html"
+]
+],
+"m": 25,
+"mx": 1
+},
+{
+"id": "2128495702988980683",
+"u": "adityathakurgg/status/2128495702988980683",
+"h": "@adityathakurgg",
+"d": "2026-12-03",
+"a": "2026-12-15",
+"s": "b",
+"sh": "jobs",
+"ty": "post",
+"ti": "The talent AI founders want to hire right now",
+"su": "Quotes a post on the profile many AI founders are struggling to find, with an open invitation to get in touch.",
+"ln": [
+[
+"Quoted post by @nitprashant",
+"https://x.com/i/status/2128484488389034274"
+]
+],
+"im": "media/HYnlWoTaMAAsNa1.jpg",
+"m": 3,
+"mx": 1
+},
+{
+"id": "2128112839328149851",
+"u": "say_lee_x/status/2128112839328149851",
+"h": "@say_lee_x",
+"d": "2026-12-02",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "site",
+"ti": "Distributed ML Systems (DistML): free online course",
+"su": "Covers running LLMs across many GPUs: NVLink and RDMA communication, data/tensor/expert/context/pipeline parallelism, and overlapping communication with compute.",
+"ln": [
+[
+"uccl-project.github.io/distml",
+"https://uccl-project.github.io/distml/"
+]
+],
+"im": "media/HYiS9HRbAAAmzS2.jpg",
+"m": 120,
+"mx": 1,
+"g": "distml-course"
+},
+{
+"id": "2128034173868974496",
+"u": "AvinashSingh_20/status/2128034173868974496",
+"h": "@AvinashSingh_20",
+"d": "2026-12-02",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "jobs",
+"ty": "sheet",
+"ti": "20+ startup, founder, remote-job and visa-sponsorship databases",
+"su": "An index of Google Sheets covering Bengaluru and London startups, funded and remote-friendly companies, founder contacts and visa sponsors in the US, Europe and the UK.",
+"ln": [
+[
+"Google Sheets: Bengaluru YC startups",
+"https://docs.google.com/spreadsheets/d/1wvJbo00qvozPO5xAa_3noHcgeh5VYjOxlVwzm6BJ7YM/edit"
+],
+[
+"Google Sheets: Bengaluru AI startups 2026",
+"https://docs.google.com/spreadsheets/d/1kfq6VXTRGLlH-PBgmyHoBO-CP5UBOfBX1SXWyuRi9Yc/edit"
+],
+[
+"Google Sheets: London tech startups",
+"https://docs.google.com/spreadsheets/d/1GvapDbVGtfKpwOhXUQcTq0rzBWgmLqEoFjwnfnUr4hc/edit"
+],
+[
+"Google Sheets: India remote startups",
+"https://docs.google.com/spreadsheets/d/1MEyLhVPCGrT0dIZ4MVyaWQIYjBjoN0NP/edit"
+],
+[
+"Google Sheets: Indian robotics startups",
+"https://docs.google.com/spreadsheets/d/17N8A1pRDgj8Zgj-vYsPT0qlQ6yDdePE_/edit"
+],
+[
+"Google Sheets: Top 200 funded startups",
+"https://docs.google.com/spreadsheets/d/19B4dJvK9zaxI2QfQfQQ5vTUDuuuBTgP45CjYMBZE_r8/edit"
+],
+[
+"Google Sheets: 1,500+ recently funded startups",
+"https://docs.google.com/spreadsheets/d/1w11kuIGWOVATOad5acQqVWSzELF25xCyP6j3yoBiEUc/edit"
+],
+[
+"Google Sheets: 109 indie startups with verified MRR",
+"https://docs.google.com/spreadsheets/d/15rN5zrGYNKpYsVPhISuL1_SYhlyOsKN65WFScx2rTys/edit"
+],
+[
+"Google Sheets: 100+ founder emails",
+"https://docs.google.com/spreadsheets/d/1ZSqNzD7Gre18LGQhsEzOy8gX4gUAj5-Z7zW2QvnXacs/edit"
+],
+[
+"Google Sheets: Recently launched founders",
+"https://docs.google.com/spreadsheets/d/13Jg3H1GUj-nkqdSksCjhgRCffnkJkYxksyZAkfHt7D8/edit"
+],
+[
+"Google Sheets: TrustMRR founder contacts",
+"https://docs.google.com/spreadsheets/d/1WgpCK_uuGDevBG2GcEwA9GlQPI_C13VnER9871DVmO0/edit"
+],
+[
+"Google Sheets: Agentic AI startups",
+"https://docs.google.com/spreadsheets/d/1bKhTcXbG3cdi6vdIHnZsAYj6Wq6vIwVO/edit"
+],
+[
+"Google Sheets: Top 100 AI startups",
+"https://docs.google.com/spreadsheets/d/1TLJSlNxCbwRNxy14Toe1PYwbCTY7h0CNHeer9J0VRzE/edit"
+],
+[
+"Google Sheets: 900+ startups hiring remotely",
+"https://docs.google.com/spreadsheets/d/1F76IAJ9661keW37wFZqutIXOQf1vBJNx/edit"
+],
+[
+"Google Sheets: Bangalore job seekers kit",
+"https://docs.google.com/spreadsheets/d/1SjoRRRozqtEdts1aaI4ShJz9483-ezwc/edit"
+],
+[
+"Google Sheets: 1750+ talent acquisition contacts",
+"https://docs.google.com/spreadsheets/d/1VJD3DZk3c31WqKq_olB0ZsF_nhUKRyLd2jNEXnoCyE0/edit"
+],
+[
+"Google Sheets: Global visa sponsorship",
+"https://docs.google.com/spreadsheets/d/1XIQlzncaI9QdOIhjJ6BQOzqHLbRWzdll/edit"
+],
+[
+"Google Sheets: US visa sponsors",
+"https://docs.google.com/spreadsheets/d/13Q8-g51jan_e2ISx-yAFkXU2uW0SNR7G-TeoNYxPIBs/edit"
+],
+[
+"Google Sheets: European visa sponsors",
+"https://docs.google.com/spreadsheets/d/1JlPItD6i94w7F6E4E18kn1H_VhfVW5erI8jorQ6QGz4/edit"
+]
+],
+"m": 30,
+"mx": 1
+},
+{
+"id": "2128015507068735562",
+"u": "vineerpasam/status/2128015507068735562",
+"h": "@vineerpasam",
+"d": "2026-12-02",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "interview",
+"ty": "image",
+"ti": "What gets AI engineers hired, from a Codex team interviewer",
+"su": "Four images summarising what an OpenAI Codex engineer looks for, and what gets candidates skipped, after hundreds of interviews.",
+"ln": [],
+"im": "media/HYg6rrAakAAc1fJ.jpg",
+"m": 4,
+"mx": 1
+},
+{
+"id": "2127954592394842385",
+"u": "shivangsharmaa/status/2127954592394842385",
+"h": "@shivangsharmaa",
+"d": "2026-12-02",
+"a": "2026-12-15",
+"s": "b",
+"sh": "jobs",
+"ty": "post",
+"ti": "Genpact hiring AI engineers: referral offer",
+"su": "Looking for people who build with LLMs, RAG and agents; send a resume by DM for a referral.",
+"ln": [],
+"im": "media/HYgDZv-agAAR0Hl.jpg",
+"m": 1,
+"mx": 1
+},
+{
+"id": "2127917487052534186",
+"u": "nkimmer_17/status/2127917487052534186",
+"h": "@nkimmer_17",
+"d": "2026-12-02",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "post",
+"ti": "An LLM inference engine built from scratch, one optimization per commit",
+"su": "Quotes an engineer who built an inference engine to see where vLLM and SGLang get their speed, recording each optimization in its own git commit.",
+"ln": [
+[
+"Original post by @GuyOnWifi",
+"https://x.com/i/status/2127794447152795796"
+]
+],
+"im": "media/HYduwipWwAAw_PF.jpg",
+"m": 10,
+"mx": 1
+},
+{
+"id": "2127696729877442865",
+"u": "DailyDoseOfDS_/status/2127696729877442865",
+"h": "@DailyDoseOfDS_",
+"d": "2026-12-01",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "interview",
+"ty": "video",
+"ti": "Interview question: why KV cache eviction may not free GPU memory",
+"su": "Asks why VRAM stays flat on vLLM after evicting 90% of cached tokens. The quoted article explains KV caching clearly.",
+"ln": [
+[
+"X Article: KV Caching in LLMs",
+"https://x.com/i/article/2034896077460316163"
+]
+],
+"im": "amplify_video_thumb/2127696711665831936/img/5tSTLQba0viJz2kh.jpg",
+"v": 1,
+"m": 8,
+"mx": 1
+},
+{
+"id": "2127568905874911547",
+"u": "maarcoofdezz/status/2127568905874911547",
+"h": "@maarcoofdezz",
+"d": "2026-12-01",
+"a": "2026-12-15",
+"s": "b",
+"sh": "ui",
+"ty": "site",
+"ti": "JellyKit: site recommended for students",
+"su": "A short Spanish recommendation of the JellyKit site for university students.",
+"ln": [
+[
+"jellykit.site",
+"https://jellykit.site"
+]
+],
+"m": 5,
+"mx": 1
+},
+{
+"id": "2127538363137749121",
+"u": "n0tisma/status/2127538363137749121",
+"h": "@n0tisma",
+"d": "2026-11-30",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "claude",
+"ty": "repo",
+"ti": "Anthropic's courses on GitHub",
+"su": "Anthropic's official educational courses as a public repository. Post is in Spanish; the courses are in English.",
+"ln": [
+[
+"GitHub: anthropics/courses",
+"https://github.com/anthropics/courses"
+]
+],
+"m": 60,
+"mx": 1
+},
+{
+"id": "2127526058228609498",
+"u": "softlenssz/status/2127526058228609498",
+"h": "@softlenssz",
+"d": "2026-11-30",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "video",
+"ti": "Lauren Tan: building a self-merging agent team from scratch (64 min)",
+"su": "Five steps: let agents run and check the app, move deterministic work into a CLI, turn mistakes into lint rules, connect GrokBot to Slack and Linear, then use verifier agents to fuzz and merge PRs.",
+"ln": [
+[
+"X Article: onboarding playbook for Grok Bots",
+"https://x.com/i/article/2123355777003855872"
+]
+],
+"im": "amplify_video_thumb/2127525170705526784/img/z4ZKx4tMURx-6iCW.jpg",
+"v": 1,
+"m": 64,
+"g": "lauren-tan-64min"
+},
+{
+"id": "2127494827604578364",
+"u": "zhzHNN/status/2127494827604578364",
+"h": "@zhzHNN",
+"d": "2026-11-30",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "post",
+"ti": "DistML course announcement: communication-first LLM systems",
+"su": "Shares the launch post by Yang Zhou for the free Distributed ML Systems course, focused on how GPUs talk to each other in LLM workloads.",
+"ln": [
+[
+"uccl-project.github.io/distml",
+"https://uccl-project.github.io/distml/"
+],
+[
+"Launch post by @yangzhouy",
+"https://x.com/i/status/2127484755746902284"
+]
+],
+"im": "media/HYZPdn7bYAAxq8m.png",
+"m": 3,
+"mx": 1,
+"g": "distml-course"
+},
+{
+"id": "2127449172932509915",
+"u": "AYi_AInotes/status/2127449172932509915",
+"h": "@AYi_AInotes",
+"d": "2026-11-30",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "article",
+"ti": "Dan Koe: How to fix your entire life in 1 day (Chinese intro)",
+"su": "Recommends setting aside a day to read the article and work through its exercises on procrastination and direction.",
+"ln": [
+[
+"X Article: How to fix your entire life in 1 day",
+"https://x.com/i/article/2010742786430021632"
+]
+],
+"im": "media/G-efypCbQAEEi8a.jpg",
+"v": 1,
+"m": 20,
+"mx": 1,
+"g": "koe-one-day-reset"
+},
+{
+"id": "2127410267289964553",
+"u": "slayrsays/status/2127410267289964553",
+"h": "@slayrsays",
+"d": "2026-11-30",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "video",
+"ti": "Lauren Tan on letting agents merge their own PRs (64 min)",
+"su": "A long conversation on why reading every line an agent writes is a trust problem, and how to get to agents that merge on their own. The quoted article is a beginner-to-team guide to Grok Bot.",
+"ln": [
+[
+"X Article: Grok Bot, the ultimate guide",
+"https://x.com/i/article/2119765899368382464"
+]
+],
+"im": "amplify_video_thumb/2127405128755916800/img/i6-gLJB5WTT5phH4.jpg",
+"v": 1,
+"m": 64,
+"g": "lauren-tan-64min"
+},
+{
+"id": "2127368964112294264",
+"u": "avinxshKD/status/2127368964112294264",
+"h": "@avinxshKD",
+"d": "2026-11-30",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "security",
+"ty": "image",
+"ti": "Computer networks livestream series: Ethernet, TCP/IP, DNS",
+"su": "Recommends the Tokyo Hacker Girls Ch. [Compsci] networking streams, each about two hours long.",
+"ln": [],
+"im": "media/HYXuyxMagAAHMU_.jpg",
+"m": 2,
+"mx": 1
+},
+{
+"id": "2127358278917292434",
+"u": "say_lee_x/status/2127358278917292434",
+"h": "@say_lee_x",
+"d": "2026-11-30",
+"a": "2026-12-15",
+"s": "b",
+"sh": "llm",
+"ty": "thread",
+"ti": "Beginner foundation list for LLM inference: 3Blue1Brown and Karpathy",
+"su": "The videos one engineer used before moving into inference: 3Blue1Brown's neural network and transformer chapters, then Karpathy's intro to LLMs, micrograd, makemore and Let's build GPT.",
+"ln": [],
+"m": 3,
+"mx": 1
+},
+{
+"id": "2127343613634052475",
+"u": "theadityasurana/status/2127343613634052475",
+"h": "@theadityasurana",
+"d": "2026-11-30",
+"a": "2026-12-15",
+"s": "b",
+"sh": "jobs",
+"ty": "sheet",
+"ti": "400+ Bangalore startups hiring, with apply links",
+"su": "A Google Sheet of Bengaluru jobs grouped by domain.",
+"ln": [
+[
+"Google Sheets: Bengaluru jobs by domain",
+"https://docs.google.com/spreadsheets/d/182mCYN2zibLJToZ3fDRYc-Ki0dFesZ0jD0EBHlsFzpk/edit?gid=0#gid=0"
+]
+],
+"m": 20,
+"mx": 1
+},
+{
+"id": "2127075102995222853",
+"u": "devnarware/status/2127075102995222853",
+"h": "@devnarware",
+"d": "2026-11-29",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "ui",
+"ty": "site",
+"ti": "Personal website inspiration: nikhilsheoran.com",
+"su": "A personal site highlighted for its design.",
+"ln": [
+[
+"nikhilsheoran.com",
+"https://nikhilsheoran.com"
+]
+],
+"im": "media/HYTjbjsaoAAs0QU.jpg",
+"m": 5,
+"mx": 1
+},
+{
+"id": "2127043161952530496",
+"u": "chwapnil/status/2127043161952530496",
+"h": "@chwapnil",
+"d": "2026-11-29",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "claude",
+"ty": "video",
+"ti": "Learning technical topics by hand with Claude voice mode (63 s)",
+"su": "Shows a study setup: working through inference engineering by hand while talking to Claude in voice mode, with an editor alongside.",
+"ln": [],
+"im": "amplify_video_thumb/2127043115253112832/img/UA0bptSmM9mEf4hV.jpg",
+"v": 1,
+"m": 1
+},
+{
+"id": "2127040105651036598",
+"u": "0xSoural/status/2127040105651036598",
+"h": "@0xSoural",
+"d": "2026-11-29",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "video",
+"ti": "Lauren Tan on bots that manage other bots (54 min)",
+"su": "How she handed project management to a lead bot that delegates to and corrects a group of engineer bots.",
+"ln": [
+[
+"X Article: Grok Bot, the ultimate guide",
+"https://x.com/i/article/2119765899368382464"
+]
+],
+"im": "amplify_video_thumb/2127035692123348992/img/sn74XmXg4NuLAs7C.jpg",
+"v": 1,
+"m": 54
+},
+{
+"id": "2127034246703600065",
+"u": "devops_nk/status/2127034246703600065",
+"h": "@devops_nk",
+"d": "2026-11-29",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "interview",
+"ty": "video",
+"ti": "Researching real DevOps interview experiences with ChatGPT and AIsaOne (2 min)",
+"su": "Shows a tool that searches interview experiences on Reddit, LinkedIn and Medium and links to the original posts.",
+"ln": [],
+"im": "media/HYS-XYFa0AAmQid.jpg",
+"v": 1,
+"m": 2
+},
+{
+"id": "2126985520647676144",
+"u": "jackedAJ/status/2126985520647676144",
+"h": "@jackedAJ",
+"d": "2026-11-29",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "claude",
+"ty": "video",
+"ti": "Prof. Prathosh A.P. on learning with first principles and Claude (36 s)",
+"su": "A short clip on learning any subject by combining first-principles thinking with Claude.",
+"ln": [],
+"im": "amplify_video_thumb/2126954495251034112/img/G1wPuNiFNS_evIKS.jpg",
+"v": 1,
+"m": 1
+},
+{
+"id": "2126982871542050835",
+"u": "Amitesh48256/status/2126982871542050835",
+"h": "@Amitesh48256",
+"d": "2026-11-29",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "product",
+"ty": "video",
+"ti": "Thinking from first principles while building a project (33 min)",
+"su": "A walkthrough of reasoning about a project from the basics rather than copying a tutorial.",
+"ln": [],
+"im": "amplify_video_thumb/2126981949097164800/img/J_OL1bMFSVZQ8oU4.jpg",
+"v": 1,
+"m": 33
+},
+{
+"id": "2126925600573293007",
+"u": "Samiksha2908/status/2126925600573293007",
+"h": "@Samiksha2908",
+"d": "2026-11-29",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "jobs",
+"ty": "video",
+"ti": "Getting a tech job from a tier-3 college: one engineer's path (5 min)",
+"su": "Covers picking a niche, using AI without losing your own understanding, and building in public, with a written guide.",
+"ln": [
+[
+"Notion: From Stuck to Shipped",
+"https://mighty-scraper-871.notion.site/From-Stuck-to-Shipped-426209376c898111912df3a16c71b607"
+]
+],
+"im": "amplify_video_thumb/2126919740040073216/img/sXVEGnQrybPSw1e3.jpg",
+"v": 1,
+"m": 5
+},
+{
+"id": "2126861105561800727",
+"u": "vineerpasam/status/2126861105561800727",
+"h": "@vineerpasam",
+"d": "2026-11-29",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "sysdesign",
+"ty": "image",
+"ti": "System design in 5 pages, part 2",
+"su": "Five one-page visual notes on system design. The quoted post has part 1.",
+"ln": [
+[
+"Part 1: system design in 5 pages",
+"https://x.com/i/status/2126650898353197156"
+]
+],
+"im": "media/HYQgzpkawAA0Q3y.jpg",
+"m": 10,
+"mx": 1
+},
+{
+"id": "2126715374599360628",
+"u": "beingamanFF/status/2126715374599360628",
+"h": "@beingamanFF",
+"d": "2026-11-28",
+"a": "2026-12-15",
+"s": "b",
+"sh": "jobs",
+"ty": "image",
+"ti": "Job-hunt method: reply early to \"we're hiring\" posts by email",
+"su": "Shares a write-up by someone with four offers: find hiring posts under a day old, then email the poster directly with a note under five lines.",
+"ln": [
+[
+"Original post by @sushiieye",
+"https://x.com/i/status/2126713326864597126"
+]
+],
+"im": "media/HYOaflTaIAATZFn.jpg",
+"m": 3,
+"mx": 1
+},
+{
+"id": "2126714029519618526",
+"u": "BharathShips/status/2126714029519618526",
+"h": "@BharathShips",
+"d": "2026-11-28",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "sysdesign",
+"ty": "image",
+"ti": "System design in 5 pages, part 1",
+"su": "Shares the first set of five one-page visual notes on system design.",
+"ln": [
+[
+"Original post by @vineerpasam",
+"https://x.com/i/status/2126650898353197156"
+]
+],
+"im": "media/HYNdk5AbgAAr8K5.jpg",
+"m": 10,
+"mx": 1
+},
+{
+"id": "2126710375156461901",
+"u": "Sownjuinho/status/2126710375156461901",
+"h": "@Sownjuinho",
+"d": "2026-11-28",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "video",
+"ti": "Addy Osmani workshop: agents that write code that doesn't break (42 min)",
+"su": "Builds the system in stages, from prompts to agent skills to a harness. The quoted article explains fixing an agent through its harness without changing the model.",
+"ln": [
+[
+"X Article: Harness Engineering",
+"https://x.com/i/article/2123519916913373184"
+]
+],
+"im": "amplify_video_thumb/2126703161989545985/img/d2aO2lskuAmwZ3cv.jpg",
+"v": 1,
+"m": 42,
+"g": "osmani-agent-workshop"
+},
+{
+"id": "2126707798025371955",
+"u": "0xWhitemon/status/2126707798025371955",
+"h": "@0xWhitemon",
+"d": "2026-11-28",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "video",
+"ti": "How Anthropic moved the Claude API from Python to Rust with Claude",
+"su": "Notes on the rewrite: about 70% less CPU per request, a first version in roughly a week, and the old API used as the test for the new one.",
+"ln": [
+[
+"X Article: Harness, Loop, Graph",
+"https://x.com/i/article/2119423551300145152"
+]
+],
+"im": "amplify_video_thumb/2126705555100094464/img/KzT-NHbdRRGEOGdl.jpg",
+"v": 1,
+"m": 3,
+"mx": 1
+},
+{
+"id": "2126696528983335114",
+"u": "tatavishnurao/status/2126696528983335114",
+"h": "@tatavishnurao",
+"d": "2026-11-28",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "post",
+"ti": "CUDA matrix-vector multiply (GEMV) explained from the basics",
+"su": "Walks through a GEMV kernel as one token passing through a linear layer, covering dot products and warps of 32 threads.",
+"ln": [],
+"im": "media/HYOK_FmaYAA4Iez.jpg",
+"m": 5,
+"mx": 1
+},
+{
+"id": "2126652412937306310",
+"u": "Av1dlive/status/2126652412937306310",
+"h": "@Av1dlive",
+"d": "2026-11-28",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "site",
+"ti": "The math behind LLMs",
+"su": "A single page that walks through the mathematics used in large language models.",
+"ln": [
+[
+"avidlive.ai/llm-math",
+"https://avidlive.ai/llm-math"
+]
+],
+"im": "media/HYNjGIRaMAE4Nqr.jpg",
+"m": 45,
+"mx": 1
+},
+{
+"id": "2126624642517410100",
+"u": "jackedAJ/status/2126624642517410100",
+"h": "@jackedAJ",
+"d": "2026-11-28",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "sysdesign",
+"ty": "video",
+"ti": "How to understand a complex open-source codebase (22 min)",
+"su": "A walkthrough of how to approach and read a large unfamiliar repository.",
+"ln": [],
+"im": "amplify_video_thumb/2126361521639034880/img/350bB2kpbhaAWsK0.jpg",
+"v": 1,
+"m": 22
+},
+{
+"id": "2126622897800368467",
+"u": "CyberRacheal/status/2126622897800368467",
+"h": "@CyberRacheal",
+"d": "2026-11-28",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "devops",
+"ty": "video",
+"ti": "Docker explained in 4 minutes",
+"su": "A short introduction to Docker.",
+"ln": [],
+"im": "amplify_video_thumb/2096214299060654081/img/s9fUxbdp3OpwiIgC.jpg",
+"v": 1,
+"m": 4
+},
+{
+"id": "2126342164468609337",
+"u": "0xWhitemon/status/2126342164468609337",
+"h": "@0xWhitemon",
+"d": "2026-11-27",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "video",
+"ti": "MCP code execution: cutting tool context from 150K to 2K tokens (6 parts)",
+"su": "Anthropic's approach where the agent writes code that calls tools: tools as files, loading on demand, filtering and looping in code, privacy masking, and saving working code as skills.",
+"ln": [
+[
+"X Article: Harness, Loop, Graph",
+"https://x.com/i/article/2119423551300145152"
+]
+],
+"im": "amplify_video_thumb/2126335853769191425/img/joVUtD0KEIdW_2g4.jpg",
+"v": 1,
+"m": 5,
+"mx": 1,
+"g": "mcp-code-execution"
+},
+{
+"id": "2126290681228640302",
+"u": "vineerpasam/status/2126290681228640302",
+"h": "@vineerpasam",
+"d": "2026-11-27",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "sysdesign",
+"ty": "repo",
+"ti": "System Design Primer (GitHub)",
+"su": "The widely used open-source guide to designing large-scale systems.",
+"ln": [
+[
+"GitHub: donnemartin/system-design-primer",
+"https://github.com/donnemartin/system-design-primer"
+]
+],
+"m": 120,
+"mx": 1
+},
+{
+"id": "2126060936788078798",
+"u": "hanakoxbt/status/2126060936788078798",
+"h": "@hanakoxbt",
+"d": "2026-11-26",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "article",
+"ti": "Loops and graphs: approving only the last step of agent work",
+"su": "A full course-style article on moving from checking every agent step to a loop that checks itself and a graph that routes the work.",
+"ln": [
+[
+"X Article: Loops and Graphs",
+"https://x.com/i/article/2091485629452304385"
+]
+],
+"im": "media/HQaNiAyXMAEIPNz.jpg",
+"v": 1,
+"m": 15,
+"mx": 1
+},
+{
+"id": "2125997024797503645",
+"u": "hey_similoluwa/status/2125997024797503645",
+"h": "@hey_similoluwa",
+"d": "2026-11-26",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "sysdesign",
+"ty": "video",
+"ti": "Gergely Orosz interview: Anthropic's Python-to-Rust API rewrite (111 min)",
+"su": "A long interview on how the API behind Claude was rewritten in Rust, why some teams dropped coding interviews, and why developers now build more internal tools.",
+"ln": [
+[
+"Original post by Gergely Orosz",
+"https://x.com/i/status/2125652569779249416"
+]
+],
+"im": "amplify_video_thumb/2125648600512307201/img/hC5WVUo5mUiB-_Zm.jpg",
+"v": 1,
+"m": 111
+},
+{
+"id": "2125992934978040150",
+"u": "0xkichiro/status/2125992934978040150",
+"h": "@0xkichiro",
+"d": "2026-11-26",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "video",
+"ti": "Karpathy lecture: prompts, agents, harness, loops and graphs (117 min)",
+"su": "A two-hour lecture in which he shares his screen and shows how he works with LLMs day to day. The quoted article covers the harness, loop and graph layers.",
+"ln": [
+[
+"X Article: Harness, Loop, Graph",
+"https://x.com/i/article/2119423551300145152"
+]
+],
+"im": "amplify_video_thumb/2125984516812521472/img/L_rkKRFDMrbpjZkV.jpg",
+"v": 1,
+"m": 117,
+"g": "karpathy-agents-2h"
+},
+{
+"id": "2125708332098891931",
+"u": "beamnxw/status/2125708332098891931",
+"h": "@beamnxw",
+"d": "2026-11-25",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "video",
+"ti": "Graph engineering: turning scattered files into a second brain for Claude",
+"su": "How to connect papers, project notes and meeting transcripts into a graph that Claude can use. Quotes a guide to the four-layer agent stack.",
+"ln": [
+[
+"X Article: The Four-Layer Agent Stack",
+"https://x.com/i/article/2119469016557187072"
+]
+],
+"im": "amplify_video_thumb/2125707882532339712/img/K86I0acId3jokFBC.jpg",
+"v": 1,
+"m": 6,
+"mx": 1
+},
+{
+"id": "2125697927821603080",
+"u": "hanakoxbt/status/2125697927821603080",
+"h": "@hanakoxbt",
+"d": "2026-11-25",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "video",
+"ti": "Harness engineering paper: agent = model + harness",
+"su": "Summary of a paper comparing Claude Code, Codex, Gemini CLI and other coding agents: what a harness is, the patterns they share and a checklist for building one. The quoted article covers hooks.",
+"ln": [
+[
+"X Article: Hooks, checks the agent can't skip",
+"https://x.com/i/article/2124419087090823168"
+]
+],
+"im": "amplify_video_thumb/2125665781283196928/img/1VvSFuplc4VN4Tj9.jpg",
+"v": 1,
+"m": 12,
+"mx": 1
+},
+{
+"id": "2125653978965016691",
+"u": "jess_weng18/status/2125653978965016691",
+"h": "@jess_weng18",
+"d": "2026-11-25",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "video",
+"ti": "A video game that teaches LangChain Deep Agents (30 min playthrough)",
+"su": "A playthrough of an open-source game that teaches LangChain's Deep Agents harness. You can run the game yourself from the repo.",
+"ln": [
+[
+"GitHub: JessWeng18/out-of-context",
+"https://github.com/JessWeng18/out-of-context"
+]
+],
+"im": "amplify_video_thumb/2125652955437416448/img/t-6mR2PQqS-Ihed9.jpg",
+"v": 1,
+"m": 30
+},
+{
+"id": "2125232024550256757",
+"u": "ratishtwts/status/2125232024550256757",
+"h": "@ratishtwts",
+"d": "2026-11-24",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "site",
+"ti": "Learning AI engineering in public: ratishfolio",
+"su": "A site of AI engineering notes published while the author learns.",
+"ln": [
+[
+"learn.ratishfolio.com",
+"https://learn.ratishfolio.com"
+]
+],
+"m": 30,
+"mx": 1
+},
+{
+"id": "2125231968195629225",
+"u": "livingdevops/status/2125231968195629225",
+"h": "@livingdevops",
+"d": "2026-11-24",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "interview",
+"ty": "thread",
+"ti": "Kubernetes troubleshooting questions to prepare for interviews",
+"su": "Scenario questions such as a node going NotReady in production or DNS resolution failing between pods.",
+"ln": [],
+"m": 4,
+"mx": 1
+},
+{
+"id": "2125199230210105586",
+"u": "piyushJha__/status/2125199230210105586",
+"h": "@piyushJha__",
+"d": "2026-11-24",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "interview",
+"ty": "video",
+"ti": "What it takes to be a forward deployed engineer, part 1 (6 min)",
+"su": "A short video on the forward deployed engineer role and the skills it needs.",
+"ln": [],
+"im": "amplify_video_thumb/2125197891899908096/img/kf8U9k5WOH70umZm.jpg",
+"v": 1,
+"m": 6
+},
+{
+"id": "2125175927659213154",
+"u": "devopscube/status/2125175927659213154",
+"h": "@devopscube",
+"d": "2026-11-24",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "devops",
+"ty": "article",
+"ti": "DevopsCube: free Kubernetes guides, from architecture to Argo CD",
+"su": "A linked list of hands-on guides covering cluster architecture, high availability, ingress, the Gateway API, Istio, security and logging.",
+"ln": [
+[
+"devopscube.com: Kubernetes tutorials",
+"https://devopscube.com/kubernetes-tutorials-beginners/"
+],
+[
+"devopscube.com: Kubernetes architecture",
+"https://devopscube.com/kubernetes-architecture-explained/"
+],
+[
+"devopscube.com: Ingress",
+"https://devopscube.com/kubernetes-ingress-tutorial/"
+],
+[
+"devopscube.com: Gateway API",
+"https://devopscube.com/kubernetes-gateway-api/"
+]
+],
+"im": "media/HX4kPgJXcAA_EIS.jpg",
+"m": 60,
+"mx": 1
+},
+{
+"id": "2125148493509763112",
+"u": "ishanxtwt/status/2125148493509763112",
+"h": "@ishanxtwt",
+"d": "2026-11-24",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "dsa",
+"ty": "site",
+"ti": "VisuAlgo: animated data structures and algorithms",
+"su": "Visualises common data structures and algorithms step by step.",
+"ln": [
+[
+"visualgo.net",
+"https://visualgo.net"
+]
+],
+"m": 30,
+"mx": 1
+},
+{
+"id": "2125147278117937210",
+"u": "AyushSarode07/status/2125147278117937210",
+"h": "@AyushSarode07",
+"d": "2026-11-24",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "sysdesign",
+"ty": "image",
+"ti": "Watching a real database concurrency PR review",
+"su": "Recommends a video in which a developer reviews a database concurrency pull request and talks through the trade-offs.",
+"ln": [],
+"im": "media/HX4KK7HakAAbdC1.jpg",
+"m": 2,
+"mx": 1
+},
+{
+"id": "2125119834698698992",
+"u": "aaduop18/status/2125119834698698992",
+"h": "@aaduop18",
+"d": "2026-11-24",
+"a": "2026-12-15",
+"s": "b",
+"sh": "dsa",
+"ty": "site",
+"ti": "Algo Lab: data structures and algorithms step by step",
+"su": "An interactive site that steps through data structures and algorithms.",
+"ln": [
+[
+"byte-sized-algorithms.vercel.app",
+"https://byte-sized-algorithms.vercel.app/"
+]
+],
+"m": 30,
+"mx": 1
+},
+{
+"id": "2125091936587726982",
+"u": "navyapper/status/2125091936587726982",
+"h": "@navyapper",
+"d": "2026-11-24",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "claude",
+"ty": "site",
+"ti": "Anthropic Skilljar: Claude forward deployed engineer path",
+"su": "A learning path from Anthropic's partner academy aimed at forward deployed engineers working with Claude.",
+"ln": [
+[
+"anthropic-partners.skilljar.com",
+"https://anthropic-partners.skilljar.com/path/claude-fde"
+]
+],
+"im": "media/HX3X2fWawAAtN0J.jpg",
+"m": 60,
+"mx": 1
+},
+{
+"id": "2125076453410689350",
+"u": "prateekjain/status/2125076453410689350",
+"h": "@prateekjain",
+"d": "2026-11-24",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "devops",
+"ty": "image",
+"ti": "Kubernetes networking in 10 terms",
+"su": "Groups ten terms by job, from the CNI plugin, Pod IP and MTU that put pods on the network to CoreDNS and Services that let pods find each other.",
+"ln": [],
+"im": "media/HX3JxaHWkAE5awC.jpg",
+"m": 4,
+"mx": 1
+},
+{
+"id": "2125057566619074587",
+"u": "twtayaan/status/2125057566619074587",
+"h": "@twtayaan",
+"d": "2026-11-24",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "devops",
+"ty": "site",
+"ti": "123 hands-on Kubernetes labs and a CKA mock exam",
+"su": "A free collection of Kubernetes labs with a mock exam for the Certified Kubernetes Administrator test.",
+"ln": [
+[
+"stephane-robert.info: Kubernetes",
+"https://www.stephane-robert.info/en/docs/conteneurs/orchestrateurs/kubernetes/"
+]
+],
+"im": "media/HX1hTYlbEAAFE_4.jpg",
+"m": 120,
+"mx": 1
+},
+{
+"id": "2124968904888041535",
+"u": "megha__joshi/status/2124968904888041535",
+"h": "@megha__joshi",
+"d": "2026-11-23",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "video",
+"ti": "alphaXiv: turning arXiv papers into 2-minute explainer videos",
+"su": "Quotes an alphaXiv demo in which a model turns any arXiv paper into a short animated explanation.",
+"ln": [
+[
+"Original post by @askalphaxiv",
+"https://x.com/i/status/2124901790193967187"
+]
+],
+"im": "amplify_video_thumb/2124808647087947776/img/fvt5gmsJSciJgUv8.jpg",
+"v": 1,
+"m": 2
+},
+{
+"id": "2124958576636489964",
+"u": "pavelsimo/status/2124958576636489964",
+"h": "@pavelsimo",
+"d": "2026-11-23",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "post",
+"ti": "CUDA for LLMs, day 26: host and device contexts",
+"su": "Study notes from chapter 1 of a CUDA for LLMs book on how the CPU host and GPU device split the work and the memory.",
+"ln": [],
+"im": "media/HX1dZ_yXsAADm8s.jpg",
+"m": 3,
+"mx": 1
+},
+{
+"id": "2124902293254594759",
+"u": "vineerpasam/status/2124902293254594759",
+"h": "@vineerpasam",
+"d": "2026-11-23",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "sysdesign",
+"ty": "site",
+"ti": "Bookshelf of books on computers, systems and AI",
+"su": "A browsable shelf of recommended engineering books.",
+"ln": [
+[
+"layoffsandhires.com/engineering",
+"https://layoffsandhires.com/engineering"
+]
+],
+"im": "amplify_video_thumb/2124901613664079872/img/Kzfk3A5DydtIop_R.jpg",
+"v": 1,
+"m": 5,
+"mx": 1
+},
+{
+"id": "2124869506057073070",
+"u": "angeldot_/status/2124869506057073070",
+"h": "@angeldot_",
+"d": "2026-11-23",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "video",
+"ti": "MCP code execution explained in Spanish: 98% fewer tokens",
+"su": "A Spanish summary of the same Anthropic technique: the agent writes code that calls the tools and only receives the result it needs.",
+"ln": [
+[
+"X Article: lesser-known Claude features (Spanish)",
+"https://x.com/i/article/2109278707240013824"
+]
+],
+"im": "amplify_video_thumb/2124869467129733120/img/jQNUhnLiq_fknm5i.jpg",
+"v": 1,
+"m": 4,
+"mx": 1,
+"g": "mcp-code-execution"
+},
+{
+"id": "2124861093533348235",
+"u": "Harry_The_Nerd/status/2124861093533348235",
+"h": "@Harry_The_Nerd",
+"d": "2026-11-23",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "devops",
+"ty": "article",
+"ti": "Kubernetes explained simply: complete guide (DevOps series, part 2)",
+"su": "Covers how a cluster works, pods, deployments, services, ingress, config and secrets, probes, autoscaling, debugging and a production checklist.",
+"ln": [
+[
+"X Article: Kubernetes, Explained Simply",
+"https://x.com/i/article/2124773035538624512"
+]
+],
+"im": "media/HXy2YOebMAAOJce.jpg",
+"m": 20,
+"mx": 1
+},
+{
+"id": "2124834095046050096",
+"u": "livingdevops/status/2124834095046050096",
+"h": "@livingdevops",
+"d": "2026-11-23",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "devops",
+"ty": "post",
+"ti": "How Kubernetes service discovery works",
+"su": "Explains what happens behind a service name, starting with the resolv.conf file the kubelet writes into each pod.",
+"ln": [],
+"im": "media/HXwtBmYbQAAjYDw.jpg",
+"m": 5,
+"mx": 1
+},
+{
+"id": "2124807532493562291",
+"u": "Hi_Mrinal/status/2124807532493562291",
+"h": "@Hi_Mrinal",
+"d": "2026-11-23",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "outreach",
+"ty": "image",
+"ti": "Cold-emailing senior engineers: what to ask",
+"su": "Suggests asking about the open-source projects they work on and for book recommendations, with real examples.",
+"ln": [
+[
+"Earlier post on cold email",
+"https://x.com/i/status/2123463715656020049"
+]
+],
+"im": "media/HXzU1i7boAAQUk2.jpg",
+"m": 3,
+"mx": 1
+},
+{
+"id": "2124507650666983841",
+"u": "_vmlops/status/2124507650666983841",
+"h": "@_vmlops",
+"d": "2026-11-22",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "site",
+"ti": "Claude Academy: Introduction to Evals (4 lessons, 1 hour)",
+"su": "Free course on testing AI outputs with real data, comparing models on accuracy and cost, improving prompts from failures and catching drift in production.",
+"ln": [
+[
+"academy.claude.com: Introduction to evals",
+"https://academy.claude.com/courses/introduction-to-evals"
+]
+],
+"im": "media/HXvDteSa4AAdkBl.jpg",
+"m": 60
+},
+{
+"id": "2124488314174816264",
+"u": "TechWithTimm/status/2124488314174816264",
+"h": "@TechWithTimm",
+"d": "2026-11-22",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "video",
+"ti": "Tech With Tim: fine-tuning your own LLM locally (41 min)",
+"su": "Covers LoRA vs QLoRA, fine-tuning vs RAG, hardware needs, generating a dataset and training with Unsloth Studio, then comparing and exporting the model.",
+"ln": [],
+"im": "amplify_video_thumb/2124487576900055040/img/dvi2fd0TILBAlins.jpg",
+"v": 1,
+"m": 41
+},
+{
+"id": "2124346991832715748",
+"u": "techyoutbe/status/2124346991832715748",
+"h": "@techyoutbe",
+"d": "2026-11-22",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "interview",
+"ty": "thread",
+"ti": "Cloud architect interview: what a strong answer covers",
+"su": "Starts from business goals and constraints, sets availability and recovery targets, estimates load, and finds single points of failure at every layer.",
+"ln": [],
+"m": 2,
+"mx": 1,
+"g": "cloud-architect-candidate"
+},
+{
+"id": "2124346988909256954",
+"u": "techyoutbe/status/2124346988909256954",
+"h": "@techyoutbe",
+"d": "2026-11-22",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "interview",
+"ty": "thread",
+"ti": "Cloud architect interview: signs of a weak answer",
+"su": "Common mistakes, such as naming services before understanding requirements or assuming Multi-AZ alone means high availability.",
+"ln": [],
+"m": 2,
+"mx": 1,
+"g": "cloud-architect-candidate"
+},
+{
+"id": "2124205432294305807",
+"u": "techyoutbe/status/2124205432294305807",
+"h": "@techyoutbe",
+"d": "2026-11-21",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "devops",
+"ty": "video",
+"ti": "Kubernetes visualised step by step (2 min)",
+"su": "A short animation of how the parts of Kubernetes fit together.",
+"ln": [],
+"im": "amplify_video_thumb/2105883044129439744/img/R6XuntaEfGcJlpXh.jpg",
+"v": 1,
+"m": 2
+},
+{
+"id": "2124200644366278753",
+"u": "k1rallik/status/2124200644366278753",
+"h": "@k1rallik",
+"d": "2026-11-21",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "article",
+"ti": "Building your first AI agent team with graphs, loops and reverse engineering",
+"su": "A walkthrough for putting several AI tools on one team: graphs assign the work, loops check the results and reverse engineering defines the target.",
+"ln": [
+[
+"X Article: Graphs, Loops & Reverse Engineering",
+"https://x.com/i/article/2122104994509758464"
+]
+],
+"im": "media/HXQYl_ebQAAySpj.jpg",
+"v": 1,
+"m": 15,
+"mx": 1
+},
+{
+"id": "2124086466980741442",
+"u": "amitiitbhu/status/2124086466980741442",
+"h": "@amitiitbhu",
+"d": "2026-11-21",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "interview",
+"ty": "post",
+"ti": "Interview question: estimating GPU memory to serve a 70B model",
+"su": "Works step by step through weights, KV cache, activations and overhead for a question reported from an NVIDIA AI engineering interview.",
+"ln": [],
+"im": "media/HXpFUxUacAAnrui.png",
+"m": 5,
+"mx": 1
+},
+{
+"id": "2124059231795970164",
+"u": "e_opore/status/2124059231795970164",
+"h": "@e_opore",
+"d": "2026-11-21",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "devops",
+"ty": "post",
+"ti": "Kubernetes roadmap",
+"su": "A topic tree from containers and cluster architecture to pods, nodes, namespaces, labels and beyond.",
+"ln": [],
+"m": 3,
+"mx": 1
+},
+{
+"id": "2123846915821539661",
+"u": "joeyousss/status/2123846915821539661",
+"h": "@joeyousss",
+"d": "2026-11-20",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "post",
+"ti": "Yash Garg's story: from ₹1 crore of family debt to engineer and founder",
+"su": "Reflects on a long post about starting from debt, studying at IIT Delhi and building a career.",
+"ln": [
+[
+"Original post by Yash Garg",
+"https://x.com/i/status/2123048882544300128"
+]
+],
+"im": "media/HXaVsx1aAAEeJeG.jpg",
+"m": 10,
+"mx": 1
+},
+{
+"id": "2123751964735602905",
+"u": "n0tisma/status/2123751964735602905",
+"h": "@n0tisma",
+"d": "2026-11-20",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "image",
+"ti": "Small local LLMs vs rented frontier models (18-page PDF, Spanish)",
+"su": "Argues that many tasks can run on a small local model, and points to an 18-page PDF on the topic.",
+"ln": [
+[
+"X Article: Claude Code guide (Spanish)",
+"https://x.com/i/article/2113731461987897344"
+]
+],
+"im": "media/HXiVrFBWQAAJXvg.jpg",
+"m": 5,
+"mx": 1
+},
+{
+"id": "2123748198225449037",
+"u": "suraj_sharma14/status/2123748198225449037",
+"h": "@suraj_sharma14",
+"d": "2026-11-20",
+"a": "2026-12-15",
+"s": "l",
+"sh": "llm",
+"ty": "thread",
+"ti": "Inference infrastructure roadmap, stage by stage (November version)",
+"su": "An earlier version of the same roadmap, covering systems foundations, Python profiling, CPU/GPU/NPU execution, GPU architecture and CUDA.",
+"ln": [],
+"m": 5,
+"mx": 1,
+"g": "suraj-inference-roadmap"
+},
+{
+"id": "2123666802945515556",
+"u": "devops_nk/status/2123666802945515556",
+"h": "@devops_nk",
+"d": "2026-11-20",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "devops",
+"ty": "post",
+"ti": "Docker's move into AI agents: sandboxes, governance and MCP gateway",
+"su": "Summarises Docker's relaunch: microVM sandboxes for running agents, AI governance policies and an enterprise MCP gateway.",
+"ln": [],
+"im": "media/HXjHlkUaYAAl8pW.jpg",
+"m": 3,
+"mx": 1,
+"g": "docker-agents-relaunch"
+},
+{
+"id": "2123664938296365354",
+"u": "say_lee_x/status/2123664938296365354",
+"h": "@say_lee_x",
+"d": "2026-11-20",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "post",
+"ti": "Inference study community: weekly discussions and live lectures",
+"su": "An open group for learning inference together, onboarding members in batches.",
+"ln": [
+[
+"Original squad post",
+"https://x.com/i/status/2123113572024881514"
+]
+],
+"im": "media/HXbNit9bEAAICX5.jpg",
+"m": 2,
+"mx": 1
+},
+{
+"id": "2123615678909329809",
+"u": "EngMoElgaraihy/status/2123615678909329809",
+"h": "@EngMoElgaraihy",
+"d": "2026-11-20",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "devops",
+"ty": "video",
+"ti": "Docker's relaunch for AI agents, explained in Arabic",
+"su": "An Arabic summary of Docker's new identity and focus on agents, quoting the official announcement video.",
+"ln": [
+[
+"Official post by @Docker",
+"https://x.com/i/status/2123464195270152664"
+]
+],
+"im": "media/HXgPbojXkAACTJ5.jpg",
+"v": 1,
+"m": 3,
+"mx": 1,
+"g": "docker-agents-relaunch"
+},
+{
+"id": "2123459797601107998",
+"u": "0xWhitemon/status/2123459797601107998",
+"h": "@0xWhitemon",
+"d": "2026-11-19",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "image",
+"ti": "3-agent harness: planner, generator and evaluator",
+"su": "A planner writes the spec, a generator builds one sprint at a time, and an evaluator clicks through the live app and fails weak work. The builder never grades itself.",
+"ln": [
+[
+"X Article: Harness, Loop, Graph",
+"https://x.com/i/article/2119423551300145152"
+]
+],
+"im": "media/HXgLN1mXwAADTDV.jpg",
+"m": 5,
+"mx": 1,
+"g": "three-agent-harness"
+},
+{
+"id": "2123431385272852761",
+"u": "avinxshKD/status/2123431385272852761",
+"h": "@avinxshKD",
+"d": "2026-11-19",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "sysdesign",
+"ty": "repo",
+"ti": "System design notes by liquidslr (GitHub)",
+"su": "A repository of system design study notes.",
+"ln": [
+[
+"GitHub: liquidslr/system-design-notes",
+"https://github.com/liquidslr/system-design-notes"
+]
+],
+"m": 90,
+"mx": 1
+},
+{
+"id": "2123398202447823160",
+"u": "huxlab/status/2123398202447823160",
+"h": "@huxlab",
+"d": "2026-11-19",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "video",
+"ti": "Google course on harness engineering: harness, evals, loops and graphs (95 min)",
+"su": "Four layers of building a self-improving agent system: the harness foundation, eval engineering, a self-correcting loop, and a graph that turns real failures into new tests. Post is in Chinese.",
+"ln": [],
+"im": "amplify_video_thumb/2123054651100590080/img/Oz1TRPFpe37wt1Ly.jpg",
+"v": 1,
+"m": 95,
+"g": "google-harness-course"
+},
+{
+"id": "2123351734391300398",
+"u": "whyankush07/status/2123351734391300398",
+"h": "@whyankush07",
+"d": "2026-11-19",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "product",
+"ty": "thread",
+"ti": "Starting with open source: what personal projects don't teach",
+"su": "A 13-part thread on finding issues, discussing an approach with seniors, owning your code and open-source programmes for students.",
+"ln": [],
+"im": "media/HXeoVRBagAADU0G.jpg",
+"m": 6,
+"mx": 1
+},
+{
+"id": "2123314536061235231",
+"u": "DAIEvolutionHub/status/2123314536061235231",
+"h": "@DAIEvolutionHub",
+"d": "2026-11-19",
+"a": "2026-12-15",
+"s": "b",
+"sh": "career",
+"ty": "video",
+"ti": "Professor Jiang on game theory in life (5 min)",
+"su": "A short lecture clip on applying game theory to personal decisions.",
+"ln": [],
+"im": "amplify_video_thumb/2123314165217738752/img/9avh-Xq7UH9NJz_M.jpg",
+"v": 1,
+"m": 5
+},
+{
+"id": "2123076993075851265",
+"u": "0xWhitemon/status/2123076993075851265",
+"h": "@0xWhitemon",
+"d": "2026-11-18",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "video",
+"ti": "3-agent harness running live: contract, code, evaluate",
+"su": "Short demo of one agent writing the contract, one writing code and one trying to break it, with failed work sent back through the loop before merging.",
+"ln": [
+[
+"X Article: Harness, Loop, Graph",
+"https://x.com/i/article/2119423551300145152"
+]
+],
+"im": "amplify_video_thumb/2123076417189539840/img/ZEOfgYNXPmuVkIYv.jpg",
+"v": 1,
+"m": 12,
+"mx": 1,
+"g": "three-agent-harness"
+},
+{
+"id": "2122668127603568917",
+"u": "pixperk/status/2122668127603568917",
+"h": "@pixperk",
+"d": "2026-11-17",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "sysdesign",
+"ty": "image",
+"ti": "Database Internals (Alex Petrov): which chapters to read first",
+"su": "A short reading order for people low on time, starting with B-tree basics and file formats in the storage half.",
+"ln": [],
+"im": "media/HXU46Mca4AAz09U.jpg",
+"m": 3,
+"mx": 1
+},
+{
+"id": "2122352884818092418",
+"u": "divyansh_1729/status/2122352884818092418",
+"h": "@divyansh_1729",
+"d": "2026-11-16",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "career",
+"ty": "post",
+"ti": "Choosing depth: databases, operating systems and distributed systems",
+"su": "Argues for spending months on how core systems work internally rather than skimming many topics.",
+"ln": [],
+"m": 2,
+"mx": 1
+},
+{
+"id": "2122327324632686967",
+"u": "ShishiraReddy05/status/2122327324632686967",
+"h": "@ShishiraReddy05",
+"d": "2026-11-16",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "thread",
+"ti": "Harness engineering reading list for beginners (5 posts)",
+"su": "Five posts on harness engineering, from Theo, Harrison Chase, Mohit, Bilgin Ibryam and Addy Osmani.",
+"ln": [
+[
+"Post by @theo",
+"https://x.com/theo/status/2113424203345265053"
+],
+[
+"Post by @hwchase17",
+"https://x.com/hwchase17/status/2042978500567609738"
+],
+[
+"Post by @bytemohit",
+"https://x.com/bytemohit/status/2063493300884246598"
+],
+[
+"Post by @bibryam",
+"https://x.com/bibryam/status/2108946927098208547"
+],
+[
+"Post by @addyosmani",
+"https://x.com/addyosmani/status/2053231239721885918"
+]
+],
+"m": 40,
+"mx": 1
+},
+{
+"id": "2122162764604899634",
+"u": "jatinprajapat29/status/2122162764604899634",
+"h": "@jatinprajapat29",
+"d": "2026-11-16",
+"a": "2026-12-15",
+"s": "l",
+"sh": "sysdesign",
+"ty": "image",
+"ti": "Backend from first principles: playlist recommendation",
+"su": "Points to the \"Backend from first principles\" video playlist, which covers topics such as HTTP and what a backend does.",
+"ln": [],
+"im": "media/HXL35YFaAAAceMF.jpg",
+"m": 2,
+"mx": 1
+},
+{
+"id": "2122014765497384976",
+"u": "abhijitwt/status/2122014765497384976",
+"h": "@abhijitwt",
+"d": "2026-11-15",
+"a": "2026-12-15",
+"s": "l",
+"sh": "ui",
+"ty": "site",
+"ti": "Ribbon: a Mac app pick",
+"su": "Adds the Ribbon app to a list of apps to install on a new Mac.",
+"ln": [
+[
+"meetribbon.app",
+"https://meetribbon.app"
+]
+],
+"im": "media/HXLjha9agAAKArz.jpg",
+"m": 3,
+"mx": 1
+},
+{
+"id": "2121905540380979346",
+"u": "ArchiveExplorer/status/2121905540380979346",
+"h": "@ArchiveExplorer",
+"d": "2026-11-15",
+"a": "2026-12-15",
+"s": "l",
+"sh": "agents",
+"ty": "article",
+"ti": "Three free tools for understanding and securing a codebase with agents",
+"su": "Pairs graphify with two other open-source tools so an agent can map a codebase, review it from an attacker's view and lock it down before release. The quoted article covers reverse engineering.",
+"ln": [
+[
+"X Article: reverse engineering apps and sites",
+"https://x.com/i/article/2116508188597977088"
+],
+[
+"GitHub: Graphify-Labs/graphify",
+"https://github.com/Graphify-Labs/graphify"
+]
+],
+"im": "media/HWDM_qUWgAEw7AY.jpg",
+"v": 1,
+"m": 12,
+"mx": 1
+},
+{
+"id": "2121521013951193168",
+"u": "BoboLinNotes/status/2121521013951193168",
+"h": "@BoboLinNotes",
+"d": "2026-11-14",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "llm",
+"ty": "post",
+"ti": "Six-month GenAI engineer roadmap",
+"su": "A roadmap that starts with Python, FastAPI and async architecture and focuses on how production AI systems work.",
+"ln": [],
+"m": 4,
+"mx": 1
+},
+{
+"id": "2121320669870739546",
+"u": "alex_verem/status/2121320669870739546",
+"h": "@alex_verem",
+"d": "2026-11-13",
+"a": "2026-12-15",
+"s": "l",
+"sh": "agents",
+"ty": "post",
+"ti": "What an agent implementation needs beyond the agent itself",
+"su": "Points to a post on the work around an agent, starting with infrastructure and connecting the systems it depends on.",
+"ln": [
+[
+"Quoted post by @mardehaym",
+"https://x.com/i/status/2121320010069283231"
+]
+],
+"m": 3,
+"mx": 1
+},
+{
+"id": "2119806541821776215",
+"u": "beamnxw/status/2119806541821776215",
+"h": "@beamnxw",
+"d": "2026-11-09",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "agents",
+"ty": "article",
+"ti": "Prompt vs context vs loop vs harness engineering: the four-layer agent stack",
+"su": "A guide that maps the four layers, shows where each lever lives and helps you find which layer is failing when an agent repeats a mistake.",
+"ln": [
+[
+"X Article: The Four-Layer Agent Stack",
+"https://x.com/i/article/2119469016557187072"
+]
+],
+"im": "media/HWn2lQNXIAAWG1O.jpg",
+"m": 12,
+"mx": 1
+},
+{
+"id": "2115364200373424569",
+"u": "brankopetric00/status/2115364200373424569",
+"h": "@brankopetric00",
+"d": "2026-10-28",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "interview",
+"ty": "site",
+"ti": "DevOps Ledger: DevOps interview preparation",
+"su": "A site for preparing for DevOps interviews.",
+"ln": [
+[
+"devopsledger.com",
+"https://devopsledger.com"
+]
+],
+"m": 45,
+"mx": 1
+},
+{
 "id": "2122251761931137478",
 "u": "nehaaaa_6/status/2122251761931137478",
 "h": "@nehaaaa_6",
@@ -119,7 +3936,7 @@
 "h": "@Hi_Mrinal",
 "d": "2026-11-15",
 "a": "2026-11-17",
-"s": "b",
+"s": "bl",
 "sh": "sysdesign",
 "ty": "image",
 "ti": "Designing Data-Intensive Applications: chapters worth re-reading (3, 6, 7, 8, 11, 12)",
@@ -140,7 +3957,7 @@
 "h": "@twtayaan",
 "d": "2026-11-15",
 "a": "2026-11-17",
-"s": "b",
+"s": "bl",
 "sh": "devops",
 "ty": "post",
 "ti": "Apple container gets Kubernetes support on Apple Silicon Macs",
@@ -161,7 +3978,7 @@
 "h": "@sahil0x01",
 "d": "2026-11-16",
 "a": "2026-11-17",
-"s": "b",
+"s": "bl",
 "sh": "agents",
 "ty": "video",
 "ti": "Stanford CS329Z Engineering AI Agents: lecture series (Autumn 2026)",
@@ -186,7 +4003,7 @@
 "h": "@sharpeye_wnl",
 "d": "2026-11-15",
 "a": "2026-11-17",
-"s": "b",
+"s": "bl",
 "sh": "llm",
 "ty": "image",
 "ti": "Evals for AI Engineers (O'Reilly book by Shreya Shankar & Hamel Husain)",
@@ -202,7 +4019,7 @@
 "h": "@BoboLinNotes",
 "d": "2026-11-16",
 "a": "2026-11-17",
-"s": "b",
+"s": "bl",
 "sh": "interview",
 "ty": "thread",
 "ti": "25 AI engineer interview questions: agents, tool calling, RAG and system design",
@@ -217,7 +4034,7 @@
 "h": "@dhruvtwt_",
 "d": "2026-11-15",
 "a": "2026-11-17",
-"s": "b",
+"s": "bl",
 "sh": "ui",
 "ty": "post",
 "ti": "New Mac setup: developer apps list (Homebrew, Raycast, Ghostty, Claude and more)",
@@ -233,7 +4050,7 @@
 "h": "@shubh19",
 "d": "2026-11-16",
 "a": "2026-11-17",
-"s": "b",
+"s": "bl",
 "sh": "llm",
 "ty": "post",
 "ti": "30-day plan to build RAG that works: embeddings to evals",
@@ -248,7 +4065,7 @@
 "h": "@leastsquared_",
 "d": "2026-11-15",
 "a": "2026-11-17",
-"s": "b",
+"s": "bl",
 "sh": "agents",
 "ty": "video",
 "ti": "Stanford CS329A Self-Improving AI Agents: full lecture playlist (9 lectures)",
@@ -274,7 +4091,7 @@
 "h": "@altmemy199",
 "d": "2026-11-15",
 "a": "2026-11-17",
-"s": "b",
+"s": "bl",
 "sh": "agents",
 "ty": "video",
 "ti": "Stanford CS329A Self-Improving AI Agents: course announcement (Arabic post)",
@@ -375,7 +4192,7 @@
 "h": "@divyansh_1729",
 "d": "2026-11-13",
 "a": "2026-11-17",
-"s": "b",
+"s": "bl",
 "sh": "outreach",
 "ty": "image",
 "ti": "Example email: making the case for an engineering role with open-source PRs",
@@ -391,7 +4208,7 @@
 "h": "@undefinedKi",
 "d": "2026-11-14",
 "a": "2026-11-17",
-"s": "b",
+"s": "bl",
 "sh": "agents",
 "ty": "video",
 "ti": "Lauren Tan's agentic coding setup (AI Engineer Code Summit, 17 min)",
@@ -412,7 +4229,7 @@
 "h": "@LunarResearcher",
 "d": "2026-11-14",
 "a": "2026-11-17",
-"s": "b",
+"s": "bl",
 "sh": "career",
 "ty": "video",
 "ti": "Dario Amodei on which jobs AI will hit first (36 s)",
@@ -441,7 +4258,8 @@
 "ln": [],
 "v": 1,
 "m": 120,
-"a": "2026-11-10"
+"a": "2026-11-10",
+"g": "karpathy-agents-2h"
 },
 {
 "id": "2120146689352986963",
@@ -889,7 +4707,8 @@
 "ln": [],
 "v": 1,
 "m": 41,
-"a": "2026-11-06"
+"a": "2026-11-06",
+"g": "osmani-agent-workshop"
 },
 {
 "id": "2118344431346553194",
@@ -1013,7 +4832,8 @@
 "im": "amplify_video_thumb/2118413020208488448/img/oz6_MjjgE45kUAhD.jpg",
 "v": 1,
 "m": 120,
-"a": "2026-11-05"
+"a": "2026-11-05",
+"g": "google-harness-course"
 },
 {
 "id": "2118450049680052656",
@@ -2474,20 +6294,35 @@
 "2118627347402531323",
 "2118519047457546367",
 "2118344431346553194",
+"2126652412937306310",
 "2120146689352986963",
 "2116898054729077209",
 "2118312387254034690",
+"2127358278917292434",
+"2132462813482533010",
+"2124507650666983841",
 "2122208652962713885",
 "2122157299582296079",
 "2120023703388074343",
+"2131016786544111888",
+"2124488314174816264",
+"2132076906342494224",
+"2131231237046227251",
+"2131363164378013792",
+"2130403663437049996",
+"2128508665837818247",
+"2131604726160728364",
+"2128112839328149851",
 "2119870105832284220"
 ],
 "agents": [
 "2116862056708317397",
+"2119806541821776215",
 "2120207132410908995",
 "2117689327203537165",
 "2120024020699754887",
 "2118419644209828151",
+"2122327324632686967",
 "2112898237699068338",
 "2116924335285838314",
 "2116522516915028254",
@@ -2499,11 +6334,23 @@
 "2116412939154710913",
 "2119817320810057827",
 "2122190421745147912",
-"2122031475365482509"
+"2122031475365482509",
+"2126710375156461901",
+"2123459797601107998",
+"2126342164468609337",
+"2125697927821603080",
+"2127526058228609498"
 ],
 "devops": [
 "2119778263249670161",
+"2126622897800368467",
 "2120071464468594766",
+"2124861093533348235",
+"2125076453410689350",
+"2124834095046050096",
+"2125175927659213154",
+"2125057566619074587",
+"2128874468734910956",
 "2119499665901310450",
 "2112857994388176986"
 ],
@@ -2512,16 +6359,24 @@
 "2119083309896524234",
 "2113508215266672749",
 "2115702529640260050",
+"2127538363137749121",
 "2116593215549657221",
 "2115102978848022571",
-"2116825871768047997"
+"2116825871768047997",
+"2131324543159378274",
+"2132483907165815121"
 ],
 "sysdesign": [
+"2126714029519618526",
+"2126861105561800727",
 "2119845903800635435",
 "2119838426916941956",
 "2119273373167706607",
 "2113759043533910180",
-"2119742388436631811"
+"2119742388436631811",
+"2126290681228640302",
+"2122668127603568917",
+"2129906943552880872"
 ]
 }
 }
