@@ -634,6 +634,103 @@
 },
 "items": [
 {
+"id": "2132791476774146553",
+"u": "vineerpasam/status/2132791476774146553",
+"h": "@vineerpasam",
+"d": "2026-12-15",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "hardware",
+"ty": "image",
+"ti": "How a 35B mixture-of-experts model runs on a phone (5 cards)",
+"su": "Illustrated cards on why a 24.5 GB model can work with 12 GB of memory: the experts wait in storage, a router picks a few for each token, and only those are loaded. Uses Qwen4 as the example.",
+"ln": [],
+"im": "media/HZkybcKasAAmClX.png",
+"m": 4,
+"mx": 1
+},
+{
+"id": "2132739815338827861",
+"u": "TheGlobalMinima/status/2132739815338827861",
+"h": "@TheGlobalMinima",
+"d": "2026-12-15",
+"a": "2026-12-15",
+"s": "b",
+"sh": "llm",
+"ty": "site",
+"ti": "Learn ML From Scratch: implement papers, GPU kernels and agent loops",
+"su": "The poster recommends this platform for implementing 10 AI research papers by hand, writing GPU kernels and building agent loops in one place.",
+"ln": [
+[
+"learnmlfromscratch.com",
+"https://learnmlfromscratch.com"
+]
+],
+"m": 60,
+"mx": 1
+},
+{
+"id": "2130229020109439027",
+"u": "Mohiniuni/status/2130229020109439027",
+"h": "@Mohiniuni",
+"d": "2026-12-08",
+"a": "2026-12-15",
+"s": "b",
+"sh": "claude",
+"ty": "post",
+"ti": "Claude certifications: official courses and practice exams for each level",
+"su": "Maps Anthropic's courses to the Associate, Developer and Architect exams, with third-party study guides and practice exams for each. The Coursera links in the post are referral links, so they are left out here.",
+"ln": [
+[
+"Claude Academy: Claude 101",
+"https://academy.claude.com/courses/claude-101"
+],
+[
+"Claude Academy: AI Fluency",
+"https://academy.claude.com/courses/ai-fluency-framework-foundations"
+],
+[
+"Claude Academy: Building with the Claude API",
+"https://academy.claude.com/courses/building-with-the-claude-api"
+],
+[
+"Claude Academy: Claude Code in Action",
+"https://academy.claude.com/courses/claude-code-in-action"
+],
+[
+"Claude Academy: Introduction to MCP",
+"https://academy.claude.com/courses/introduction-to-model-context-protocol"
+],
+[
+"Claude Academy: Introduction to Subagents",
+"https://academy.claude.com/courses/introduction-to-subagents"
+],
+[
+"Claude Academy: Introduction to Agent Skills",
+"https://academy.claude.com/courses/introduction-to-agent-skills"
+],
+[
+"Claude Academy: Introduction to Evals",
+"https://academy.claude.com/courses/introduction-to-evals"
+],
+[
+"GitHub: preporato/claude-certification-guide",
+"https://github.com/preporato/claude-certification-guide"
+],
+[
+"certprep.kevinburns.de: practice exams",
+"https://certprep.kevinburns.de"
+],
+[
+"certgrove.com: architect practice",
+"https://certgrove.com"
+]
+],
+"im": "media/HZATYuRaQAAZukx.jpg",
+"m": 8,
+"mx": 1
+},
+{
 "id": "2132547419669778901",
 "u": "YourPrimePath/status/2132547419669778901",
 "h": "@YourPrimePath",
@@ -7183,6 +7280,7 @@
 "2122208652962713885",
 "2122157299582296079",
 "2120023703388074343",
+"2132739815338827861",
 "2131016786544111888",
 "2124488314174816264",
 "2132076906342494224",
@@ -7242,7 +7340,8 @@
 "2115102978848022571",
 "2116825871768047997",
 "2131324543159378274",
-"2132483907165815121"
+"2132483907165815121",
+"2130229020109439027"
 ],
 "sysdesign": [
 "2126714029519618526",
