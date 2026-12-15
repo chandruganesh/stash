@@ -85,6 +85,18 @@
 "color": "#c4b5fd",
 "short": "Career"
 },
+"health": {
+"name": "Health & Body",
+"emoji": "🫀",
+"color": "#ef4444",
+"short": "Health"
+},
+"mind": {
+"name": "Mind & Behaviour",
+"emoji": "🌱",
+"color": "#84cc16",
+"short": "Mind"
+},
 "inbox": {
 "name": "Inbox (shared from phone)",
 "emoji": "📥",
@@ -92,7 +104,532 @@
 "short": "Inbox"
 }
 },
+"journey": {
+"title": "Becoming",
+"mission": "Become someone with a reason, a strong body, a clear mind and something worth offering.",
+"motto": "Save less. Become more.",
+"shelf": {
+"health": "stand",
+"mind": "rewire",
+"career": "offer",
+"ui": "build",
+"product": "build",
+"interview": "offer",
+"jobs": "offer",
+"outreach": "offer",
+"inbox": "learn",
+"agents": "craft",
+"llm": "craft",
+"claude": "craft",
+"sysdesign": "craft",
+"devops": "craft",
+"dsa": "craft",
+"hardware": "craft",
+"security": "craft"
+},
+"chapters": [
+{
+"k": "wake",
+"name": "Wake",
+"virtue": "Dream",
+"emoji": "🌅",
+"color": "#ffb020",
+"why": "A person who wants nothing can be taught nothing. So the first lesson is not a skill, it is a reason.",
+"steps": [
+{
+"id": "2121717308255334770",
+"spark": "Discipline fades. A reason you can come back to does not.",
+"do": "Write one line: what do I want badly enough to be uncomfortable for?"
+},
+{
+"id": "2132177004699234665",
+"spark": "You drift towards whatever feels normal, so choose a new normal.",
+"do": "Name two places: the harbour you are sailing to, and the dock you never want to return to."
+},
+{
+"id": "2127449172932509915",
+"spark": "Seeing clearly the life you do not want gives you energy for the one you do.",
+"do": "Describe an ordinary Tuesday five years from now if nothing changes. Then describe the one you want."
+},
+{
+"id": "2132409016655474915",
+"spark": "Feeling lost often means you have not yet explored, or not yet committed.",
+"do": "Decide which is missing for you right now, exploring or committing, and write one next move."
+}
+]
+},
+{
+"k": "stand",
+"name": "Stand",
+"virtue": "Endurance",
+"emoji": "🫀",
+"color": "#ef4444",
+"why": "Every plan is carried out by a body. Energy, sleep and strength come before ambition, because ambition spends them.",
+"steps": [
+{
+"id": "2132527693799600189",
+"spark": "Small and repeated beats intense and abandoned.",
+"do": "Pick one habit from the list for this week. An easy start: 10 squats after an hour of sitting."
+},
+{
+"id": "2123353586113691719",
+"spark": "The room you live in trains you every day.",
+"do": "Clear one corner until you enjoy being in it. Charge your phone outside the bedroom tonight."
+},
+{
+"id": "2132154329054474538",
+"spark": "Strength is proof that effort changes you.",
+"do": "Do one gentle round, or the moves with no weight. Skip it if you are injured or unwell, and ask a doctor first if you have a health condition."
+},
+{
+"id": "2129252884298817971",
+"spark": "Ten honest minutes count more than a perfect plan.",
+"do": "Try the routine once, slowly. Write down how many you managed. That number is your starting line."
+}
+]
+},
+{
+"k": "rewire",
+"name": "Rewire",
+"virtue": "Discipline",
+"emoji": "🌱",
+"color": "#84cc16",
+"why": "With a reason and some energy, he can change what he does without thinking. Habits are where a new person is actually made.",
+"steps": [
+{
+"id": "2132510592632332586",
+"spark": "Your brain can change at any age, with practice, rest and sleep.",
+"do": "Choose one behaviour to strengthen and practise it for 10 focused minutes today."
+},
+{
+"id": "2131744817504018730",
+"spark": "What you repeat is what you become. Treat the brain science here as simplified, and keep the main idea.",
+"do": "Do one small thing today that you would normally avoid."
+},
+{
+"id": "2132100819810189443",
+"spark": "Never miss twice. One missed day is an accident, two is a new habit.",
+"do": "Write six lines describing an ordinary Tuesday of the person you are becoming. Actions only."
+},
+{
+"id": "2094406565163855968",
+"spark": "Good goals can still collide.",
+"do": "List everything you are trying to improve. Circle the one that gets your best hours this month."
+},
+{
+"id": "2087825127899910630",
+"spark": "More wanting does not end in enough.",
+"do": "Sit quietly for five minutes without your phone. Notice what you reach for."
+}
+]
+},
+{
+"k": "learn",
+"name": "Learn",
+"virtue": "Curiosity",
+"emoji": "📖",
+"color": "#22d3ee",
+"why": "Now he can keep a promise to himself, he should learn how to learn. This one skill makes every later chapter faster.",
+"steps": [
+{
+"id": "2132131955793920087",
+"spark": "Saving is not learning. Doing is.",
+"do": "Take one thing you already know and use it today, before you read anything new."
+},
+{
+"id": "2132214273338228872",
+"spark": "Use AI as a tutor that asks, not a machine that answers.",
+"do": "Describe one real situation you want to be good in, and have an AI interview you about it."
+},
+{
+"id": "2126985520647676144",
+"spark": "Ask why until you reach something you can prove.",
+"do": "Explain one idea out loud as if to a child. Where you get stuck is your next lesson."
+}
+]
+},
+{
+"k": "think",
+"name": "Think",
+"virtue": "Judgement",
+"emoji": "🧭",
+"color": "#7c5cff",
+"why": "Effort pointed the wrong way is still lost. Clear thinking decides what deserves his strength.",
+"steps": [
+{
+"id": "2132490810079826285",
+"spark": "Separate what is true from what you have assumed.",
+"do": "Take one problem and split it into two lists: facts and assumptions."
+},
+{
+"id": "2132187013113868793",
+"spark": "When a problem keeps returning, something keeps producing it.",
+"do": "Pick a problem you have had three times. Write down what keeps creating it."
+},
+{
+"id": "2132657552836173960",
+"spark": "Other people are making choices too.",
+"do": "Think of one recent disagreement. What did the other person stand to gain or lose?"
+},
+{
+"id": "2132360723535745202",
+"spark": "You cannot switch off your biases, but you can learn their names.",
+"do": "Find one effect you fell for this week."
+},
+{
+"id": "2132347350785896943",
+"spark": "A few good models cover many situations.",
+"do": "Choose one model and use it on one decision today."
+}
+]
+},
+{
+"k": "endure",
+"name": "Endure",
+"virtue": "Fortitude",
+"emoji": "⛰️",
+"color": "#94a3b8",
+"why": "Things will go wrong. Before they do, he should meet people who kept going, and see how they did it.",
+"steps": [
+{
+"id": "2123846915821539661",
+"spark": "Character study: Yash Garg sat down and wrote out every rupee his family owed.",
+"do": "Write the full list of the thing you have been avoiding. Put a real number on it."
+},
+{
+"id": "2128782264414724337",
+"spark": "Character study: Avni Barman was willing to look a little foolish for what she wanted.",
+"do": "Do one thing today that risks a polite no."
+},
+{
+"id": "2112253573799219361",
+"spark": "Character study: a founder's road from Hyderabad to Carnegie Mellon.",
+"do": "Write down the last time you nearly quit something, and what kept you going."
+},
+{
+"id": "2116841043937394865",
+"spark": "Action usually comes before motivation.",
+"do": "Take the task you keep postponing and do only its first two minutes."
+}
+]
+},
+{
+"k": "speak",
+"name": "Speak",
+"virtue": "Courage",
+"emoji": "🗣️",
+"color": "#ff5c8a",
+"why": "Nobody grows alone. He has to be able to say what he thinks, ask for help and make others feel heard.",
+"steps": [
+{
+"id": "2131865530713673733",
+"spark": "Articulate people have thought about a few ideas many times.",
+"do": "Write down three ideas you believe in. Explain one of them in five sentences."
+},
+{
+"id": "2123151760843800814",
+"spark": "Being interested is more attractive than being impressive.",
+"do": "In your next conversation, ask two follow-up questions before talking about yourself."
+},
+{
+"id": "2128721962478493881",
+"spark": "A good message shows you did your homework.",
+"do": "Write to one person you admire. Keep it short, and mention something specific about their work."
+},
+{
+"id": "2112138787748987188",
+"spark": "People can only choose you if they can see you.",
+"do": "Record yourself for 60 seconds: who I am, what I am building, what I want."
+}
+]
+},
+{
+"k": "craft",
+"name": "Craft",
+"virtue": "Mastery",
+"emoji": "🛠️",
+"color": "#ff9f43",
+"why": "Only now does he choose a craft. It could be any craft. Yours is AI engineering, and everything before this makes it stick.",
+"steps": [
+{
+"id": "2115352066822734060",
+"spark": "Go deep while you still have the time.",
+"do": "Name one thing you use every day but could not explain. That is this week's subject."
+},
+{
+"id": "2127358278917292434",
+"spark": "You can start from zero, in the right order.",
+"do": "Watch the first 3Blue1Brown chapter and draw a neural network from memory."
+},
+{
+"id": "2118344431346553194",
+"spark": "Understand how the machine is made.",
+"do": "Watch up to the end of tokenization. Write three sentences on what surprised you."
+},
+{
+"id": "2119806541821776215",
+"spark": "When an agent fails, find the layer that failed.",
+"do": "Take one AI answer that went wrong. Was it the prompt, the context, the loop or the harness?"
+},
+{
+"id": "2126714029519618526",
+"spark": "Every large system is a few simple parts, well arranged.",
+"do": "Draw an app you use as boxes and arrows."
+}
+]
+},
+{
+"k": "build",
+"name": "Build",
+"virtue": "Ambition",
+"emoji": "🚀",
+"color": "#e879f9",
+"why": "Knowledge becomes real when it leaves his head. One finished thing is worth more than fifty saved ones.",
+"steps": [
+{
+"id": "2126982871542050835",
+"spark": "Start from the problem, not the tutorial.",
+"do": "Write one sentence: who has this problem, and what would fix it?"
+},
+{
+"id": "2117074214083838004",
+"spark": "Choose a project that proves something.",
+"do": "Pick one project. Say no to the other fourteen for now."
+},
+{
+"id": "2123351734391300398",
+"spark": "Working with others teaches what working alone cannot.",
+"do": "Find one open-source issue you understand and leave a useful comment."
+},
+{
+"id": "2130166524833067121",
+"spark": "One complete project can open more doors than ten halves.",
+"do": "Finish and share one small piece of yours this week, however rough."
+}
+]
+},
+{
+"k": "offer",
+"name": "Offer",
+"virtue": "Service",
+"emoji": "🤝",
+"color": "#34d399",
+"why": "The last step faces outward. He brings who he has become to people who need it, and is paid for being useful.",
+"steps": [
+{
+"id": "2128015507068735562",
+"spark": "Know what the other side is looking for.",
+"do": "Compare the list with your own work. Choose one gap to close."
+},
+{
+"id": "2126715374599360628",
+"spark": "Be early, be brief and be human.",
+"do": "Find one hiring post under a day old and write a five-line email to the person behind it."
+},
+{
+"id": "2130642236664856861",
+"spark": "Opportunities are nearer than they feel.",
+"do": "Choose three roles you would be proud to do. Apply to one properly."
+},
+{
+"id": "2126925600573293007",
+"spark": "Those just ahead of you remember the way.",
+"do": "Help one person who is a step behind you. Then write your next ordinary Tuesday."
+}
+]
+}
+]
+},
 "items": [
+{
+"id": "2132527693799600189",
+"u": "fitbynikhil/status/2132527693799600189",
+"h": "@fitbynikhil",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "health",
+"ty": "image",
+"ti": "52 small health habits, one per week",
+"su": "Eight checklists starting with the body (squats after sitting, lifting twice a week, 7,500 steps) and the nervous system (steady wake time, morning light, caffeine cut-off).",
+"ln": [],
+"im": "media/HZhCj2bbsAAwN-z.jpg",
+"m": 5,
+"mx": 1
+},
+{
+"id": "2132461587747270976",
+"u": "rexreps/status/2132461587747270976",
+"h": "@rexreps",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "b",
+"sh": "health",
+"ty": "video",
+"ti": "Core workout demo, with a five-month report (13 s)",
+"su": "The same Forge Physique core routine, shared by someone five months in.",
+"ln": [
+[
+"Original post by @ForgePhysique",
+"https://x.com/i/status/2089215952261128466"
+]
+],
+"im": "amplify_video_thumb/2089215656210386944/img/v_VsiWSuRSCWHvpe.jpg",
+"v": 1,
+"m": 1,
+"g": "forge-core-workout"
+},
+{
+"id": "2132444404426354868",
+"u": "beezy430/status/2132444404426354868",
+"h": "@beezy430",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "health",
+"ty": "video",
+"ti": "Kettlebell circuit: 9 moves, tried with a 16 kg bell (2 min)",
+"su": "A full-body kettlebell circuit. The poster did 7 rounds and says in the replies that he rested 60 to 90 seconds between them.",
+"ln": [
+[
+"Original post by @Beastlifts",
+"https://x.com/i/status/2131753260167868901"
+]
+],
+"im": "amplify_video_thumb/2131621591729758208/img/hHZ7e4xBBrBja_6V.jpg",
+"v": 1,
+"m": 2,
+"g": "kettlebell-9-moves"
+},
+{
+"id": "2132360723535745202",
+"u": "ML_Philosophy/status/2132360723535745202",
+"h": "@ML_Philosophy",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "mind",
+"ty": "image",
+"ti": "20 psychological effects that shape everyday behaviour",
+"su": "Twenty image cards, one effect each, on how people think and behave.",
+"ln": [],
+"im": "media/HZeqiadWgAAwhkt.jpg",
+"m": 8,
+"mx": 1,
+"st": "think"
+},
+{
+"id": "2132154329054474538",
+"u": "_dannt_/status/2132154329054474538",
+"h": "@_dannt_",
+"d": "2026-12-13",
+"a": "2026-12-15",
+"s": "b",
+"sh": "health",
+"ty": "video",
+"ti": "Kettlebell circuit for beginners: one bell, no gym (2 min)",
+"su": "The same nine-move circuit, recommended as a starting point. The poster suggests a weight that feels challenging but manageable.",
+"ln": [
+[
+"Original post by @I_amiron1",
+"https://x.com/i/status/2131891235530952824"
+]
+],
+"im": "amplify_video_thumb/2131621591729758208/img/hHZ7e4xBBrBja_6V.jpg",
+"v": 1,
+"m": 2,
+"g": "kettlebell-9-moves"
+},
+{
+"id": "2132087456128483340",
+"u": "heyankitt/status/2132087456128483340",
+"h": "@heyankitt",
+"d": "2026-12-13",
+"a": "2026-12-15",
+"s": "b",
+"sh": "mind",
+"ty": "image",
+"ti": "11 paradoxes, including the friendship paradox",
+"su": "Image cards on counter-intuitive ideas, such as why your friends tend to have more friends than you do.",
+"ln": [],
+"im": "media/HZayEmnasAAfrsT.jpg",
+"m": 5,
+"mx": 1,
+"st": "think"
+},
+{
+"id": "2129252884298817971",
+"u": "agujimanasseh09/status/2129252884298817971",
+"h": "@agujimanasseh09",
+"d": "2026-12-05",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "health",
+"ty": "video",
+"ti": "Core workout demo, with a two-month report (13 s)",
+"su": "A short core routine from Forge Physique. The poster says it changed his body in two months; results will vary.",
+"ln": [
+[
+"Original post by @ForgePhysique",
+"https://x.com/i/status/2089215952261128466"
+]
+],
+"im": "amplify_video_thumb/2089215656210386944/img/v_VsiWSuRSCWHvpe.jpg",
+"v": 1,
+"m": 1,
+"g": "forge-core-workout"
+},
+{
+"id": "2123353586113691719",
+"u": "joantubau/status/2123353586113691719",
+"h": "@joantubau",
+"d": "2026-11-19",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "health",
+"ty": "post",
+"ti": "Simon Sarris: make your home a place you enjoy being",
+"su": "Quotes the view that making your home serene or cheerful, not just a place to store things and sleep, may be one of the best investments you can make. Post is in Spanish.",
+"ln": [
+[
+"Original post by @simonsarris",
+"https://x.com/i/status/2123241530966327493"
+]
+],
+"m": 1
+},
+{
+"id": "2123151760843800814",
+"u": "_masterymindset/status/2123151760843800814",
+"h": "@_masterymindset",
+"d": "2026-11-18",
+"a": "2026-12-15",
+"s": "b",
+"sh": "mind",
+"ty": "video",
+"ti": "Becoming more charismatic (3 min)",
+"su": "A short video on how to come across as more charismatic in conversation.",
+"ln": [],
+"im": "amplify_video_thumb/2122764615100858368/img/UXTPxvoXgGalZZUt.jpg",
+"v": 1,
+"m": 3,
+"st": "speak"
+},
+{
+"id": "2087825127899910630",
+"u": "SRMDharampur/status/2087825127899910630",
+"h": "@SRMDharampur",
+"d": "2026-08-13",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "mind",
+"ty": "image",
+"ti": "On desire and lasting peace",
+"su": "A short reflection: pleasure becomes habit, habit becomes dependency, and fulfilment lies in the peace beyond wanting more.",
+"ln": [],
+"im": "media/HPlx3WVa8AAP5JO.jpg",
+"m": 1
+},
 {
 "id": "2132688459630579800",
 "u": "SaurabhDub28465/status/2132688459630579800",
@@ -115,14 +652,15 @@
 "d": "2026-12-15",
 "a": "2026-12-15",
 "s": "bl",
-"sh": "career",
+"sh": "mind",
 "ty": "image",
 "ti": "Game theory: six everyday games",
 "su": "An image series on six game-theory situations that come up in daily life.",
 "ln": [],
 "im": "media/HZi4u1WaEAADrqG.jpg",
 "m": 4,
-"mx": 1
+"mx": 1,
+"st": "think"
 },
 {
 "id": "2132653577738866926",
@@ -223,7 +761,7 @@
 "d": "2026-12-14",
 "a": "2026-12-15",
 "s": "bl",
-"sh": "career",
+"sh": "mind",
 "ty": "article",
 "ti": "Neuroplasticity article (second share)",
 "su": "A reaction clip that quotes the same article on repetition and who you become.",
@@ -261,10 +799,10 @@
 "d": "2026-12-14",
 "a": "2026-12-15",
 "s": "bl",
-"sh": "career",
+"sh": "mind",
 "ty": "image",
 "ti": "Rewiring your brain: image notes",
-"su": "Four images on changing habits and thought patterns.",
+"su": "Four illustrated pages on neuroplasticity: focus, challenge, repetition with rest, movement, sleep and environment, plus a simple daily practice routine.",
 "ln": [],
 "im": "media/HZgzEy6aQAAbaOU.jpg",
 "m": 3,
@@ -293,14 +831,15 @@
 "d": "2026-12-14",
 "a": "2026-12-15",
 "s": "bl",
-"sh": "career",
+"sh": "mind",
 "ty": "image",
 "ti": "First-principles thinking for problems in work and life",
 "su": "An image series on breaking a problem down to its basics and reasoning up from there.",
 "ln": [],
 "im": "media/HZeeQIea4AA13Jm.jpg",
 "m": 5,
-"mx": 1
+"mx": 1,
+"st": "think"
 },
 {
 "id": "2132484184262299854",
@@ -387,14 +926,15 @@
 "d": "2026-12-14",
 "a": "2026-12-15",
 "s": "bl",
-"sh": "career",
+"sh": "mind",
 "ty": "image",
 "ti": "33 mental models as visual cheat sheets, part 2 (21-33)",
 "su": "The remaining visual cheat sheets in the same series.",
 "ln": [],
 "im": "media/HZevP8_awAAGE_b.jpg",
 "m": 8,
-"mx": 1
+"mx": 1,
+"st": "think"
 },
 {
 "id": "2132409016655474915",
@@ -403,7 +943,7 @@
 "d": "2026-12-14",
 "a": "2026-12-15",
 "s": "bl",
-"sh": "career",
+"sh": "mind",
 "ty": "article",
 "ti": "Dan Koe: for people who feel lost in their 20s",
 "su": "Recommends an article on building a direction when stable careers and single profitable skills can no longer be assumed.",
@@ -416,7 +956,8 @@
 "im": "media/HZbyRopagAAP0wr.jpg",
 "m": 15,
 "mx": 1,
-"g": "koe-lost-in-20s"
+"g": "koe-lost-in-20s",
+"st": "wake"
 },
 {
 "id": "2132395665502376101",
@@ -465,14 +1006,15 @@
 "d": "2026-12-14",
 "a": "2026-12-15",
 "s": "bl",
-"sh": "career",
+"sh": "mind",
 "ty": "image",
 "ti": "33 mental models as visual cheat sheets, part 1 (1-20)",
 "su": "One visual per concept, including game theory, incentives, first principles, second-order thinking and systems thinking.",
 "ln": [],
 "im": "media/HZcVdkeakAAeCoU.jpg",
 "m": 12,
-"mx": 1
+"mx": 1,
+"st": "think"
 },
 {
 "id": "2132336036772782184",
@@ -481,7 +1023,7 @@
 "d": "2026-12-14",
 "a": "2026-12-15",
 "s": "bl",
-"sh": "career",
+"sh": "mind",
 "ty": "article",
 "ti": "Essay on enjoying work and staying optimistic",
 "su": "A reaction clip quoting the author's motivational article. Light on practical detail.",
@@ -495,7 +1037,8 @@
 "v": 1,
 "m": 6,
 "mx": 1,
-"lo": 1
+"lo": 1,
+"st": "wake"
 },
 {
 "id": "2132331152421917043",
@@ -520,7 +1063,7 @@
 "d": "2026-12-13",
 "a": "2026-12-15",
 "s": "bl",
-"sh": "career",
+"sh": "mind",
 "ty": "article",
 "ti": "Greg Isenberg: learning anything with AI agents",
 "su": "An article on using Claude, ChatGPT, Gemini and Grok agents as a system for learning a subject in depth.",
@@ -532,7 +1075,8 @@
 ],
 "im": "media/HZcomNoWwAAWHZ-.jpg",
 "m": 10,
-"mx": 1
+"mx": 1,
+"st": "learn"
 },
 {
 "id": "2132203402209759607",
@@ -563,7 +1107,7 @@
 "d": "2026-12-13",
 "a": "2026-12-15",
 "s": "bl",
-"sh": "career",
+"sh": "mind",
 "ty": "article",
 "ti": "Dan Koe: lost in your 20s (second share)",
 "su": "A reaction clip that quotes the same Dan Koe article.",
@@ -577,7 +1121,8 @@
 "v": 1,
 "m": 15,
 "mx": 1,
-"g": "koe-lost-in-20s"
+"g": "koe-lost-in-20s",
+"st": "wake"
 },
 {
 "id": "2132187013113868793",
@@ -586,7 +1131,7 @@
 "d": "2026-12-13",
 "a": "2026-12-15",
 "s": "bl",
-"sh": "career",
+"sh": "mind",
 "ty": "image",
 "ti": "Systems thinking: an image guide",
 "su": "Shares BookNote's image series on applying systems thinking.",
@@ -598,7 +1143,8 @@
 ],
 "im": "media/HZbDr1xWAAAZAHb.jpg",
 "m": 6,
-"mx": 1
+"mx": 1,
+"st": "think"
 },
 {
 "id": "2132179248236679329",
@@ -640,7 +1186,7 @@
 "d": "2026-12-13",
 "a": "2026-12-15",
 "s": "b",
-"sh": "career",
+"sh": "mind",
 "ty": "article",
 "ti": "Essay: not spending 2027 as the same person",
 "su": "An essay on how people adapt to their circumstances and how to choose a change deliberately.",
@@ -652,7 +1198,8 @@
 ],
 "im": "media/HZcDiOTagAAeDMZ.jpg",
 "m": 10,
-"mx": 1
+"mx": 1,
+"st": "wake"
 },
 {
 "id": "2132160817512751474",
@@ -686,7 +1233,7 @@
 "d": "2026-12-13",
 "a": "2026-12-15",
 "s": "bl",
-"sh": "career",
+"sh": "mind",
 "ty": "article",
 "ti": "The Principles of Learning Faster",
 "su": "Quotes an article on why consuming more information is not the same as learning, and what to do instead.",
@@ -699,7 +1246,8 @@
 "im": "media/HQ-Xup0XkAAQ4nT.jpg",
 "m": 10,
 "mx": 1,
-"g": "learning-faster-hades"
+"g": "learning-faster-hades",
+"st": "learn"
 },
 {
 "id": "2132105411507761570",
@@ -728,10 +1276,10 @@
 "d": "2026-12-13",
 "a": "2026-12-15",
 "s": "bl",
-"sh": "career",
+"sh": "mind",
 "ty": "article",
 "ti": "A 90-day plan for changing habits, focus and identity",
-"su": "An article laying out a free 90-day personal plan.",
+"su": "A free plan in three phases: subtract the leaks, build one skill and one body habit, then raise the stakes. Includes a 60-minute setup and a \"never miss twice\" rule.",
 "ln": [
 [
 "X Article: 90-day plan",
@@ -785,14 +1333,15 @@
 "d": "2026-12-13",
 "a": "2026-12-15",
 "s": "bl",
-"sh": "career",
+"sh": "mind",
 "ty": "image",
 "ti": "Game theory applied to everyday decisions",
 "su": "An 11-image guide to using game theory.",
 "ln": [],
 "im": "media/HZXlydoWgAAE9GP.jpg",
 "m": 7,
-"mx": 1
+"mx": 1,
+"st": "think"
 },
 {
 "id": "2131865530713673733",
@@ -813,7 +1362,8 @@
 ],
 "im": "media/HZXoZpNWMAASNs3.jpg",
 "m": 5,
-"mx": 1
+"mx": 1,
+"st": "speak"
 },
 {
 "id": "2131833629202673731",
@@ -822,7 +1372,7 @@
 "d": "2026-12-12",
 "a": "2026-12-15",
 "s": "bl",
-"sh": "career",
+"sh": "mind",
 "ty": "image",
 "ti": "7 rules for learning a skill faster",
 "su": "Seven image cards summarising the author's article on the principles of learning.",
@@ -835,7 +1385,8 @@
 "im": "media/HZXJRM3XMAAhd0O.jpg",
 "m": 8,
 "mx": 1,
-"g": "learning-faster-hades"
+"g": "learning-faster-hades",
+"st": "learn"
 },
 {
 "id": "2131799171032293633",
@@ -884,7 +1435,7 @@
 "d": "2026-12-12",
 "a": "2026-12-15",
 "s": "bl",
-"sh": "career",
+"sh": "mind",
 "ty": "article",
 "ti": "Neuroplasticity: how repetition shapes habits and willpower",
 "su": "Recommends an article on retraining habits through repetition, and suggests discussing it with ChatGPT.",
@@ -918,7 +1469,8 @@
 ],
 "im": "media/HVhbzqcbMAAxo-n.png",
 "m": 12,
-"mx": 1
+"mx": 1,
+"st": "craft"
 },
 {
 "id": "2131639257207091384",
@@ -1056,14 +1608,15 @@
 "d": "2026-12-11",
 "a": "2026-12-15",
 "s": "bl",
-"sh": "career",
+"sh": "mind",
 "ty": "post",
 "ti": "Topics worth studying: game theory, systems thinking, probability and more",
 "su": "A plain list of subjects for better thinking, with no linked resources.",
 "ln": [],
 "m": 1,
 "mx": 1,
-"lo": 1
+"lo": 1,
+"st": "learn"
 },
 {
 "id": "2131415191913124086",
@@ -1121,7 +1674,8 @@
 "ln": [],
 "im": "media/HZQl5jVawAAvaYn.jpg",
 "m": 4,
-"mx": 1
+"mx": 1,
+"st": "speak"
 },
 {
 "id": "2131363164378013792",
@@ -1568,7 +2122,7 @@
 "d": "2026-12-06",
 "a": "2026-12-15",
 "s": "b",
-"sh": "career",
+"sh": "mind",
 "ty": "article",
 "ti": "Dan Koe's one-day life reset, applied with an AI assistant (Chinese)",
 "su": "Suggests giving the article link to ChatGPT, Claude or Gemini and asking how to apply it to a specific goal.",
@@ -1581,7 +2135,8 @@
 "im": "media/G-efypCbQAEEi8a.jpg",
 "m": 20,
 "mx": 1,
-"g": "koe-one-day-reset"
+"g": "koe-one-day-reset",
+"st": "wake"
 },
 {
 "id": "2129473998551740783",
@@ -1630,7 +2185,7 @@
 "d": "2026-12-06",
 "a": "2026-12-15",
 "s": "b",
-"sh": "career",
+"sh": "mind",
 "ty": "article",
 "ti": "Dan Koe's one-day life reset: a prompt for applying it (Korean)",
 "su": "Offers a prompt that asks an AI which parts of the article fit you and to pick three things to do now.",
@@ -1643,7 +2198,8 @@
 "im": "media/G-efypCbQAEEi8a.jpg",
 "m": 20,
 "mx": 1,
-"g": "koe-one-day-reset"
+"g": "koe-one-day-reset",
+"st": "wake"
 },
 {
 "id": "2129256662951407735",
@@ -1994,7 +2550,8 @@
 ],
 "im": "amplify_video_thumb/2128763504270405632/img/TUe8pAoLXH8_9VSU.jpg",
 "v": 1,
-"m": 2
+"m": 2,
+"st": "speak"
 },
 {
 "id": "2128782264414724337",
@@ -2015,7 +2572,8 @@
 ],
 "im": "amplify_video_thumb/2128531816114241536/img/E9fQiCbKGf8KZs11.jpg",
 "v": 1,
-"m": 3
+"m": 3,
+"st": "endure"
 },
 {
 "id": "2128766619312931064",
@@ -2073,7 +2631,8 @@
 "ln": [],
 "im": "media/HYqGfqKbkAAgg9d.jpg",
 "m": 3,
-"mx": 1
+"mx": 1,
+"st": "speak"
 },
 {
 "id": "2128617858578157980",
@@ -2431,10 +2990,10 @@
 "d": "2026-11-30",
 "a": "2026-12-15",
 "s": "bl",
-"sh": "career",
+"sh": "mind",
 "ty": "article",
-"ti": "Dan Koe: How to fix your entire life in 1 day (Chinese intro)",
-"su": "Recommends setting aside a day to read the article and work through its exercises on procrastination and direction.",
+"ti": "Dan Koe: How to fix your entire life in 1 day",
+"su": "Recommends setting aside a day to read the article and work through its exercises on procrastination and direction. The post is in Chinese; the linked article is in English.",
 "ln": [
 [
 "X Article: How to fix your entire life in 1 day",
@@ -2445,7 +3004,8 @@
 "v": 1,
 "m": 20,
 "mx": 1,
-"g": "koe-one-day-reset"
+"g": "koe-one-day-reset",
+"st": "wake"
 },
 {
 "id": "2127410267289964553",
@@ -2555,7 +3115,8 @@
 "ln": [],
 "im": "amplify_video_thumb/2127043115253112832/img/UA0bptSmM9mEf4hV.jpg",
 "v": 1,
-"m": 1
+"m": 1,
+"st": "learn"
 },
 {
 "id": "2127040105651036598",
@@ -2608,7 +3169,8 @@
 "ln": [],
 "im": "amplify_video_thumb/2126954495251034112/img/G1wPuNiFNS_evIKS.jpg",
 "v": 1,
-"m": 1
+"m": 1,
+"st": "learn"
 },
 {
 "id": "2126982871542050835",
@@ -3332,7 +3894,8 @@
 ],
 "im": "media/HXzU1i7boAAQUk2.jpg",
 "m": 3,
-"mx": 1
+"mx": 1,
+"st": "speak"
 },
 {
 "id": "2124507650666983841",
@@ -3490,7 +4053,8 @@
 ],
 "im": "media/HXaVsx1aAAEeJeG.jpg",
 "m": 10,
-"mx": 1
+"mx": 1,
+"st": "endure"
 },
 {
 "id": "2123751964735602905",
@@ -3672,14 +4236,15 @@
 "d": "2026-11-19",
 "a": "2026-12-15",
 "s": "b",
-"sh": "career",
+"sh": "mind",
 "ty": "video",
 "ti": "Professor Jiang on game theory in life (5 min)",
 "su": "A short lecture clip on applying game theory to personal decisions.",
 "ln": [],
 "im": "amplify_video_thumb/2123314165217738752/img/9avh-Xq7UH9NJz_M.jpg",
 "v": 1,
-"m": 5
+"m": 5,
+"st": "think"
 },
 {
 "id": "2123076993075851265",
@@ -3733,7 +4298,8 @@
 "su": "Argues for spending months on how core systems work internally rather than skimming many topics.",
 "ln": [],
 "m": 2,
-"mx": 1
+"mx": 1,
+"st": "craft"
 },
 {
 "id": "2122327324632686967",
@@ -4160,7 +4726,7 @@
 "d": "2026-11-14",
 "a": "2026-11-17",
 "s": "b",
-"sh": "career",
+"sh": "mind",
 "ty": "video",
 "ti": "Short clip on discipline and purpose (15 s)",
 "su": "A brief motivational video the poster rewatches when losing discipline.",
@@ -4168,7 +4734,8 @@
 "im": "amplify_video_thumb/2121503286574665729/img/b1R-Gxn5E1WVIFnr.jpg",
 "v": 1,
 "m": 1,
-"lo": 1
+"lo": 1,
+"st": "wake"
 },
 {
 "id": "2121927074940412294",
@@ -4200,7 +4767,8 @@
 "ln": [],
 "im": "media/HXA5legbYAApFnw.jpg",
 "m": 4,
-"mx": 1
+"mx": 1,
+"st": "speak"
 },
 {
 "id": "2121706023950090340",
@@ -4243,7 +4811,8 @@
 "im": "amplify_video_thumb/2121585141424222208/img/_UNy8ynxmMAf-Uyl.jpg",
 "v": 1,
 "m": 2,
-"mx": 1
+"mx": 1,
+"st": "endure"
 },
 {
 "id": "2120185628776165467",
@@ -4442,7 +5011,8 @@
 "ln": [],
 "a": "2026-11-09",
 "m": 6,
-"mx": 1
+"mx": 1,
+"st": "wake"
 },
 {
 "id": "2119737605571195180",
@@ -4521,7 +5091,8 @@
 "im": "media/HWd_jVCWkAA4oLG?format=png&name=360x360",
 "a": "2026-11-06",
 "m": 6,
-"mx": 1
+"mx": 1,
+"st": "craft"
 },
 {
 "id": "2119285133668991144",
@@ -4562,7 +5133,8 @@
 "v": 1,
 "a": "2026-11-07",
 "m": 5,
-"mx": 1
+"mx": 1,
+"st": "endure"
 },
 {
 "id": "2119083309896524234",
@@ -4816,7 +5388,8 @@
 "im": "media/HWWR7pWbsAAMvgp?format=jpg&name=360x360",
 "a": "2026-11-05",
 "m": 1,
-"mx": 1
+"mx": 1,
+"st": "craft"
 },
 {
 "id": "2118419644209828151",
@@ -5001,7 +5574,8 @@
 "im": "media/HWGzojFbsAAZdvb?format=jpg&name=360x360",
 "a": "2026-11-02",
 "m": 1,
-"mx": 1
+"mx": 1,
+"st": "build"
 },
 {
 "id": "2117074214083838004",
@@ -5041,13 +5615,14 @@
 "h": "@shipranotes",
 "d": "2026-11-01",
 "s": "bl",
-"sh": "career",
+"sh": "mind",
 "ty": "video",
 "ti": "How people who never feel lazy think",
 "su": "A 2-minute explainer on the mindset behind consistent action.",
 "ln": [],
 "m": 2,
-"a": "2026-11-01"
+"a": "2026-11-01",
+"st": "endure"
 },
 {
 "id": "2116949223727919238",
@@ -5244,7 +5819,8 @@
 "ln": [],
 "a": "2026-10-31",
 "m": 3,
-"mx": 1
+"mx": 1,
+"st": "craft"
 },
 {
 "id": "2116412939154710913",
@@ -5428,7 +6004,8 @@
 "ln": [],
 "a": "2026-10-28",
 "m": 3,
-"mx": 1
+"mx": 1,
+"st": "craft"
 },
 {
 "id": "2115352066822734060",
@@ -5443,7 +6020,8 @@
 "ln": [],
 "a": "2026-10-28",
 "m": 3,
-"mx": 1
+"mx": 1,
+"st": "craft"
 },
 {
 "id": "2115075154393042980",
@@ -5463,7 +6041,8 @@
 ],
 "a": "2026-10-27",
 "m": 3,
-"mx": 1
+"mx": 1,
+"st": "speak"
 },
 {
 "id": "2115102978848022571",
@@ -5970,7 +6549,8 @@
 "v": 1,
 "a": "2026-10-19",
 "m": 5,
-"mx": 1
+"mx": 1,
+"st": "endure"
 },
 {
 "id": "2112179474649448960",
@@ -6002,7 +6582,8 @@
 "ln": [],
 "a": "2026-10-20",
 "m": 3,
-"mx": 1
+"mx": 1,
+"st": "speak"
 },
 {
 "id": "2112138787748987188",
@@ -6018,7 +6599,8 @@
 "v": 1,
 "a": "2026-10-19",
 "m": 5,
-"mx": 1
+"mx": 1,
+"st": "speak"
 },
 {
 "id": "2110621902469480573",
@@ -6034,7 +6616,8 @@
 "im": "media/HUpvWrgbcAAjkbv?format=png&name=900x900",
 "a": "2026-10-15",
 "m": 1,
-"mx": 1
+"mx": 1,
+"st": "speak"
 },
 {
 "id": "2110697582813168121",
@@ -6050,7 +6633,8 @@
 "lo": 1,
 "a": "2026-10-15",
 "m": 1,
-"mx": 1
+"mx": 1,
+"st": "speak"
 },
 {
 "id": "2094406565163855968",
@@ -6058,11 +6642,16 @@
 "h": "@MaxTorchbearer",
 "d": "2026-08-31",
 "s": "b",
-"sh": "career",
+"sh": "mind",
 "ty": "video",
-"ti": "How to consistently improve",
-"su": "A short clip on a repeatable method for getting better.",
-"ln": [],
+"ti": "Stop trying to improve your whole life at once",
+"su": "Links an article by Max on why several good goals stall when they compete for the same hours, attention or recovery, and how to choose which one to push now.",
+"ln": [
+[
+"X Article by Max",
+"https://x.com/i/status/2094183255486697719"
+]
+],
 "im": "amplify_video_thumb/2094406544079175680/img/HHe7IPIfnXqu4-AU.jpg",
 "v": 1,
 "lo": 1,
@@ -6076,7 +6665,7 @@
 "h": "@MaxTorchbearer",
 "d": "2026-11-09",
 "s": "bl",
-"sh": "career",
+"sh": "mind",
 "ty": "video",
 "ti": "The goldmine you wish you'd found earlier",
 "su": "A motivation clip about finding the right resource and getting there twice as fast.",
@@ -6086,7 +6675,8 @@
 "lo": 1,
 "a": "2026-11-09",
 "m": 5,
-"mx": 1
+"mx": 1,
+"st": "wake"
 },
 {
 "id": "2119269630363476114",

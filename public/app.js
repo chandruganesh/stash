@@ -12,7 +12,7 @@ let DATA = { shelves:{}, items:[], paths:{} }, BASE = [], INBOX = [];
 let STATE = blankState();
 const F = { q:'', shelf:null, type:null, source:'all', time:0, sort:'new', view:'grid', focusIdx:0, nav:'home', todaySalt:0 };
 let store;
-function blankState(){ return { star:{}, done:{}, later:{}, notes:{}, progress:{}, moves:{}, shelfNames:{}, prefs:{ theme:'dark', showLow:false } }; }
+function blankState(){ return { star:{}, done:{}, later:{}, notes:{}, journey:{}, progress:{}, moves:{}, shelfNames:{}, prefs:{ theme:'dark', showLow:false } }; }
 
 /* ================= persistence ================= */
 const localStore = {
@@ -96,7 +96,7 @@ async function firebaseStore(){
   };
 }
 
-let saveT, dirty = false, SAVED = null; const KINDS = ['star','done','later','notes','progress','moves','shelfNames','prefs'];
+let saveT, dirty = false, SAVED = null; const KINDS = ['star','done','later','notes','journey','progress','moves','shelfNames','prefs'];
 const clone = o => JSON.parse(JSON.stringify(o));
 function persist(){ dirty = true; clearTimeout(saveT); saveT = setTimeout(flush, 400); }
 function diffState(){ const ch = [];
@@ -193,7 +193,8 @@ function renderStats(){
 }
 
 function pickToday(){
-  const busy = new Set(inProgress().map(i => i.id)), busyG = new Set(inProgress().filter(i => i.g).map(i => i.g));
+  const step = currentStep(); // shown in its own card above
+  const busy = new Set([...inProgress().map(i => i.id), ...(step ? [step.it.id] : [])]), busyG = new Set(inProgress().filter(i => i.g).map(i => i.g));
   const pool = dedupe(DATA.items.filter(i => visible(i) && !STATE.done[i.id] && !busy.has(i.id) && !(i.g && busyG.has(i.g))));
   const seed = today() + ':' + F.todaySalt, pick = types => seeded(pool.filter(i => types.includes(i.ty)), seed)[0];
   return [['🎬 Watch', pick(['video'])], ['📖 Read', pick(READ)], ['🛠️ Try', pick(TRY)]].filter(x => x[1]);
@@ -203,11 +204,11 @@ function renderToday(){
   $('#today').innerHTML = t.length ? t.map(([l, it]) => card(it, { label:l })).join('') : `<div class="empty">You've finished everything. Impressive.</div>`;
 }
 function renderContinue(){
-  const prog = inProgress(); const c = [...prog, ...DATA.items.filter(i => STATE.notes[i.id] && !STATE.done[i.id] && !prog.includes(i))].slice(0, 10);
+  const step = currentStep()?.it.id, prog = inProgress().filter(i => i.id !== step); const c = [...prog, ...DATA.items.filter(i => i.id !== step && STATE.notes[i.id] && !STATE.done[i.id] && !prog.includes(i))].slice(0, 10);
   $('#continue-block').hidden = !c.length; $('#continue').innerHTML = c.map(x => card(x, { label: STATE.progress[x.id]?.t ? '▶ ' + (STATE.progress[x.id].est ? '~' : '') + fmtClock(STATE.progress[x.id].t) : STATE.progress[x.id] ? '▶ Started' : '📝 Note' })).join('');
 }
 function renderFresh(){
-  const shown = new Set([...pickToday().map(x => x[1].id), ...inProgress().map(i => i.id), ...DATA.items.filter(i => STATE.notes[i.id]).map(i => i.id)]);
+  const shown = new Set([currentStep()?.it.id, ...pickToday().map(x => x[1].id), ...inProgress().map(i => i.id), ...DATA.items.filter(i => STATE.notes[i.id]).map(i => i.id)]);
   const shownG = new Set(DATA.items.filter(i => shown.has(i.id) && i.g).map(i => i.g));
   const f = dedupe(DATA.items.filter(i => visible(i) && isFresh(i) && !STATE.done[i.id] && !shown.has(i.id) && !(i.g && shownG.has(i.g))).sort((a,b) => (b.a||b.d).localeCompare(a.a||a.d) || b.d.localeCompare(a.d)));
   $('#fresh-block').hidden = !f.length;
@@ -234,6 +235,64 @@ function renderPath(){
   $('#path-prog').textContent = `${d}/${list.length} done`;
   $('#path').innerHTML = list.map((it, i) => `<li class="step ${STATE.done[it.id] ? 'ok' : ''} ${i === nextIdx ? 'next' : ''}" data-id="${it.id}" tabindex="0" role="button">
     <span class="dot">${STATE.done[it.id] ? '✓' : i + 1}</span><div><b>${esc(it.ti)}</b><small>${TYPES[it.ty]}${it.m ? ' · ' + mins(it) : ''}${i === nextIdx ? ' · <em>Up next</em>' : ''}</small></div></li>`).join('');
+}
+
+/* ================= Becoming: the ordered path through the library ================= */
+// Each chapter has steps (spark → learn → do → reflect). Every other post belongs to a chapter by its own "st", else by its shelf.
+const J = () => DATA.journey || { chapters:[], shelf:{} };
+const jOf = it => it.st || J().shelf[sKey(it)] || 'craft';
+const jSteps = c => c.steps.map(s => ({ ...s, c, it: DATA.items.find(i => i.id === s.id) })).filter(s => s.it);
+const jState = id => STATE.journey[id] || {};
+const jDone = s => !!jState(s.id).at;
+let jOpen = null, jPick = null;
+function currentStep(){
+  const all = J().chapters.flatMap(jSteps);
+  if (jPick) { const p = all.find(s => s.id === jPick); if (p && !jDone(p)) return p; jPick = null; }
+  // continue in the chapter worked on last, so starting anywhere is fine; otherwise the first unfinished step
+  const last = all.filter(s => jState(s.id).at).sort((a, b) => jState(b.id).at - jState(a.id).at)[0];
+  return (last && all.find(s => s.c === last.c && !jDone(s))) || all.find(s => !jDone(s)) || null;
+}
+function stepCard(s){
+  const st = jState(s.id), it = s.it, seen = !!STATE.done[it.id], n = J().chapters.indexOf(s.c) + 1;
+  return `<div class="jr-card" style="--c:${s.c.color}">
+    <p class="jr-eyebrow">${s.c.emoji} Chapter ${n} · ${esc(s.c.name)} <span>${esc(s.c.virtue)}</span></p>
+    <p class="jr-spark">${esc(s.spark)}</p>
+    <div class="jr-row ${seen ? 'ok' : ''}"><span class="jr-k">Learn</span><div class="jr-main"><b>${esc(it.ti)}</b><small>${TYPES[it.ty] || it.ty}${it.m ? ' · ' + mins(it) : ''}</small></div>
+      <div class="jr-btns"><button class="btn small" data-view="${it.id}">Open</button><button class="btn small ghost" data-open="${it.id}">Details</button></div></div>
+    <button class="jr-row jr-do ${st.did ? 'ok' : ''}" data-jdid="${s.id}" aria-pressed="${!!st.did}"><span class="jr-k">Do</span><div class="jr-main"><b>${esc(s.do)}</b><small>${st.did ? 'Done. Well kept.' : 'Tap when you have done it'}</small></div><span class="jr-check" aria-hidden="true">${st.did ? '✓' : ''}</span></button>
+    <label class="jr-row jr-ref"><span class="jr-k">Reflect</span><textarea data-jref="${s.id}" rows="2" maxlength="600" placeholder="One line: what changed, or what did you notice?">${esc(st.r || '')}</textarea></label>
+    <button class="btn primary jr-finish" data-jfin="${s.id}" ${st.did ? '' : 'disabled'}>${st.did ? 'Finish this step' : 'Do it first, then finish'}</button></div>`;
+}
+function renderJourney(){
+  const ch = J().chapters, all = ch.flatMap(jSteps), cur = currentStep();
+  $('#jr-home-block').hidden = !all.length; if (!all.length) return;
+  $('#jr-home').innerHTML = cur ? stepCard(cur) : `<div class="empty">You have walked the whole path. Write a new mission and begin again.</div>`;
+  if (F.nav !== 'becoming') { $('#jr-list').innerHTML = ''; return; }
+  const [m1, m2] = J().motto.split(/(?<=\.)\s/);
+  $('#jr-motto').innerHTML = `${esc(m1)} <em>${esc(m2 || '')}</em>`;
+  if (document.activeElement !== $('#jr-mission')) $('#jr-mission').value = STATE.prefs.mission || J().mission;
+  $('#jr-sum').textContent = `${all.filter(jDone).length} of ${all.length} steps walked. The order is a suggestion: open any chapter and start there if it calls you.`;
+  const open = jOpen ?? cur?.c.k;
+  $('#jr-list').innerHTML = ch.map((c, i) => {
+    const steps = jSteps(c), d = steps.filter(jDone).length, ids = new Set(c.steps.map(s => s.id)), groups = new Set(steps.map(s => s.it.g).filter(Boolean));
+    const more = c.k === open ? dedupe(DATA.items.filter(x => visible(x) && jOf(x) === c.k && !ids.has(x.id) && !(x.g && groups.has(x.g)))).sort((a, b) => !!STATE.done[a.id] - !!STATE.done[b.id] || (a.m || 5) - (b.m || 5)) : [];
+    return `<li class="jr-ch ${c.k === open ? 'open' : ''} ${d === steps.length ? 'full' : ''}" style="--c:${c.color}">
+      <button class="jr-head" data-jch="${c.k}" aria-expanded="${c.k === open}"><span class="jr-n">${d === steps.length ? '✓' : i + 1}</span><span class="jr-t"><b>${esc(c.name)}</b><small>${esc(c.virtue)}</small></span><span class="jr-p">${d}/${steps.length}</span></button>
+      ${c.k === open ? `<div class="jr-body"><p class="jr-why">${esc(c.why)}</p>
+        ${steps.map(s => s === cur || s.id === cur?.id ? stepCard(s) : `<button class="jr-step ${jDone(s) ? 'ok' : ''}" data-jpick="${s.id}"><span class="dot">${jDone(s) ? '✓' : '○'}</span><span><b>${esc(s.it.ti)}</b><small>${jDone(s) && jState(s.id).r ? '“' + esc(jState(s.id).r) + '”' : esc(s.do)}</small></span></button>`).join('')}
+        ${more.length ? `<details class="jr-more"><summary>${more.length === 1 ? '1 more saved post belongs here' : more.length + ' more saved posts belong here, shortest first'}</summary>${more.map(x => `<button class="jr-post" data-open="${x.id}"><b>${esc(x.ti)}</b><small>${shelfOf(x).emoji} ${TYPES[x.ty] || x.ty}${x.m ? ' · ' + mins(x) : ''}${STATE.done[x.id] ? ' · ✓ done' : ''}</small></button>`).join('')}</details>` : ''}</div>` : ''}</li>`;
+  }).join('');
+}
+function jSet(id, patch){ STATE.journey[id] = { ...jState(id), ...patch }; for (const k in STATE.journey[id]) if (STATE.journey[id][k] == null) delete STATE.journey[id][k]; persist(); }
+function journeyClick(t){
+  const did = t.closest('[data-jdid]'); if (did) { const id = did.dataset.jdid; jSet(id, { did: jState(id).did ? null : Date.now() }); renderJourney(); return true; }
+  const fin = t.closest('[data-jfin]'); if (fin) { const id = fin.dataset.jfin; const c = J().chapters.find(c => c.steps.some(s => s.id === id));
+    jSet(id, { at: Date.now() }); STATE.done[id] ||= Date.now(); jPick = null; jOpen = null; persist(); renderAll(false);
+    toast(jSteps(c).every(jDone) ? `${c.name} complete. ${c.virtue} earned.` : 'Step walked ✓'); return true; }
+  const ch = t.closest('[data-jch]'); if (ch) { const cur = jOpen ?? currentStep()?.c.k; jOpen = cur === ch.dataset.jch ? '' : ch.dataset.jch; renderJourney(); return true; }
+  const pk = t.closest('[data-jpick]'); if (pk) { const id = pk.dataset.jpick;
+    if (jState(id).at) openSheet(id); else { jPick = id; jOpen = J().chapters.find(c => c.steps.some(s => s.id === id)).k; renderAll(false); document.querySelector('#jr-list .jr-card')?.scrollIntoView({ behavior:'smooth', block:'center' }); } return true; }
+  return false;
 }
 
 function ring(p, c){ const r = 12, C = 2 * Math.PI * r;
@@ -688,7 +747,7 @@ function applyTheme(){
 }
 function download(name, text, type){ const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([text], { type })); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 2000); }
 function exportLib(kind){
-  const rows = DATA.items.map(i => ({ title:i.ti, summary:i.su, shelf:shelfOf(i).name, type:i.ty, minutes:i.m || '', author:i.h || '', posted:i.d, saved:i.a || i.d, url:postUrl(i), links:(i.ln||[]).map(l => l[1]).join(' '), starred:!!STATE.star[i.id], done:!!STATE.done[i.id], later:!!STATE.later[i.id], note:STATE.notes[i.id] || '' }));
+  const rows = DATA.items.map(i => ({ title:i.ti, summary:i.su, shelf:shelfOf(i).name, type:i.ty, minutes:i.m || '', author:i.h || '', posted:i.d, saved:i.a || i.d, url:postUrl(i), links:(i.ln||[]).map(l => l[1]).join(' '), starred:!!STATE.star[i.id], done:!!STATE.done[i.id], later:!!STATE.later[i.id], note:STATE.notes[i.id] || '', chapter:J().chapters.find(c => c.k === jOf(i))?.name || '', reflection:jState(i.id).r || '' }));
   const stamp = today();
   if (kind === 'json') download(`stash-${stamp}.json`, JSON.stringify(rows, null, 2), 'application/json');
   else if (kind === 'csv') { const keys = Object.keys(rows[0]); download(`stash-${stamp}.csv`, [keys.join(','), ...rows.map(r => keys.map(k => `"${String(r[k]).replace(/"/g, '""')}"`).join(','))].join('\n'), 'text/csv'); }
@@ -704,8 +763,9 @@ async function shareItem(it){
 /* ================= navigation & events ================= */
 function go(nav){
   F.nav = nav;
-  ['home','library','ask','me'].forEach(n => $('#v-' + n).hidden = n !== nav);
+  ['home','becoming','library','ask','me'].forEach(n => $('#v-' + n).hidden = n !== nav);
   document.querySelectorAll('[data-nav]').forEach(b => b.classList.toggle('on', b.dataset.nav === nav));
+  renderJourney();
   if (nav === 'me') renderMe();
   if (nav === 'ask') setTimeout(() => $('#q-ask').focus(), 50);
   window.scrollTo({ top:0 });
@@ -716,7 +776,7 @@ function toggle(kind, id){
   if (kind === 'done' && STATE.done[id]) toast('Nice, marked done ✓');
 }
 function renderAll(full = true){
-  renderBanner(); renderStats(); renderToday(); renderContinue(); renderFresh(); renderPathsHome();
+  renderBanner(); renderStats(); renderJourney(); renderToday(); renderContinue(); renderFresh(); renderPathsHome();
   renderShelves(); renderPath(); renderActive(); renderList();
   if (F.nav === 'me') renderMe();
   if (F.nav === 'ask') renderChat();
@@ -749,6 +809,9 @@ function wire(){
   document.addEventListener('submit', e => { if (e.target.id === 'chat-form') return; if (e.target.id === 'add-form') { e.preventDefault(); saveAdd(e.target); } });
   document.addEventListener('change', e => { if (e.target.id === 'vw-pos' && VW) { e.target.dataset.touched = 1; const t = parseClock(e.target.value); if (t != null) { VW.manual = true; STATE.progress[VW.it.id] = { ...STATE.progress[VW.it.id], t, est:0, at:Date.now() }; persist(); toast('Position saved: ' + fmtClock(t)); } } });
   addEventListener('popstate', () => { if (VW) closeViewer(); });
+  document.addEventListener('input', e => {
+    if (e.target.dataset?.jref) jSet(e.target.dataset.jref, { r: e.target.value.trim() || null });
+    if (e.target.id === 'jr-mission') { const v = e.target.value.trim(); if (v && v !== J().mission) STATE.prefs.mission = v; else delete STATE.prefs.mission; persist(); } });
   document.addEventListener('input', e => { if (e.target.id === 'note') { const id = e.target.dataset.id, v = e.target.value.trim(); if (v) STATE.notes[id] = v; else delete STATE.notes[id]; persist(); } });
   document.addEventListener('change', e => { if (e.target.id === 'move') { const id = e.target.dataset.id, k = e.target.value, it = DATA.items.find(i => i.id === id);
     if (k === it.sh) delete STATE.moves[id]; else STATE.moves[id] = k; persist(); renderAll(false); openSheet(id); toast('Moved ✓'); } });
@@ -765,6 +828,7 @@ function wire(){
     const vl = t.closest('[data-vlink]'); if (vl && VW) { e.preventDefault(); pushView(linkSource(vl.dataset.vlink)); return; }
     const xq = t.closest('[data-xq]'); if (xq && VW && !t.closest('video') && !t.closest('a') && !t.closest('img')) { const cur = VW.stack.length ? VW.stack[VW.stack.length - 1] : VW.srcs[VW.tab]; if (cur.x && cur.x.q) pushView({ kind:'xpost', label:'Quoted post', x: cur.x.q }); return; }
     const zm = t.closest('[data-zoom]'); if (zm) { lightbox(zm.dataset.zoom); return; }
+    if (journeyClick(t)) return;
     const nv = t.closest('[data-nav]'); if (nv) { go(nv.dataset.nav); return; }
     const ex = t.closest('[data-export]'); if (ex) { exportLib(ex.dataset.export); return; }
     const ak = t.closest('[data-ask]'); if (ak) { if (F.nav !== 'ask') go('ask'); sendChat(ak.dataset.ask); return; }

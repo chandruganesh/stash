@@ -34,6 +34,17 @@ for (const [k, path] of Object.entries(lib.paths || {})) {
     if (!it) E(`path ${k}: unknown item ${id}`); else if (it.sh !== k) E(`path ${k}: item ${id} is on shelf ${it.sh}`);
     if (seen.has(id)) E(`path ${k}: ${id} listed twice`); seen.add(id); }
 }
+const J = lib.journey;
+if (J) {
+  const keys = new Set(J.chapters.map(c => c.k)), used = new Set();
+  for (const f of ['mission','motto']) if (!J[f]) E(`journey: missing "${f}"`);
+  for (const [sh, k] of Object.entries(J.shelf || {})) { if (!lib.shelves[sh]) E(`journey.shelf: no such shelf "${sh}"`); if (!keys.has(k)) E(`journey.shelf ${sh}: unknown chapter "${k}"`); }
+  for (const sh of Object.keys(lib.shelves)) if (!J.shelf?.[sh]) E(`shelf ${sh}: not mapped to a chapter in journey.shelf`);
+  for (const it of lib.items) if (it.st && !keys.has(it.st)) E(`item ${it.id}: unknown chapter "${it.st}"`);
+  for (const c of J.chapters) for (const s of c.steps) {
+    if (!ids.has(s.id)) E(`chapter ${c.k}: unknown item ${s.id}`); if (used.has(s.id)) E(`chapter ${c.k}: ${s.id} used twice`); used.add(s.id);
+    if (!s.spark || !s.do) E(`chapter ${c.k}: step ${s.id} needs "spark" and "do"`); }
+}
 const groups = {}; for (const it of lib.items) if (it.g) (groups[it.g] ||= []).push(it.id);
 for (const [g, m] of Object.entries(groups)) if (m.length < 2) W(`group ${g} has only one item`);
 warns.forEach(w => console.log('⚠️ ', w));

@@ -1,2 +1,8 @@
 # Stash — private learning vault
 Bookmarks & likes from X, summarised and shelved. App shell in `public/` (Firebase Hosting); content in `data/library.json` is pushed to Firestore (owner-only rules) by the GitHub Action on every push to `main`.
+
+## Becoming (the ordered path)
+`journey` in `data/library.json` holds ten chapters, ordered for a person starting from nothing: Wake, Stand, Rewire, Learn, Think, Endure, Speak, Craft, Build, Offer. Each step is `{id, spark, do}` and follows Spark → Learn → Do → Reflect.
+- Every post belongs to a chapter: by its own `"st"` (a chapter key) if set, otherwise through `journey.shelf[shelf]`. New posts need nothing extra; add `"st"` only when the shelf default is wrong.
+- A new shelf must be added to `journey.shelf`. Keep steps few: swap one in only if it is clearly better than an existing step.
+- Progress, reflections and the personal mission live in the owner's state (`journey`, `prefs.mission`), never in this file.
