@@ -12,7 +12,7 @@ let DATA = { shelves:{}, items:[], paths:{} }, BASE = [], INBOX = [];
 let STATE = blankState();
 const F = { q:'', shelf:null, type:null, source:'all', time:0, sort:'new', view:'grid', focusIdx:0, nav:'home', todaySalt:0 };
 let store;
-function blankState(){ return { star:{}, done:{}, later:{}, notes:{}, journey:{}, habits:{}, progress:{}, moves:{}, shelfNames:{}, prefs:{ theme:'dark', showLow:false } }; }
+function blankState(){ return { star:{}, done:{}, later:{}, notes:{}, journey:{}, habits:{}, journal:{}, progress:{}, moves:{}, shelfNames:{}, prefs:{ theme:'dark', showLow:false } }; }
 
 /* ================= persistence ================= */
 const localStore = {
@@ -96,7 +96,7 @@ async function firebaseStore(){
   };
 }
 
-let saveT, dirty = false, SAVED = null; const KINDS = ['star','done','later','notes','journey','habits','progress','moves','shelfNames','prefs'];
+let saveT, dirty = false, SAVED = null; const KINDS = ['star','done','later','notes','journey','habits','journal','progress','moves','shelfNames','prefs'];
 const clone = o => JSON.parse(JSON.stringify(o));
 function persist(){ dirty = true; clearTimeout(saveT); saveT = setTimeout(flush, 400); }
 function diffState(){ const ch = [];
@@ -305,8 +305,17 @@ function renderPlaces(){
   const keys = Object.keys(PL());
   $('#pl-tiles').innerHTML = keys.map(k => { const p = PL()[k], n = habitsOn(k, localDay());
     return `<button class="pl-tile" data-nav="${k}" style="--c:${p.color}"><span class="em" aria-hidden="true">${p.emoji}</span><span><b>${esc(p.title)}</b><small>${n ? `${n} of ${p.practice.length} practised today` : 'Today\'s practice is waiting'}</small></span></button>`; }).join('');
-  for (const k of keys) { const box = $('#pl-' + k); if (!box) continue; if (F.nav !== k) { box.innerHTML = ''; continue; } box.innerHTML = placeHtml(k); }
+  for (const k of keys) { const box = $('#pl-' + k); if (!box) continue; if (F.nav === k && box.contains(document.activeElement) && document.activeElement.id === 'jn') continue; // don't redraw while a note is being written
+    if (F.nav !== k) { box.innerHTML = ''; continue; } box.innerHTML = placeHtml(k); }
 }
+function noteHtml(day){
+  const past = Object.keys(STATE.journal).filter(d => d !== day && STATE.journal[d]).sort().reverse().slice(0, 30);
+  return `<section class="block" id="jn-block"><div class="block-head"><h2>Tonight's note</h2><span class="muted small">${fmtDate(day)}</span></div>
+    <label class="muted small sub" for="jn">Three lines are enough: one win, one miss, and tomorrow's one task.</label>
+    <textarea id="jn" data-day="${day}" rows="4" maxlength="2000" placeholder="Win: &#10;Miss: &#10;Tomorrow: ">${esc(STATE.journal[day] || '')}</textarea>
+    ${past.length ? `<details class="jr-more"><summary>Earlier notes (${past.length})</summary>${past.map(d => `<div class="jn-old"><small>${fmtDate(d)}</small><p>${esc(STATE.journal[d]).replace(/\n/g, '<br>')}</p></div>`).join('')}</details>` : ''}</section>`;
+}
+function openNote(){ go('mind'); setTimeout(() => { $('#jn-block')?.scrollIntoView({ block:'center' }); $('#jn')?.focus({ preventScroll:true }); }, 120); }
 function placeRow(it, i){ return `<button class="jr-step ${STATE.done[it.id] ? 'ok' : ''}" data-open="${it.id}"><span class="dot">${STATE.done[it.id] ? '✓' : i}</span><span><b>${esc(it.ti)}</b><small>${TYPES[it.ty] || it.ty}${it.m ? ' · ' + mins(it) : ''}</small></span></button>`; }
 function placeHtml(k){
   const p = PL()[k], day = localDay(), used = new Set(p.tracks.flatMap(t => t.ids)), find = id => DATA.items.find(i => i.id === id);
@@ -322,6 +331,7 @@ function placeHtml(k){
       <div class="pl-side"><div class="pl-panel"><h2>Last 7 days</h2><div class="pl-week">${week}</div></div>
       ${w ? `<div class="pl-panel"><h2>This week's focus</h2><p class="pl-focus">${esc(w.list[focusHabit(w)])}</p><div class="row-btns"><button class="btn small" data-wnext>Try another</button><button class="btn small ghost" data-open="${w.src}">See the source</button></div></div>` : ''}
       ${next ? `<div class="pl-panel"><h2>Study next</h2><p class="pl-nx"><b>${esc(next.ti)}</b></p><div class="row-btns"><button class="btn small" data-view="${next.id}">Open</button><button class="btn small ghost" data-open="${next.id}">Details</button></div></div>` : ''}</div></section>
+    ${k === 'mind' ? noteHtml(day) : ''}
     ${p.tracks.map((t, i) => { const l = t.ids.map(find).filter(Boolean); return l.length ? `<section class="block"><div class="block-head"><h2>${esc(t.name)}</h2><span class="muted small">${l.filter(x => STATE.done[x.id]).length}/${l.length}</span></div><p class="muted small sub">${esc(t.why)}</p><div class="pl-list">${l.map((x, n) => placeRow(x, n + 1)).join('')}</div></section>` : ''; }).join('')}
     ${rest.length ? `<section class="block"><div class="block-head"><h2>Also saved</h2></div><p class="muted small sub">Newer saves land here until they are given a place above.</p><div class="pl-list">${rest.map(x => placeRow(x, '○')).join('')}</div></section>` : ''}
     ${p.note ? `<p class="muted small pl-note">${esc(p.note)}</p>` : ''}</div>`;
@@ -848,6 +858,7 @@ function wire(){
   document.addEventListener('change', e => { if (e.target.id === 'vw-pos' && VW) { e.target.dataset.touched = 1; const t = parseClock(e.target.value); if (t != null) { VW.manual = true; STATE.progress[VW.it.id] = { ...STATE.progress[VW.it.id], t, est:0, at:Date.now() }; persist(); toast('Position saved: ' + fmtClock(t)); } } });
   addEventListener('popstate', () => { if (VW) closeViewer(); });
   document.addEventListener('input', e => {
+    if (e.target.id === 'jn') { const d = e.target.dataset.day, v = e.target.value; if (v.trim()) STATE.journal[d] = v; else delete STATE.journal[d]; persist(); }
     if (e.target.dataset?.jref) jSet(e.target.dataset.jref, { r: e.target.value.trim() || null });
     if (e.target.id === 'jr-mission') { const v = e.target.value.trim(); if (v && v !== J().mission) STATE.prefs.mission = v; else delete STATE.prefs.mission; persist(); } });
   document.addEventListener('input', e => { if (e.target.id === 'note') { const id = e.target.dataset.id, v = e.target.value.trim(); if (v) STATE.notes[id] = v; else delete STATE.notes[id]; persist(); } });
@@ -929,6 +940,7 @@ function surprise(){
   // Incoming share (Android share sheet) or bookmarklet
   const P = new URLSearchParams(location.search);
   if (P.get('nav')) go(P.get('nav'));
+  if (P.has('note')) openNote();
   if (P.has('url') || P.has('text') || P.has('add')) openAdd({ url: P.get('url') || '', title: P.get('title') || '', text: P.get('text') || '' });
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
     const hadCtl = !!navigator.serviceWorker.controller; let reloaded = false;

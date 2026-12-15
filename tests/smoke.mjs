@@ -36,6 +36,9 @@ for (const [name, vp] of [['desktop', { width:1280, height:900 }], ['phone', { w
     ok(await pg.getAttribute(`#pl-${k} [data-hab]`, 'aria-pressed') === 'true', `${name}: ${k} practice can be ticked`);
     ok(await pg.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${name}: ${k} has no sideways scrolling`);
   }
+  await pg.click('[data-nav=mind] >> visible=true'); await pg.fill('#jn', 'Win: tested'); 
+  await pg.waitForTimeout(600); await pg.goto(file + '?note=1'); await pg.waitForTimeout(800);
+  ok(await pg.evaluate(() => document.activeElement.id === 'jn' && document.activeElement.value === 'Win: tested'), `${name}: the widget's note link opens the saved note`);
   await pg.waitForTimeout(600); await pg.reload(); await pg.waitForTimeout(600);
   ok(await pg.evaluate(id => JSON.parse(localStorage.getItem('stash-state')).journey[id]?.r, first) === 'A test reflection', `${name}: progress is saved after reload`);
   await pg.evaluate(() => localStorage.clear()); await pg.reload(); await pg.waitForTimeout(600);

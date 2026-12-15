@@ -447,3 +447,7 @@ textarea:focus,.add-form input:focus{border-color:var(--acc)}
   .pl-grid{grid-template-columns:minmax(0,1fr)}
   .pl-tiles{gap:10px}.pl-tile{padding:14px 12px;gap:10px;align-items:flex-start;flex-direction:column}
 }
+
+#jn{width:100%;max-width:720px;display:block;margin-top:10px;font-size:1.05rem;line-height:1.5}
+#jn-block label{display:block;margin:0}
+.jn-old{max-width:720px;border-top:1px solid var(--line);padding:12px 0}.jn-old small{color:var(--mute)}.jn-old p{margin:4px 0 0;line-height:1.5}
