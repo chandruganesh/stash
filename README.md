@@ -11,4 +11,6 @@ Bookmarks & likes from X, summarised and shelved. App shell in `public/` (Fireba
 `places` in `data/library.json` drives the two pages: `practice` (daily, tickable), `tracks` (ordered item ids), and `weekly` (Body's focus habit). Posts on the `mind` / `health` shelves that aren't in a track appear under "Also saved" automatically. To place one, add its id to the right track. Ticks live in the owner's state (`habits[YYYY-MM-DD]`).
 
 ## Evening note and the Claude widget
-The Mind page has a nightly note, saved in the owner's state (`journal[YYYY-MM-DD]`). `/?nav=mind&note=1` opens it ready to type; the "Daily Practice" Claude widget links there, so keep that address working. The widget keeps its own ticks and doesn't share them with Stash.
+`/?open=<item id>` opens a post in the viewer, where a video resumes at its saved position. The "Keep Learning" Claude widget uses it (lesson cards and their saved place live in the widget).
+
+The Mind page has a nightly note, saved in the owner's state (`journal[YYYY-MM-DD]`). `/?nav=mind&note=1` opens it ready to type; keep that address working.

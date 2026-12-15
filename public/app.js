@@ -941,6 +941,7 @@ function surprise(){
   const P = new URLSearchParams(location.search);
   if (P.get('nav')) go(P.get('nav'));
   if (P.has('note')) openNote();
+  if (P.has('open') && DATA.items.some(i => i.id === P.get('open'))) openViewer(P.get('open'));
   if (P.has('url') || P.has('text') || P.has('add')) openAdd({ url: P.get('url') || '', title: P.get('title') || '', text: P.get('text') || '' });
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
     const hadCtl = !!navigator.serviceWorker.controller; let reloaded = false;
