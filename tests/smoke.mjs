@@ -29,6 +29,13 @@ for (const [name, vp] of [['desktop', { width:1280, height:900 }], ['phone', { w
   await pg.click('[data-jch=think]'); await pg.click('#jr-list .jr-step'); await pg.waitForTimeout(150);
   ok(await pg.evaluate(() => document.querySelector('.jr-ch.open [data-jch]').dataset.jch === 'think' && !!document.querySelector('.jr-ch.open .jr-card')), `${name}: any chapter can be started out of order`);
   ok(await pg.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${name}: no sideways scrolling`);
+  for (const k of ['mind', 'body']) {
+    await pg.click(`[data-nav=${k}] >> visible=true`); await pg.waitForTimeout(150);
+    ok(await pg.isVisible(`#pl-${k} .pl-panel`) && await pg.evaluate(k => document.querySelectorAll(`#pl-${k} .pl-list .jr-step`).length, k) > 3, `${name}: ${k} page shows practice and study list`);
+    await pg.click(`#pl-${k} [data-hab]`);
+    ok(await pg.getAttribute(`#pl-${k} [data-hab]`, 'aria-pressed') === 'true', `${name}: ${k} practice can be ticked`);
+    ok(await pg.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${name}: ${k} has no sideways scrolling`);
+  }
   await pg.waitForTimeout(600); await pg.reload(); await pg.waitForTimeout(600);
   ok(await pg.evaluate(id => JSON.parse(localStorage.getItem('stash-state')).journey[id]?.r, first) === 'A test reflection', `${name}: progress is saved after reload`);
   await pg.evaluate(() => localStorage.clear()); await pg.reload(); await pg.waitForTimeout(600);

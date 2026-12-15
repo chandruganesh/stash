@@ -12,7 +12,7 @@ let DATA = { shelves:{}, items:[], paths:{} }, BASE = [], INBOX = [];
 let STATE = blankState();
 const F = { q:'', shelf:null, type:null, source:'all', time:0, sort:'new', view:'grid', focusIdx:0, nav:'home', todaySalt:0 };
 let store;
-function blankState(){ return { star:{}, done:{}, later:{}, notes:{}, journey:{}, progress:{}, moves:{}, shelfNames:{}, prefs:{ theme:'dark', showLow:false } }; }
+function blankState(){ return { star:{}, done:{}, later:{}, notes:{}, journey:{}, habits:{}, progress:{}, moves:{}, shelfNames:{}, prefs:{ theme:'dark', showLow:false } }; }
 
 /* ================= persistence ================= */
 const localStore = {
@@ -96,7 +96,7 @@ async function firebaseStore(){
   };
 }
 
-let saveT, dirty = false, SAVED = null; const KINDS = ['star','done','later','notes','journey','progress','moves','shelfNames','prefs'];
+let saveT, dirty = false, SAVED = null; const KINDS = ['star','done','later','notes','journey','habits','progress','moves','shelfNames','prefs'];
 const clone = o => JSON.parse(JSON.stringify(o));
 function persist(){ dirty = true; clearTimeout(saveT); saveT = setTimeout(flush, 400); }
 function diffState(){ const ch = [];
@@ -292,6 +292,44 @@ function journeyClick(t){
   const ch = t.closest('[data-jch]'); if (ch) { const cur = jOpen ?? currentStep()?.c.k; jOpen = cur === ch.dataset.jch ? '' : ch.dataset.jch; renderJourney(); return true; }
   const pk = t.closest('[data-jpick]'); if (pk) { const id = pk.dataset.jpick;
     if (jState(id).at) openSheet(id); else { jPick = id; jOpen = J().chapters.find(c => c.steps.some(s => s.id === id)).k; renderAll(false); document.querySelector('#jr-list .jr-card')?.scrollIntoView({ behavior:'smooth', block:'center' }); } return true; }
+  return false;
+}
+
+/* ================= Mind and Body: daily practice + ordered study ================= */
+const PL = () => DATA.places || {};
+const localDay = (back = 0) => { const x = new Date(); x.setDate(x.getDate() - back); return [x.getFullYear(), String(x.getMonth() + 1).padStart(2, '0'), String(x.getDate()).padStart(2, '0')].join('-'); };
+const habitsOn = (k, day) => PL()[k].practice.filter(p => STATE.habits[day]?.[k + '_' + p.k]).length;
+const weekNo = () => Math.floor((Date.now() - new Date().getTimezoneOffset() * 6e4 + 3 * 864e5) / 6048e5); // weeks start on Monday
+function focusHabit(w){ const f = STATE.prefs.bodyFocus; return f && f.w === weekNo() ? f.i % w.list.length : weekNo() % w.list.length; }
+function renderPlaces(){
+  const keys = Object.keys(PL());
+  $('#pl-tiles').innerHTML = keys.map(k => { const p = PL()[k], n = habitsOn(k, localDay());
+    return `<button class="pl-tile" data-nav="${k}" style="--c:${p.color}"><span class="em" aria-hidden="true">${p.emoji}</span><span><b>${esc(p.title)}</b><small>${n ? `${n} of ${p.practice.length} practised today` : 'Today\'s practice is waiting'}</small></span></button>`; }).join('');
+  for (const k of keys) { const box = $('#pl-' + k); if (!box) continue; if (F.nav !== k) { box.innerHTML = ''; continue; } box.innerHTML = placeHtml(k); }
+}
+function placeRow(it, i){ return `<button class="jr-step ${STATE.done[it.id] ? 'ok' : ''}" data-open="${it.id}"><span class="dot">${STATE.done[it.id] ? '✓' : i}</span><span><b>${esc(it.ti)}</b><small>${TYPES[it.ty] || it.ty}${it.m ? ' · ' + mins(it) : ''}</small></span></button>`; }
+function placeHtml(k){
+  const p = PL()[k], day = localDay(), used = new Set(p.tracks.flatMap(t => t.ids)), find = id => DATA.items.find(i => i.id === id);
+  const groups = new Set([...used].map(find).filter(i => i?.g).map(i => i.g));
+  const rest = dedupe(DATA.items.filter(i => visible(i) && sKey(i) === p.shelf && !used.has(i.id) && !(i.g && groups.has(i.g))));
+  const study = p.tracks.flatMap(t => t.ids.map(find)).filter(Boolean), next = study.find(i => !STATE.done[i.id]);
+  const week = Array.from({ length:7 }, (_, n) => { const dd = localDay(6 - n), c = habitsOn(k, dd), nm = new Date(dd + 'T12:00:00').toLocaleDateString(undefined, { weekday:'short' });
+    return `<div class="pl-day ${n === 6 ? 'now' : ''}"><i style="--h:${Math.round(c / p.practice.length * 100)}%" title="${c} of ${p.practice.length}"></i><small>${nm}</small></div>`; }).join('');
+  const w = p.weekly;
+  return `<div style="--c:${p.color}"><div class="hero"><h1 class="display small-d">${esc(p.title.replace(/ \w+$/, ''))} <em>${esc(p.title.split(' ').pop())}</em></h1><p class="pl-lead">${esc(p.lead)}</p></div>
+    <section class="pl-grid"><div class="pl-panel"><h2>Today's practice</h2>
+      ${p.practice.map(h => { const on = !!STATE.habits[day]?.[k + '_' + h.k]; return `<div class="pl-hab ${on ? 'ok' : ''}"><button data-hab="${k}_${h.k}" aria-pressed="${on}"><span class="jr-check" aria-hidden="true">${on ? '✓' : ''}</span><span><b>${esc(h.t)}</b><small>${esc(h.n)}</small></span></button><button class="link" data-open="${h.src}" aria-label="Source post for ${esc(h.t)}">Why</button></div>`; }).join('')}</div>
+      <div class="pl-side"><div class="pl-panel"><h2>Last 7 days</h2><div class="pl-week">${week}</div></div>
+      ${w ? `<div class="pl-panel"><h2>This week's focus</h2><p class="pl-focus">${esc(w.list[focusHabit(w)])}</p><div class="row-btns"><button class="btn small" data-wnext>Try another</button><button class="btn small ghost" data-open="${w.src}">See the source</button></div></div>` : ''}
+      ${next ? `<div class="pl-panel"><h2>Study next</h2><p class="pl-nx"><b>${esc(next.ti)}</b></p><div class="row-btns"><button class="btn small" data-view="${next.id}">Open</button><button class="btn small ghost" data-open="${next.id}">Details</button></div></div>` : ''}</div></section>
+    ${p.tracks.map((t, i) => { const l = t.ids.map(find).filter(Boolean); return l.length ? `<section class="block"><div class="block-head"><h2>${esc(t.name)}</h2><span class="muted small">${l.filter(x => STATE.done[x.id]).length}/${l.length}</span></div><p class="muted small sub">${esc(t.why)}</p><div class="pl-list">${l.map((x, n) => placeRow(x, n + 1)).join('')}</div></section>` : ''; }).join('')}
+    ${rest.length ? `<section class="block"><div class="block-head"><h2>Also saved</h2></div><p class="muted small sub">Newer saves land here until they are given a place above.</p><div class="pl-list">${rest.map(x => placeRow(x, '○')).join('')}</div></section>` : ''}
+    ${p.note ? `<p class="muted small pl-note">${esc(p.note)}</p>` : ''}</div>`;
+}
+function placeClick(t){
+  const h = t.closest('[data-hab]'); if (h) { const day = localDay(), cur = { ...(STATE.habits[day] || {}) }, k = h.dataset.hab; if (cur[k]) delete cur[k]; else cur[k] = 1;
+    if (Object.keys(cur).length) STATE.habits[day] = cur; else delete STATE.habits[day]; persist(); renderPlaces(); document.querySelector(`[data-hab="${k}"]`)?.focus({ preventScroll:true }); return true; }
+  if (t.closest('[data-wnext]')) { const w = PL().body.weekly; STATE.prefs.bodyFocus = { w: weekNo(), i: (focusHabit(w) + 1) % w.list.length }; persist(); renderPlaces(); return true; }
   return false;
 }
 
@@ -763,9 +801,9 @@ async function shareItem(it){
 /* ================= navigation & events ================= */
 function go(nav){
   F.nav = nav;
-  ['home','becoming','library','ask','me'].forEach(n => $('#v-' + n).hidden = n !== nav);
-  document.querySelectorAll('[data-nav]').forEach(b => b.classList.toggle('on', b.dataset.nav === nav));
-  renderJourney();
+  ['home','becoming','mind','body','library','ask','me'].forEach(n => $('#v-' + n).hidden = n !== nav);
+  document.querySelectorAll('[data-nav]').forEach(b => b.classList.toggle('on', b.dataset.nav === nav || (b.dataset.nav === 'becoming' && !!b.closest('#bottom') && ['mind','body'].includes(nav))));
+  renderJourney(); renderPlaces();
   if (nav === 'me') renderMe();
   if (nav === 'ask') setTimeout(() => $('#q-ask').focus(), 50);
   window.scrollTo({ top:0 });
@@ -776,7 +814,7 @@ function toggle(kind, id){
   if (kind === 'done' && STATE.done[id]) toast('Nice, marked done ✓');
 }
 function renderAll(full = true){
-  renderBanner(); renderStats(); renderJourney(); renderToday(); renderContinue(); renderFresh(); renderPathsHome();
+  renderBanner(); renderStats(); renderJourney(); renderPlaces(); renderToday(); renderContinue(); renderFresh(); renderPathsHome();
   renderShelves(); renderPath(); renderActive(); renderList();
   if (F.nav === 'me') renderMe();
   if (F.nav === 'ask') renderChat();
@@ -828,7 +866,7 @@ function wire(){
     const vl = t.closest('[data-vlink]'); if (vl && VW) { e.preventDefault(); pushView(linkSource(vl.dataset.vlink)); return; }
     const xq = t.closest('[data-xq]'); if (xq && VW && !t.closest('video') && !t.closest('a') && !t.closest('img')) { const cur = VW.stack.length ? VW.stack[VW.stack.length - 1] : VW.srcs[VW.tab]; if (cur.x && cur.x.q) pushView({ kind:'xpost', label:'Quoted post', x: cur.x.q }); return; }
     const zm = t.closest('[data-zoom]'); if (zm) { lightbox(zm.dataset.zoom); return; }
-    if (journeyClick(t)) return;
+    if (journeyClick(t) || placeClick(t)) return;
     const nv = t.closest('[data-nav]'); if (nv) { go(nv.dataset.nav); return; }
     const ex = t.closest('[data-export]'); if (ex) { exportLib(ex.dataset.export); return; }
     const ak = t.closest('[data-ask]'); if (ak) { if (F.nav !== 'ask') go('ask'); sendChat(ak.dataset.ask); return; }

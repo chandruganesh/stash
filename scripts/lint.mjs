@@ -45,6 +45,12 @@ if (J) {
     if (!ids.has(s.id)) E(`chapter ${c.k}: unknown item ${s.id}`); if (used.has(s.id)) E(`chapter ${c.k}: ${s.id} used twice`); used.add(s.id);
     if (!s.spark || !s.do) E(`chapter ${c.k}: step ${s.id} needs "spark" and "do"`); }
 }
+for (const [k, p] of Object.entries(lib.places || {})) {
+  if (!lib.shelves[p.shelf]) E(`place ${k}: no such shelf "${p.shelf}"`);
+  const seen = new Set();
+  for (const id of [...p.practice.map(x => x.src), ...(p.weekly ? [p.weekly.src] : [])]) if (!ids.has(id)) E(`place ${k}: unknown source item ${id}`);
+  for (const t of p.tracks) for (const id of t.ids) { if (!ids.has(id)) E(`place ${k}/${t.name}: unknown item ${id}`); if (seen.has(id)) E(`place ${k}: ${id} listed twice`); seen.add(id); }
+}
 const groups = {}; for (const it of lib.items) if (it.g) (groups[it.g] ||= []).push(it.id);
 for (const [g, m] of Object.entries(groups)) if (m.length < 2) W(`group ${g} has only one item`);
 warns.forEach(w => console.log('⚠️ ', w));

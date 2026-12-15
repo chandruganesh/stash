@@ -440,7 +440,286 @@
 }
 ]
 },
+"places": {
+"mind": {
+"shelf": "mind",
+"emoji": "🌱",
+"color": "#84cc16",
+"title": "Build your mind",
+"lead": "Your brain changes with what you repeat. Practise a little each day, then study in this order.",
+"practice": [
+{
+"k": "walk",
+"t": "Walk before opening any app",
+"n": "Even ten minutes outside",
+"src": "2132100819810189443"
+},
+{
+"k": "focus",
+"t": "Ten focused minutes on one skill",
+"n": "One thing, no switching",
+"src": "2132510592632332586"
+},
+{
+"k": "hard",
+"t": "Do one small thing you would rather avoid",
+"n": "Small discomforts build discipline",
+"src": "2131744817504018730"
+},
+{
+"k": "still",
+"t": "Sit quietly for five minutes",
+"n": "No phone. Notice what you reach for",
+"src": "2087825127899910630"
+},
+{
+"k": "lines",
+"t": "Write three lines before bed",
+"n": "One win, one miss, tomorrow's one task",
+"src": "2132100819810189443"
+}
+],
+"tracks": [
+{
+"name": "Know what you want",
+"why": "Start here. Direction comes before effort.",
+"ids": [
+"2121717308255334770",
+"2132177004699234665",
+"2127449172932509915",
+"2132409016655474915"
+]
+},
+{
+"name": "Rewire your habits",
+"why": "How behaviour changes, and a plan to change it.",
+"ids": [
+"2132510592632332586",
+"2131744817504018730",
+"2094406565163855968",
+"2132100819810189443",
+"2116841043937394865",
+"2132122148756128103"
+]
+},
+{
+"name": "Learn faster",
+"why": "Turn saving into knowing.",
+"ids": [
+"2132131955793920087",
+"2131833629202673731",
+"2132214273338228872",
+"2126985520647676144"
+]
+},
+{
+"name": "Think clearly",
+"why": "Tools for decisions and hard problems.",
+"ids": [
+"2132490810079826285",
+"2132187013113868793",
+"2132347350785896943",
+"2132415299966095673",
+"2132087456128483340",
+"2132360723535745202"
+]
+},
+{
+"name": "Understand people",
+"why": "How others choose, and how to connect with them.",
+"ids": [
+"2132657552836173960",
+"2123314536061235231",
+"2131927081634185622",
+"2123151760843800814",
+"2132506783486795865"
+]
+},
+{
+"name": "Find calm",
+"why": "Wanting less, and feeling lighter.",
+"ids": [
+"2087825127899910630"
+]
+}
+]
+},
+"body": {
+"shelf": "health",
+"emoji": "🫀",
+"color": "#ef4444",
+"title": "Build your body",
+"lead": "Strength, sleep and energy carry everything else. Keep the basics daily, and train two or three times a week.",
+"note": "General fitness ideas from posts you saved, not medical advice. Start light, stop if something hurts, and check with a doctor first if you have an injury or a health condition.",
+"practice": [
+{
+"k": "squat",
+"t": "10 squats after an hour of sitting",
+"n": "Repeat whenever you have sat for long",
+"src": "2132527693799600189"
+},
+{
+"k": "steps",
+"t": "Walk about 7,500 steps",
+"n": "Take phone calls on your feet",
+"src": "2132527693799600189"
+},
+{
+"k": "light",
+"t": "Get daylight soon after waking",
+"n": "Ten minutes, longer if it is cloudy",
+"src": "2132527693799600189"
+},
+{
+"k": "eat",
+"t": "Vegetables and protein at each meal",
+"n": "Eat the vegetables first",
+"src": "2132527693799600189"
+},
+{
+"k": "sleep",
+"t": "Sleep seven hours or more",
+"n": "Same wake-up time, weekends too",
+"src": "2132527693799600189"
+}
+],
+"weekly": {
+"src": "2132527693799600189",
+"list": [
+"Lift something heavy twice this week",
+"Balance on one leg while you brush your teeth",
+"Take the stairs fast for one minute, three times a day",
+"Hang from a bar for 30 seconds",
+"Sit on the floor for ten minutes each evening",
+"Reach 150 minutes of brisk walking this week",
+"Do five slow spine twists on each side every morning",
+"Five minutes of slow breathing: two inhales, one long exhale",
+"No caffeine in the eight hours before bed",
+"Write tomorrow's to-do list before bed",
+"Spend two hours in nature this week",
+"Call a friend instead of texting",
+"Write down three good things before sleep",
+"Turn off every notification that is not from a person",
+"Eat a handful of nuts a day",
+"Add one fermented food a day, such as curd",
+"Swap one daily sweet for fruit",
+"Wear sunscreen every morning"
+]
+},
+"tracks": [
+{
+"name": "Daily habits",
+"why": "The easiest place to start. One habit at a time.",
+"ids": [
+"2132527693799600189"
+]
+},
+{
+"name": "Build strength",
+"why": "Short sessions at home. Start with the lightest version.",
+"ids": [
+"2132154329054474538",
+"2129252884298817971"
+]
+},
+{
+"name": "Shape your space",
+"why": "The room around you makes good habits easier.",
+"ids": [
+"2123353586113691719"
+]
+}
+]
+}
+},
 "items": [
+{
+"id": "2132547419669778901",
+"u": "YourPrimePath/status/2132547419669778901",
+"h": "@YourPrimePath",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "mind",
+"ty": "video",
+"ti": "Talk on attracting what you want (98 s)",
+"su": "A short motivational talk on mindset and attraction. Treat it as encouragement, not science.",
+"ln": [],
+"im": "amplify_video_thumb/2028716479764639744/img/gjaYQUYQ9x6ZRF__.jpg",
+"v": 1,
+"m": 2,
+"lo": 1
+},
+{
+"id": "2132506783486795865",
+"u": "gianmauric/status/2132506783486795865",
+"h": "@gianmauric",
+"d": "2026-12-14",
+"a": "2026-12-15",
+"s": "b",
+"sh": "mind",
+"ty": "image",
+"ti": "7 psychological principles of power",
+"su": "Seven image cards on how power works between people, quoting an article on The 48 Laws of Power. Useful for recognising these tactics as much as using them.",
+"ln": [
+[
+"X Article: The 48 Laws of Power",
+"https://x.com/i/article/2130313069049864192"
+]
+],
+"im": "media/HZgvl7QWEAA3LnC.jpg",
+"m": 12,
+"mx": 1,
+"st": "think"
+},
+{
+"id": "2132122148756128103",
+"u": "MetaMorpehus/status/2132122148756128103",
+"h": "@MetaMorpehus",
+"d": "2026-12-13",
+"a": "2026-12-15",
+"s": "bl",
+"sh": "mind",
+"ty": "article",
+"ti": "Self-image and self-talk: a routine for expecting good outcomes",
+"su": "Links a written protocol on self-image, and quotes an article on procrastination and how you speak to yourself.",
+"ln": [
+[
+"sosams.substack.com: upgrading your self-image",
+"https://sosams.substack.com/p/how-to-upgrade-your-self-image-full"
+],
+[
+"X Article: speaking to your subconscious",
+"https://x.com/i/article/2072278670278856704"
+]
+],
+"im": "media/HYtMx1BboAEI0My.jpg",
+"m": 12,
+"mx": 1
+},
+{
+"id": "2125028366361473091",
+"u": "MihailoBozic/status/2125028366361473091",
+"h": "@MihailoBozic",
+"d": "2026-11-24",
+"a": "2026-12-15",
+"s": "l",
+"sh": "mind",
+"ty": "video",
+"ti": "Why curiosity made one job candidate memorable",
+"su": "A founder remembered the engineer who explained how she took apart her espresso machine. Quotes the charisma video.",
+"ln": [
+[
+"Quoted video",
+"https://x.com/i/status/2123151760843800814"
+]
+],
+"im": "amplify_video_thumb/2122764615100858368/img/UXTPxvoXgGalZZUt.jpg",
+"v": 1,
+"m": 3,
+"g": "charisma-video",
+"st": "speak"
+},
 {
 "id": "2132527693799600189",
 "u": "fitbynikhil/status/2132527693799600189",
@@ -613,7 +892,8 @@
 "im": "amplify_video_thumb/2122764615100858368/img/UXTPxvoXgGalZZUt.jpg",
 "v": 1,
 "m": 3,
-"st": "speak"
+"st": "speak",
+"g": "charisma-video"
 },
 {
 "id": "2087825127899910630",

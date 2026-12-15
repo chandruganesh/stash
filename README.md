@@ -6,3 +6,6 @@ Bookmarks & likes from X, summarised and shelved. App shell in `public/` (Fireba
 - Every post belongs to a chapter: by its own `"st"` (a chapter key) if set, otherwise through `journey.shelf[shelf]`. New posts need nothing extra; add `"st"` only when the shelf default is wrong.
 - A new shelf must be added to `journey.shelf`. Keep steps few: swap one in only if it is clearly better than an existing step.
 - Progress, reflections and the personal mission live in the owner's state (`journey`, `prefs.mission`), never in this file.
+
+## Mind and Body
+`places` in `data/library.json` drives the two pages: `practice` (daily, tickable), `tracks` (ordered item ids), and `weekly` (Body's focus habit). Posts on the `mind` / `health` shelves that aren't in a track appear under "Also saved" automatically. To place one, add its id to the right track. Ticks live in the owner's state (`habits[YYYY-MM-DD]`).

@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=14">
+<link rel="stylesheet" href="style.css?v=15">
 </head>
 <body>
 <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -36,6 +36,8 @@
     <nav class="tabs" aria-label="Sections">
       <button data-nav="home" class="on">Home</button>
       <button data-nav="becoming">Becoming</button>
+      <button data-nav="mind">Mind</button>
+      <button data-nav="body">Body</button>
       <button data-nav="library">Library</button>
       <button data-nav="ask">Ask</button>
       <button data-nav="me">My stuff</button>
@@ -64,6 +66,7 @@
     <section class="block" id="jr-home-block" hidden>
       <div class="block-head"><h2>Your next step</h2><button class="link" data-nav="becoming">See the whole path</button></div>
       <div id="jr-home"></div>
+      <div class="pl-tiles" id="pl-tiles"></div>
     </section>
 
     <section class="block">
@@ -90,6 +93,7 @@
 
   <!-- BECOMING -->
   <section class="view" id="v-becoming" hidden>
+    <div class="jr-switch" role="group" aria-label="Becoming sections"><button data-nav="becoming">The path</button><button data-nav="mind">🌱 Mind</button><button data-nav="body">🫀 Body</button></div>
     <div class="hero">
       <p class="eyebrow">Becoming</p>
       <h1 class="display" id="jr-motto"></h1>
@@ -97,6 +101,16 @@
       <p class="muted small" id="jr-sum"></p>
     </div>
     <ol class="jr-list" id="jr-list"></ol>
+  </section>
+
+  <!-- MIND / BODY -->
+  <section class="view" id="v-mind" hidden>
+    <div class="jr-switch" role="group" aria-label="Becoming sections"><button data-nav="becoming">The path</button><button data-nav="mind">🌱 Mind</button><button data-nav="body">🫀 Body</button></div>
+    <div id="pl-mind"></div>
+  </section>
+  <section class="view" id="v-body" hidden>
+    <div class="jr-switch" role="group" aria-label="Becoming sections"><button data-nav="becoming">The path</button><button data-nav="mind">🌱 Mind</button><button data-nav="body">🫀 Body</button></div>
+    <div id="pl-body"></div>
   </section>
 
   <!-- LIBRARY -->
@@ -207,7 +221,7 @@
 </div>
 <div id="toast" class="toast" role="status" hidden></div>
 
-<script src="config.js?v=14"></script>
-<script src="app.js?v=14" type="module"></script>
+<script src="config.js?v=15"></script>
+<script src="app.js?v=15" type="module"></script>
 </body>
 </html>
