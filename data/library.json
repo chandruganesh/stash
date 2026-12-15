@@ -6439,7 +6439,7 @@
 "sh": "agents",
 "ty": "video",
 "ti": "Voice AI clinic receptionist: the full stack",
-"su": "LiveKit + WebRTC, AssemblyAI, DeepSeek and Rime, with state-machine orchestration for appointments and insurance.",
+"su": "LiveKit + WebRTC, AssemblyAI, DeepSeek and Rime, with state-machine orchestration for appointments and insurance. The original post is gone from X, so this copy may stop working.",
 "ln": [],
 "im": "amplify_video_thumb/2113668830035861505/img/YWvVTmLBNiim8I3z.jpg",
 "v": 1,
@@ -6569,7 +6569,7 @@
 "sh": "claude",
 "ty": "video",
 "ti": "4-hour hands-on: build apps with Claude",
-"su": "A long practical course on building an app with Claude step by step.",
+"su": "A long practical course on building an app with Claude step by step. The original post is gone from X, so this copy may stop working.",
 "ln": [],
 "im": "amplify_video_thumb/2078874295535640576/img/16XQgfqIF-MacYSE.jpg",
 "v": 1,
@@ -7000,13 +7000,22 @@
 "d": "2026-10-29",
 "s": "l",
 "sh": "claude",
-"ty": "video",
-"ti": "Anthropic's free 4-hour Claude course",
-"su": "Prompting right (0:15), what makes Claude act dumber in code (33:21), how Anthropic uses it daily (1:33:39).",
-"ln": [],
-"v": 1,
-"m": 240,
-"a": "2026-10-29"
+"ty": "post",
+"ti": "Anthropic's free 4-hour Claude course (video no longer available)",
+"su": "X suspended the account that posted this, so the video is gone. See \"Anthropic's courses on GitHub\" or academy.claude.com for official courses.",
+"ln": [
+[
+"academy.claude.com",
+"https://academy.claude.com"
+],
+[
+"GitHub: anthropics/courses",
+"https://github.com/anthropics/courses"
+]
+],
+"m": 1,
+"a": "2026-10-29",
+"lo": 1
 },
 {
 "id": "2113759043533910180",
@@ -7228,7 +7237,6 @@
 "2119098703034110277",
 "2119083309896524234",
 "2113508215266672749",
-"2115702529640260050",
 "2127538363137749121",
 "2116593215549657221",
 "2115102978848022571",
