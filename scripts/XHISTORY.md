@@ -3,7 +3,7 @@
 X's History page no longer has `article[data-testid="tweet"]`, `time`, `tweetText`, `card.wrapper` or `videoPlayer`. Use this instead. Read-only: never click like, bookmark or follow.
 
 1. Open `https://x.com/i/history` (Bookmarks) in the built-in browser. Replace KNOWN with the ids already in `data/library.json`, run the script, then poll `stat()` in separate calls (each call must return within 45 s).
-2. When `RES` is `known10`, read `dump(0,80)`, `dump(80,160)` and so on. `stuck` far above known posts means the list failed to load: reload the page and run again.
+2. When `RES` is `known10`, read `dump(0,80)`, `dump(80,160)` and so on. **Keep X as the only open tab (or front it with `tabs_select`) until you have finished:** a background tab stops loading, and the scroll ends early as `stuck`. If you see `stuck` well above the known posts, front or reload the tab and run again.
 3. Open `https://x.com/i/history/likes` in the same tab and repeat. Navigating clears the results, so read them out first.
 
 ```js
